@@ -1,0 +1,37 @@
+{
+  "mixedMount": [],
+  "anchors": {
+    "J1": {
+      "xyMm": [
+        30.5,
+        15.5
+      ],
+      "rotationDeg": 0,
+      "layerId": 1
+    },
+    "J2": {
+      "xyMm": [
+        6,
+        68
+      ],
+      "rotationDeg": 0,
+      "layerId": 1
+    },
+    "J3": {
+      "xyMm": [
+        60,
+        66
+      ],
+      "rotationDeg": 0,
+      "layerId": 1
+    },
+    "RV1": {
+      "xyMm": [
+        11,
+        50
+      ],
+      "rotationDeg": 0,
+      "layerId": 1
+    }
+  }
+}

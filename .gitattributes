@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.eprj3 -text
+*.epcb2 -text -diff
+*.esch2 -text -diff
+*.ecfg -text
+*.356 -text -diff
+*.tsv -text -diff
+*.csv -text whitespace=cr-at-eol
+*.svg -text -diff
+*.bin binary
+*.png binary
+*.zip binary
+*.json text eol=lf
+*.rs text eol=lf
+*.html text eol=lf

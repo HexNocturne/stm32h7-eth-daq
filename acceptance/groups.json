@@ -1,0 +1,257 @@
+{
+  "pcbUuid": "9c28dc261c8d4d39",
+  "layers": 6,
+  "nets": {
+    "TX_N": {
+      "pins": [
+        "U2.20",
+        "J1.2",
+        "R15.1"
+      ],
+      "maxMm": 20,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    },
+    "TX_P": {
+      "pins": [
+        "U2.21",
+        "J1.1",
+        "R16.1"
+      ],
+      "maxMm": 20,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    },
+    "RX_N": {
+      "pins": [
+        "U2.22",
+        "J1.6",
+        "R17.1"
+      ],
+      "maxMm": 20,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    },
+    "RX_P": {
+      "pins": [
+        "U2.23",
+        "J1.3",
+        "R18.1"
+      ],
+      "maxMm": 20,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    },
+    "TXD0": {
+      "pins": [
+        "U1.73",
+        "U2.17"
+      ],
+      "maxMm": 40,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "TXD1": {
+      "pins": [
+        "U1.74",
+        "U2.18"
+      ],
+      "maxMm": 40,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "TXEN": {
+      "pins": [
+        "U1.70",
+        "U2.16"
+      ],
+      "maxMm": 40,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "RXD0": {
+      "pins": [
+        "U1.44",
+        "U2.8",
+        "R9.1"
+      ],
+      "maxMm": 35,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "RXD1": {
+      "pins": [
+        "U1.45",
+        "U2.7",
+        "R8.1"
+      ],
+      "maxMm": 35,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "CRS_DV": {
+      "pins": [
+        "U1.43",
+        "U2.11",
+        "R10.1"
+      ],
+      "maxMm": 35,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "REF_P": {
+      "pins": [
+        "U2.5",
+        "R14.2"
+      ],
+      "maxMm": 18,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "REF_M": {
+      "pins": [
+        "U1.35",
+        "R13.2"
+      ],
+      "maxMm": 18,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "XO": {
+      "pins": [
+        "Y1.3",
+        "R13.1",
+        "R14.1"
+      ],
+      "maxMm": 6,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    },
+    "MDC": {
+      "pins": [
+        "U1.27",
+        "U2.13"
+      ],
+      "maxMm": 40,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "MDIO": {
+      "pins": [
+        "U1.36",
+        "U2.12",
+        "R11.1"
+      ],
+      "maxMm": 40,
+      "maxVias": 2,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    "ADC_IN": {
+      "pins": [
+        "U1.26",
+        "C23.1",
+        "R1.2"
+      ],
+      "maxMm": 15,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    },
+    "WIPER": {
+      "pins": [
+        "RV1.2",
+        "R1.1"
+      ],
+      "maxMm": 15,
+      "maxVias": 0,
+      "layers": [
+        1
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "MDI_TX",
+      "nets": [
+        "TX_N",
+        "TX_P"
+      ],
+      "maxSpreadMm": 0.5
+    },
+    {
+      "name": "MDI_RX",
+      "nets": [
+        "RX_N",
+        "RX_P"
+      ],
+      "maxSpreadMm": 0.5
+    },
+    {
+      "name": "RMII_TX",
+      "nets": [
+        "TXD0",
+        "TXD1",
+        "TXEN"
+      ],
+      "maxSpreadMm": 10
+    },
+    {
+      "name": "RMII_RX",
+      "nets": [
+        "RXD0",
+        "RXD1",
+        "CRS_DV"
+      ],
+      "maxSpreadMm": 10
+    },
+    {
+      "name": "REF",
+      "nets": [
+        "REF_P",
+        "REF_M"
+      ],
+      "maxSpreadMm": 4
+    }
+  ]
+}

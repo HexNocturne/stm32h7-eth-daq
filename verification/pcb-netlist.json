@@ -1,0 +1,3967 @@
+{
+  "version": "2.0.0",
+  "projectId": "60efe917d7ee5971c474b858254667469566785681fbe08b1350652d0716b0eb",
+  "components": {
+    "f998b919f57d75f7": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R18",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23185",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Catalog Device Source": "97c0dcd81ffe4c4ea4d81fe5ab7bcee8",
+        "Value": "49R9",
+        "Name": "49R9",
+        "Add into BOM": "yes",
+        "Unique ID": "f998b919f57d75f7",
+        "Channel ID": "$1I60",
+        "DeviceName": "49R9",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "301f2264ae6abe67",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RX_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "253bc8944677a49a": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R17",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23185",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Catalog Device Source": "97c0dcd81ffe4c4ea4d81fe5ab7bcee8",
+        "Value": "49R9",
+        "Name": "49R9",
+        "Add into BOM": "yes",
+        "Unique ID": "253bc8944677a49a",
+        "Channel ID": "$1I59",
+        "DeviceName": "49R9",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "06166e6385a09ae8",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RX_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "04c3a5666a90e794": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R16",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23185",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Catalog Device Source": "97c0dcd81ffe4c4ea4d81fe5ab7bcee8",
+        "Value": "49R9",
+        "Name": "49R9",
+        "Add into BOM": "yes",
+        "Unique ID": "04c3a5666a90e794",
+        "Channel ID": "$1I58",
+        "DeviceName": "49R9",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "e85d799391d1aac6",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "TX_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "6aeebcacfa1af307": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R15",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23185",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Catalog Device Source": "97c0dcd81ffe4c4ea4d81fe5ab7bcee8",
+        "Value": "49R9",
+        "Name": "49R9",
+        "Add into BOM": "yes",
+        "Unique ID": "6aeebcacfa1af307",
+        "Channel ID": "$1I57",
+        "DeviceName": "49R9",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "0e9600afdfda0a66",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "TX_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "54890ac0b50dc5e8": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R14",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23345",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF220JT5E",
+        "Catalog Device Source": "dc350a4449fc446cb76492694e54aa4c",
+        "Value": "22R",
+        "Name": "22R",
+        "Add into BOM": "yes",
+        "Unique ID": "54890ac0b50dc5e8",
+        "Channel ID": "$1I56",
+        "DeviceName": "22R",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "abf1e867571645da",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "REF_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "a15593e680eae0d9": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R13",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23345",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF220JT5E",
+        "Catalog Device Source": "dc350a4449fc446cb76492694e54aa4c",
+        "Value": "22R",
+        "Name": "22R",
+        "Add into BOM": "yes",
+        "Unique ID": "a15593e680eae0d9",
+        "Channel ID": "$1I55",
+        "DeviceName": "22R",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "927061b0b7cd8358",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "XO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "REF_M",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "4680c1af19a17477": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R12",
+        "Supplier": "LCSC",
+        "Supplier Part": "C25804",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Catalog Device Source": "b948db94476e4027ac8953235755ec96",
+        "Value": "10k",
+        "Name": "10k",
+        "Add into BOM": "yes",
+        "Unique ID": "4680c1af19a17477",
+        "Channel ID": "$1I54",
+        "DeviceName": "10k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "9268780f3ca19eef",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_RST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "98d1da916949d670": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R11",
+        "Supplier": "LCSC",
+        "Supplier Part": "C22843",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1501T5E",
+        "Catalog Device Source": "ae1fd0474a7d4c19b0f0085334471738",
+        "Value": "1k5",
+        "Name": "1k5",
+        "Add into BOM": "yes",
+        "Unique ID": "98d1da916949d670",
+        "Channel ID": "$1I53",
+        "DeviceName": "1k5",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "b9d14f54de7fc734",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "MDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "aa7e264a103e956b": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R10",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23162",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Catalog Device Source": "0f0661658cdd4f45888ea39caf7e9650",
+        "Value": "4k7",
+        "Name": "4k7",
+        "Add into BOM": "yes",
+        "Unique ID": "aa7e264a103e956b",
+        "Channel ID": "$1I52",
+        "DeviceName": "4k7",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "6097fd02dc5ebbe0",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "CRS_DV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "b57cea80af7cd228": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R9",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23162",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Catalog Device Source": "0f0661658cdd4f45888ea39caf7e9650",
+        "Value": "4k7",
+        "Name": "4k7",
+        "Add into BOM": "yes",
+        "Unique ID": "b57cea80af7cd228",
+        "Channel ID": "$1I51",
+        "DeviceName": "4k7",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "341d7b43191c6fe7",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RXD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "0e9ca25b4336c0b4": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R8",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23162",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Catalog Device Source": "0f0661658cdd4f45888ea39caf7e9650",
+        "Value": "4k7",
+        "Name": "4k7",
+        "Add into BOM": "yes",
+        "Unique ID": "0e9ca25b4336c0b4",
+        "Channel ID": "$1I50",
+        "DeviceName": "4k7",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "3e9489b25f796650",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RXD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "cca355e6b2077f32": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R7",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23162",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Catalog Device Source": "0f0661658cdd4f45888ea39caf7e9650",
+        "Value": "4k7",
+        "Name": "4k7",
+        "Add into BOM": "yes",
+        "Unique ID": "cca355e6b2077f32",
+        "Channel ID": "$1I49",
+        "DeviceName": "4k7",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "68b95881d1a7e3f7",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHYAD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "4a8bdd3d305862c0": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R6",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23162",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Catalog Device Source": "0f0661658cdd4f45888ea39caf7e9650",
+        "Value": "4k7",
+        "Name": "4k7",
+        "Add into BOM": "yes",
+        "Unique ID": "4a8bdd3d305862c0",
+        "Channel ID": "$1I48",
+        "DeviceName": "4k7",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "76e55dece473f5c0",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "REGOFF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "837999a66cad2849": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R5",
+        "Supplier": "LCSC",
+        "Supplier Part": "C23162",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Catalog Device Source": "0f0661658cdd4f45888ea39caf7e9650",
+        "Value": "4k7",
+        "Name": "4k7",
+        "Add into BOM": "yes",
+        "Unique ID": "837999a66cad2849",
+        "Channel ID": "$1I47",
+        "DeviceName": "4k7",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "02cce6b513e7f19d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "INTSEL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "0d59da64377d387d": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R4",
+        "Supplier": "LCSC",
+        "Supplier Part": "C22864",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1212T5E",
+        "Catalog Device Source": "ffd2f9f7820947a1bc8dfa87d8d99df1",
+        "Value": "12k1",
+        "Name": "12k1",
+        "Add into BOM": "yes",
+        "Unique ID": "0d59da64377d387d",
+        "Channel ID": "$1I46",
+        "DeviceName": "12k1",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "8726e48d71f553a6",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "RBIAS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "1f35d5820ebffa96": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C33",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "1f35d5820ebffa96",
+        "Channel ID": "$1I45",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "2928d2ad85fef166",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_RST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "1eb21f6403eeb587": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C32",
+        "Supplier": "LCSC",
+        "Supplier Part": "C19666",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A475KO8NNNC",
+        "Catalog Device Source": "9d6a8d9b94504b8e8615128aa8b87628",
+        "Value": "4u7",
+        "Name": "4u7",
+        "Add into BOM": "yes",
+        "Unique ID": "1eb21f6403eeb587",
+        "Channel ID": "$1I44",
+        "DeviceName": "4u7",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "66c27ce465073283",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "614afe5c9c972ecd": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C31",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "614afe5c9c972ecd",
+        "Channel ID": "$1I43",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "6b27dc8dae64c292",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "938c395e63b60fdd": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C30",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "938c395e63b60fdd",
+        "Channel ID": "$1I42",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "333c2e101516a862",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "1a2b5b84f3fe0d78": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C29",
+        "Supplier": "LCSC",
+        "Supplier Part": "C27694",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10C471JB8NNNC",
+        "Catalog Device Source": "e35688f5d6004967b6c365f23e7ca2c1",
+        "Value": "470p",
+        "Name": "470p",
+        "Add into BOM": "yes",
+        "Unique ID": "1a2b5b84f3fe0d78",
+        "Channel ID": "$1I41",
+        "DeviceName": "470p",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "2e54ae9aeccee4ef",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VDDCR",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "1f8331224d22033c": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C28",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15849",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Catalog Device Source": "f4744ff7405a46a48e360c2c6fadeca3",
+        "Value": "1u",
+        "Name": "1u",
+        "Add into BOM": "yes",
+        "Unique ID": "1f8331224d22033c",
+        "Channel ID": "$1I40",
+        "DeviceName": "1u",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "ed178edc465cc4c0",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VDDCR",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "9e30c82115a84aa3": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C27",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "9e30c82115a84aa3",
+        "Channel ID": "$1I39",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "c53628162641dbe2",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "e41492a2db03a92b": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C26",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "e41492a2db03a92b",
+        "Channel ID": "$1I38",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "428543aa6f49cb14",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "b48c5b1c47436a3d": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C25",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "b48c5b1c47436a3d",
+        "Channel ID": "$1I37",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "275cdfbacc7a8df9",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "a632dfcc6699d290": {
+      "props": {
+        "Footprint": "129b6bc7a5fde5ba",
+        "Designator": "C24",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15850",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL21A106KAYNNNE",
+        "Catalog Device Source": "8c1f4a9e9d204b148b36ce719c891bd1",
+        "Value": "10u",
+        "Name": "10u",
+        "Add into BOM": "yes",
+        "Unique ID": "a632dfcc6699d290",
+        "Channel ID": "$1I36",
+        "DeviceName": "10u",
+        "FootprintName": "C_0805_2012Metric",
+        "Device": "43bd77bcd1452f77",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "520a13e62e45190f": {
+      "props": {
+        "Footprint": "6115130cba993bf6",
+        "Designator": "L2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C19330",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "BLM18AG601SN1D",
+        "Catalog Device Source": "9f5e19334fd64fd79ea5377a24f5bcdd",
+        "Value": "600R @100M",
+        "Name": "600R @100M",
+        "Add into BOM": "yes",
+        "Unique ID": "520a13e62e45190f",
+        "Channel ID": "$1I35",
+        "DeviceName": "600R @100M",
+        "FootprintName": "L_0603_1608Metric",
+        "Device": "600dc445cef4c7a6",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "a55c125cf00bee54": {
+      "props": {
+        "Footprint": "6115130cba993bf6",
+        "Designator": "L1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C19330",
+        "Manufacturer": "muRata(村田)",
+        "Manufacturer Part": "BLM18AG601SN1D",
+        "Catalog Device Source": "9f5e19334fd64fd79ea5377a24f5bcdd",
+        "Value": "600R @100M",
+        "Name": "600R @100M",
+        "Add into BOM": "yes",
+        "Unique ID": "a55c125cf00bee54",
+        "Channel ID": "$1I34",
+        "DeviceName": "600R @100M",
+        "FootprintName": "L_0603_1608Metric",
+        "Device": "de3713003ba6e5ea",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "247036bd6fd72484": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C25804",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Catalog Device Source": "b948db94476e4027ac8953235755ec96",
+        "Value": "10k",
+        "Name": "10k",
+        "Add into BOM": "yes",
+        "Unique ID": "247036bd6fd72484",
+        "Channel ID": "$1I33",
+        "DeviceName": "10k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "c5851991f8d4c1d2",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "NRST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "aa2830928b29946d": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C25804",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Catalog Device Source": "b948db94476e4027ac8953235755ec96",
+        "Value": "10k",
+        "Name": "10k",
+        "Add into BOM": "yes",
+        "Unique ID": "aa2830928b29946d",
+        "Channel ID": "$1I32",
+        "DeviceName": "10k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "5e250496f590233d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "BOOT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "0c2c9656a3e0c5a8": {
+      "props": {
+        "Footprint": "6a3659b12a84c429",
+        "Designator": "R1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C21190",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1001T5E",
+        "Catalog Device Source": "18db11499a04403ba8c98e2f7a687fbc",
+        "Value": "1k",
+        "Name": "1k",
+        "Add into BOM": "yes",
+        "Unique ID": "0c2c9656a3e0c5a8",
+        "Channel ID": "$1I31",
+        "DeviceName": "1k",
+        "FootprintName": "R_0603_1608Metric",
+        "Device": "dbfa915699b618d3",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "WIPER",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "ADC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "68286131e60a685f": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C23",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "68286131e60a685f",
+        "Channel ID": "$1I30",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "092f2e68ea4b70af",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "ADC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "0e032a8b6246ee4e": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C22",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "0e032a8b6246ee4e",
+        "Channel ID": "$1I29",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "e870820cb8f31224",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "NRST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "084056a6fd3cafb9": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C21",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "084056a6fd3cafb9",
+        "Channel ID": "$1I28",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "81b9ca03bb375144",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "8a7096e4c8afb7f2": {
+      "props": {
+        "Footprint": "129b6bc7a5fde5ba",
+        "Designator": "C20",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15850",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL21A106KAYNNNE",
+        "Catalog Device Source": "8c1f4a9e9d204b148b36ce719c891bd1",
+        "Value": "10u",
+        "Name": "10u",
+        "Add into BOM": "yes",
+        "Unique ID": "8a7096e4c8afb7f2",
+        "Channel ID": "$1I27",
+        "DeviceName": "10u",
+        "FootprintName": "C_0805_2012Metric",
+        "Device": "af162669cf0caee4",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "74340aaa341c7376": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C19",
+        "Supplier": "LCSC",
+        "Supplier Part": "C19666",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A475KO8NNNC",
+        "Catalog Device Source": "9d6a8d9b94504b8e8615128aa8b87628",
+        "Value": "4u7",
+        "Name": "4u7",
+        "Add into BOM": "yes",
+        "Unique ID": "74340aaa341c7376",
+        "Channel ID": "$1I26",
+        "DeviceName": "4u7",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "e35570d982b12aef",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "58f0a8d0dd124e66": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C18",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15849",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Catalog Device Source": "f4744ff7405a46a48e360c2c6fadeca3",
+        "Value": "1u",
+        "Name": "1u",
+        "Add into BOM": "yes",
+        "Unique ID": "58f0a8d0dd124e66",
+        "Channel ID": "$1I25",
+        "DeviceName": "1u",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "83460fbdc9b8e49e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "6f090659af9fb9a3": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C17",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "6f090659af9fb9a3",
+        "Channel ID": "$1I24",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "161661ec79062bbc",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "9067cb201cdcebf8": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C16",
+        "Supplier": "LCSC",
+        "Supplier Part": "C15849",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Catalog Device Source": "f4744ff7405a46a48e360c2c6fadeca3",
+        "Value": "1u",
+        "Name": "1u",
+        "Add into BOM": "yes",
+        "Unique ID": "9067cb201cdcebf8",
+        "Channel ID": "$1I23",
+        "DeviceName": "1u",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "f36b7c00bd3cf434",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "2f94ca8ebb8d790f": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C15",
+        "Supplier": "LCSC",
+        "Supplier Part": "C1607",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A225KP8NNNC",
+        "Catalog Device Source": "c65936edd6734de99a636a2af666aaf4",
+        "Value": "2u2",
+        "Name": "2u2",
+        "Add into BOM": "yes",
+        "Unique ID": "2f94ca8ebb8d790f",
+        "Channel ID": "$1I22",
+        "DeviceName": "2u2",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "ca5fc0de229ea60b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VCAP106",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "fe3d402032bf7488": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C14",
+        "Supplier": "LCSC",
+        "Supplier Part": "C1607",
+        "Manufacturer": "SAMSUNG(三星)",
+        "Manufacturer Part": "CL10A225KP8NNNC",
+        "Catalog Device Source": "c65936edd6734de99a636a2af666aaf4",
+        "Value": "2u2",
+        "Name": "2u2",
+        "Add into BOM": "yes",
+        "Unique ID": "fe3d402032bf7488",
+        "Channel ID": "$1I21",
+        "DeviceName": "2u2",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "a25e6a6dc49dce33",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "VCAP71",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "246d95dea07aba0d": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C13",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "246d95dea07aba0d",
+        "Channel ID": "$1I20",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "fd46b41f625abacd",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "a04bcaa65a162693": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C12",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "a04bcaa65a162693",
+        "Channel ID": "$1I19",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "437cb0956c900096",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "dde986b71729bef9": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C11",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "dde986b71729bef9",
+        "Channel ID": "$1I18",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "5716d4df913c6b35",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "347461208e85267a": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C10",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "347461208e85267a",
+        "Channel ID": "$1I17",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "17965d4fe578f72b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "3a063c9691b0d89f": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C9",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "3a063c9691b0d89f",
+        "Channel ID": "$1I16",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "24ee573bf1d8f9cb",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "d90e6ee94aeb7e69": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C8",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "d90e6ee94aeb7e69",
+        "Channel ID": "$1I15",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "e8199e800d8d6764",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "53ef28fd47eb8432": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C7",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "53ef28fd47eb8432",
+        "Channel ID": "$1I14",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "23a1b39b088a613a",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "7ff967a51e4d1af5": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C6",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "7ff967a51e4d1af5",
+        "Channel ID": "$1I13",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "adf3c4de4f83c986",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "9ceff598e78a4983": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C5",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "9ceff598e78a4983",
+        "Channel ID": "$1I12",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "fad8976e97ccba9d",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "e291d795b3909ca2": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C4",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "e291d795b3909ca2",
+        "Channel ID": "$1I11",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "d93a242b3f1a824c",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "5e388861cbe33953": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "5e388861cbe33953",
+        "Channel ID": "$1I10",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "f0812a742fe7f172",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "3845f3c113ebf888": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "3845f3c113ebf888",
+        "Channel ID": "$1I9",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "242579d7528a30f1",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "3d4d94239502d8df": {
+      "props": {
+        "Footprint": "f5d73650749b9666",
+        "Designator": "C1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Catalog Device Source": "96b39256cc3f4d80bd3b503deb4f3328",
+        "Value": "100n",
+        "Name": "100n",
+        "Add into BOM": "yes",
+        "Unique ID": "3d4d94239502d8df",
+        "Channel ID": "$1I8",
+        "DeviceName": "100n",
+        "FootprintName": "C_0603_1608Metric",
+        "Device": "0add5615f5e98bcd",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "c45a6ac161392334": {
+      "props": {
+        "Footprint": "02c1c78fa458fbaa",
+        "Designator": "Y1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C160451",
+        "Manufacturer": "HELE(台湾加高)",
+        "Manufacturer Part": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃",
+        "Catalog Device Source": "d84dc88559bb4003b1dc95dd10008786",
+        "Value": "50 MHz",
+        "Name": "50 MHz",
+        "Add into BOM": "yes",
+        "Unique ID": "c45a6ac161392334",
+        "Channel ID": "$1I7",
+        "DeviceName": "50 MHz",
+        "FootprintName": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+        "Device": "a15407d4a42f278e",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "XO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "ce4d656f73ad4ad2": {
+      "props": {
+        "Footprint": "5c3cd85e27f3ed90",
+        "Designator": "RV1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C5892179",
+        "Manufacturer": "BOURNS",
+        "Manufacturer Part": "3296W-1-103",
+        "Catalog Device Source": "ac65c90001c44c5abe25b9db7d9ea576",
+        "Value": "10k 3296W",
+        "Name": "10k 3296W",
+        "Add into BOM": "yes",
+        "Unique ID": "ce4d656f73ad4ad2",
+        "Channel ID": "$1I6",
+        "DeviceName": "10k 3296W",
+        "FootprintName": "Potentiometer_Bourns_3296W_Vertical",
+        "Device": "7a23ef18740e9215",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "WIPER",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "4382264c68c8f894": {
+      "props": {
+        "Footprint": "978c48bccba75ff3",
+        "Designator": "J3",
+        "Supplier": "LCSC",
+        "Supplier Part": "C492404",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-05P",
+        "Catalog Device Source": "a39f9c9126e24625a6e7edb3fdff00c6",
+        "Value": "1x05 2.54",
+        "Name": "1x05 2.54",
+        "Add into BOM": "yes",
+        "Unique ID": "4382264c68c8f894",
+        "Channel ID": "$1I5",
+        "DeviceName": "1x05 2.54",
+        "FootprintName": "PinHeader_1x05_P2.54mm_Vertical",
+        "Device": "57f25b0f092231ec",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "SWDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "SWCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "NRST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "b84fc4e48ecd3f45": {
+      "props": {
+        "Footprint": "d94e5469b3e29ed9",
+        "Designator": "J2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C492401",
+        "Manufacturer": "XFCN(兴飞)",
+        "Manufacturer Part": "PZ254V-11-02P",
+        "Catalog Device Source": "99b1039acd624894acb0c01cac9f07f5",
+        "Value": "1x02 2.54",
+        "Name": "1x02 2.54",
+        "Add into BOM": "yes",
+        "Unique ID": "b84fc4e48ecd3f45",
+        "Channel ID": "$1I4",
+        "DeviceName": "1x02 2.54",
+        "FootprintName": "PinHeader_1x02_P2.54mm_Vertical",
+        "Device": "fd1d5b47fdde6692",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "99619e8955c222fb": {
+      "props": {
+        "Footprint": "4a37553c3e898e6f",
+        "Designator": "J1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C12074",
+        "Manufacturer": "HANRUN(汉仁)",
+        "Manufacturer Part": "HR911105A",
+        "Catalog Device Source": "2e885c0ce7204691b1040f25216c14e0",
+        "Value": "HR911105A",
+        "Name": "HR911105A",
+        "Add into BOM": "yes",
+        "Unique ID": "99619e8955c222fb",
+        "Channel ID": "$1I3",
+        "DeviceName": "HR911105A",
+        "FootprintName": "RJ45_Hanrun_HR911105A_Horizontal",
+        "Device": "0e65897e7566d223",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "TX_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "TX_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "RX_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "RX_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "SH": {
+          "name": "",
+          "number": "SH",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "": {
+          "name": "",
+          "number": "",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "7856a783cd017b8b": {
+      "props": {
+        "Footprint": "3b88b43d08dab170",
+        "Designator": "U2",
+        "Supplier": "LCSC",
+        "Supplier Part": "C621424",
+        "Manufacturer": "MICROCHIP(美国微芯)",
+        "Manufacturer Part": "LAN8742A-CZ-TR",
+        "Catalog Device Source": "602238035b9742e9b55cfddcce9047cf",
+        "Value": "LAN8742A-CZ-TR",
+        "Name": "LAN8742A-CZ-TR",
+        "Add into BOM": "yes",
+        "Unique ID": "7856a783cd017b8b",
+        "Channel ID": "$1I2",
+        "DeviceName": "LAN8742A-CZ-TR",
+        "FootprintName": "VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm",
+        "Device": "eccffb1c66dd779b",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "INTSEL",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "REGOFF",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "REF_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "VDDCR",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "RXD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "RXD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "PHYAD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "CRS_DV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "MDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "MDC",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "PHY_RST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "TXEN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "TXD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "18": {
+          "name": "",
+          "number": "18",
+          "net": "TXD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "19": {
+          "name": "",
+          "number": "19",
+          "net": "PHY_A",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "20": {
+          "name": "",
+          "number": "20",
+          "net": "TX_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "21": {
+          "name": "",
+          "number": "21",
+          "net": "TX_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "22": {
+          "name": "",
+          "number": "22",
+          "net": "RX_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "23": {
+          "name": "",
+          "number": "23",
+          "net": "RX_P",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "24": {
+          "name": "",
+          "number": "24",
+          "net": "RBIAS",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "25": {
+          "name": "",
+          "number": "25",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    },
+    "e4e9eee0e81f5ad9": {
+      "props": {
+        "Footprint": "b4a7b9237329a5d0",
+        "Designator": "U1",
+        "Supplier": "LCSC",
+        "Supplier Part": "C114408",
+        "Manufacturer": "ST(意法半导体)",
+        "Manufacturer Part": "STM32H743ZIT6",
+        "Catalog Device Source": "b135b21d32144291bccfb59876e9bb3d",
+        "Value": "STM32H743ZIT6",
+        "Name": "STM32H743ZIT6",
+        "Add into BOM": "yes",
+        "Unique ID": "e4e9eee0e81f5ad9",
+        "Channel ID": "$1I1",
+        "DeviceName": "STM32H743ZIT6",
+        "FootprintName": "LQFP-144_20x20mm_P0.5mm",
+        "Device": "5299a5d6653ba0ff",
+        "Group ID": "",
+        "Reuse Block": "",
+        "PCB Layer": "TopLayer",
+        "Convert to PCB": "yes"
+      },
+      "footprintAttrKeys": [],
+      "pinInfoMap": {
+        "1": {
+          "name": "",
+          "number": "1",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "2": {
+          "name": "",
+          "number": "2",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "3": {
+          "name": "",
+          "number": "3",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "4": {
+          "name": "",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "5": {
+          "name": "",
+          "number": "5",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "6": {
+          "name": "",
+          "number": "6",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "7": {
+          "name": "",
+          "number": "7",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "8": {
+          "name": "",
+          "number": "8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "9": {
+          "name": "",
+          "number": "9",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "10": {
+          "name": "",
+          "number": "10",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "11": {
+          "name": "",
+          "number": "11",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "12": {
+          "name": "",
+          "number": "12",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "13": {
+          "name": "",
+          "number": "13",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "14": {
+          "name": "",
+          "number": "14",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "15": {
+          "name": "",
+          "number": "15",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "16": {
+          "name": "",
+          "number": "16",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "17": {
+          "name": "",
+          "number": "17",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "18": {
+          "name": "",
+          "number": "18",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "19": {
+          "name": "",
+          "number": "19",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "20": {
+          "name": "",
+          "number": "20",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "21": {
+          "name": "",
+          "number": "21",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "22": {
+          "name": "",
+          "number": "22",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "23": {
+          "name": "",
+          "number": "23",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "24": {
+          "name": "",
+          "number": "24",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "25": {
+          "name": "",
+          "number": "25",
+          "net": "NRST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "26": {
+          "name": "",
+          "number": "26",
+          "net": "ADC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "27": {
+          "name": "",
+          "number": "27",
+          "net": "MDC",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "28": {
+          "name": "",
+          "number": "28",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "29": {
+          "name": "",
+          "number": "29",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "30": {
+          "name": "",
+          "number": "30",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "31": {
+          "name": "",
+          "number": "31",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "32": {
+          "name": "",
+          "number": "32",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "33": {
+          "name": "",
+          "number": "33",
+          "net": "VDDA",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "34": {
+          "name": "",
+          "number": "34",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "35": {
+          "name": "",
+          "number": "35",
+          "net": "REF_M",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "36": {
+          "name": "",
+          "number": "36",
+          "net": "MDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "37": {
+          "name": "",
+          "number": "37",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "38": {
+          "name": "",
+          "number": "38",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "39": {
+          "name": "",
+          "number": "39",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "40": {
+          "name": "",
+          "number": "40",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "41": {
+          "name": "",
+          "number": "41",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "42": {
+          "name": "",
+          "number": "42",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "43": {
+          "name": "",
+          "number": "43",
+          "net": "CRS_DV",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "44": {
+          "name": "",
+          "number": "44",
+          "net": "RXD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "45": {
+          "name": "",
+          "number": "45",
+          "net": "RXD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "46": {
+          "name": "",
+          "number": "46",
+          "net": "PHY_RST",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "47": {
+          "name": "",
+          "number": "47",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "48": {
+          "name": "",
+          "number": "48",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "49": {
+          "name": "",
+          "number": "49",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "50": {
+          "name": "",
+          "number": "50",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "51": {
+          "name": "",
+          "number": "51",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "52": {
+          "name": "",
+          "number": "52",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "53": {
+          "name": "",
+          "number": "53",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "54": {
+          "name": "",
+          "number": "54",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "55": {
+          "name": "",
+          "number": "55",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "56": {
+          "name": "",
+          "number": "56",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "57": {
+          "name": "",
+          "number": "57",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "58": {
+          "name": "",
+          "number": "58",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "59": {
+          "name": "",
+          "number": "59",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "60": {
+          "name": "",
+          "number": "60",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "61": {
+          "name": "",
+          "number": "61",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "62": {
+          "name": "",
+          "number": "62",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "63": {
+          "name": "",
+          "number": "63",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "64": {
+          "name": "",
+          "number": "64",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "65": {
+          "name": "",
+          "number": "65",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "66": {
+          "name": "",
+          "number": "66",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "67": {
+          "name": "",
+          "number": "67",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "68": {
+          "name": "",
+          "number": "68",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "69": {
+          "name": "",
+          "number": "69",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "70": {
+          "name": "",
+          "number": "70",
+          "net": "TXEN",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "71": {
+          "name": "",
+          "number": "71",
+          "net": "VCAP71",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "72": {
+          "name": "",
+          "number": "72",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "73": {
+          "name": "",
+          "number": "73",
+          "net": "TXD0",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "74": {
+          "name": "",
+          "number": "74",
+          "net": "TXD1",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "75": {
+          "name": "",
+          "number": "75",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "76": {
+          "name": "",
+          "number": "76",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "77": {
+          "name": "",
+          "number": "77",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "78": {
+          "name": "",
+          "number": "78",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "79": {
+          "name": "",
+          "number": "79",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "80": {
+          "name": "",
+          "number": "80",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "81": {
+          "name": "",
+          "number": "81",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "82": {
+          "name": "",
+          "number": "82",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "83": {
+          "name": "",
+          "number": "83",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "84": {
+          "name": "",
+          "number": "84",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "85": {
+          "name": "",
+          "number": "85",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "86": {
+          "name": "",
+          "number": "86",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "87": {
+          "name": "",
+          "number": "87",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "88": {
+          "name": "",
+          "number": "88",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "89": {
+          "name": "",
+          "number": "89",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "90": {
+          "name": "",
+          "number": "90",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "91": {
+          "name": "",
+          "number": "91",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "92": {
+          "name": "",
+          "number": "92",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "93": {
+          "name": "",
+          "number": "93",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "94": {
+          "name": "",
+          "number": "94",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "95": {
+          "name": "",
+          "number": "95",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "96": {
+          "name": "",
+          "number": "96",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "97": {
+          "name": "",
+          "number": "97",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "98": {
+          "name": "",
+          "number": "98",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "99": {
+          "name": "",
+          "number": "99",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "100": {
+          "name": "",
+          "number": "100",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "101": {
+          "name": "",
+          "number": "101",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "102": {
+          "name": "",
+          "number": "102",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "103": {
+          "name": "",
+          "number": "103",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "104": {
+          "name": "",
+          "number": "104",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "105": {
+          "name": "",
+          "number": "105",
+          "net": "SWDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "106": {
+          "name": "",
+          "number": "106",
+          "net": "VCAP106",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "107": {
+          "name": "",
+          "number": "107",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "108": {
+          "name": "",
+          "number": "108",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "109": {
+          "name": "",
+          "number": "109",
+          "net": "SWCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "110": {
+          "name": "",
+          "number": "110",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "111": {
+          "name": "",
+          "number": "111",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "112": {
+          "name": "",
+          "number": "112",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "113": {
+          "name": "",
+          "number": "113",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "114": {
+          "name": "",
+          "number": "114",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "115": {
+          "name": "",
+          "number": "115",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "116": {
+          "name": "",
+          "number": "116",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "117": {
+          "name": "",
+          "number": "117",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "118": {
+          "name": "",
+          "number": "118",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "119": {
+          "name": "",
+          "number": "119",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "120": {
+          "name": "",
+          "number": "120",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "121": {
+          "name": "",
+          "number": "121",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "122": {
+          "name": "",
+          "number": "122",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "123": {
+          "name": "",
+          "number": "123",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "124": {
+          "name": "",
+          "number": "124",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "125": {
+          "name": "",
+          "number": "125",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "126": {
+          "name": "",
+          "number": "126",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "127": {
+          "name": "",
+          "number": "127",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "128": {
+          "name": "",
+          "number": "128",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "129": {
+          "name": "",
+          "number": "129",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "130": {
+          "name": "",
+          "number": "130",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "131": {
+          "name": "",
+          "number": "131",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "132": {
+          "name": "",
+          "number": "132",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "133": {
+          "name": "",
+          "number": "133",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "134": {
+          "name": "",
+          "number": "134",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "135": {
+          "name": "",
+          "number": "135",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "136": {
+          "name": "",
+          "number": "136",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "137": {
+          "name": "",
+          "number": "137",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "138": {
+          "name": "",
+          "number": "138",
+          "net": "BOOT",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "139": {
+          "name": "",
+          "number": "139",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "140": {
+          "name": "",
+          "number": "140",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "141": {
+          "name": "",
+          "number": "141",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "142": {
+          "name": "",
+          "number": "142",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "143": {
+          "name": "",
+          "number": "143",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        },
+        "144": {
+          "name": "",
+          "number": "144",
+          "net": "3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": ""
+        }
+      },
+      "altLibs": {}
+    }
+  },
+  "designRule": {
+    "trackPhysics": {
+      "trackWidth": {
+        "name": "trackWidth",
+        "isDefault": true,
+        "unit": "mm",
+        "strokeValue": {
+          "1": {
+            "default": 0.254,
+            "min": 0.127,
+            "max": 2.54
+          }
+        }
+      }
+    },
+    "netRule": {
+      "XO": {
+        "net": "XO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "WIPER": {
+        "net": "WIPER",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RBIAS": {
+        "net": "RBIAS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RX_P": {
+        "net": "RX_P",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RX_N": {
+        "net": "RX_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TX_P": {
+        "net": "TX_P",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TX_N": {
+        "net": "TX_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PHYAD0": {
+        "net": "PHYAD0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VDDCR": {
+        "net": "VDDCR",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "REF_P": {
+        "net": "REF_P",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "REGOFF": {
+        "net": "REGOFF",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "INTSEL": {
+        "net": "INTSEL",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PHY_A": {
+        "net": "PHY_A",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BOOT": {
+        "net": "BOOT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWCLK": {
+        "net": "SWCLK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VCAP106": {
+        "net": "VCAP106",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWDIO": {
+        "net": "SWDIO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TXD1": {
+        "net": "TXD1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TXD0": {
+        "net": "TXD0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VCAP71": {
+        "net": "VCAP71",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TXEN": {
+        "net": "TXEN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PHY_RST": {
+        "net": "PHY_RST",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RXD1": {
+        "net": "RXD1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RXD0": {
+        "net": "RXD0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CRS_DV": {
+        "net": "CRS_DV",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "MDIO": {
+        "net": "MDIO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "REF_M": {
+        "net": "REF_M",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "VDDA": {
+        "net": "VDDA",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "MDC": {
+        "net": "MDC",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ADC_IN": {
+        "net": "ADC_IN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "NRST": {
+        "net": "NRST",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GND": {
+        "net": "GND",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "3V3": {
+        "net": "3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      }
+    }
+  },
+  "netClass": {},
+  "equalLengthNetGroup": {},
+  "differentialPair": {},
+  "differentialPairGroups": {}
+}

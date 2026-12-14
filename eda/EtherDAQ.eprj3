@@ -1,0 +1,56 @@
+{
+  "name": "EtherDAQ",
+  "uuid": "0cbd52135baf4ee0",
+  "format": "folder",
+  "boards": [],
+  "config": {
+    "defaultSheet": "f0be89a04546655b",
+    "settings": {}
+  },
+  "default_sheet": "f0be89a04546655b",
+  "profile": {
+    "boards": {
+      "525b9e86358a6e2f": {
+        "uuid": "525b9e86358a6e2f",
+        "title": "EtherDAQ",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "c3595c3dff3a0808": {
+        "uuid": "c3595c3dff3a0808",
+        "name": "Control",
+        "board": "525b9e86358a6e2f",
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      }
+    },
+    "sheets": {
+      "f0be89a04546655b": {
+        "uuid": "f0be89a04546655b",
+        "title": "Control",
+        "schematic_uuid": "c3595c3dff3a0808",
+        "zIndex": 1,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      }
+    },
+    "pcbs": {
+      "9c28dc261c8d4d39": {
+        "uuid": "9c28dc261c8d4d39",
+        "title": "EtherDAQ",
+        "board": "525b9e86358a6e2f",
+        "source": "",
+        "version": "1797215296326",
+        "updateTime": 1797215296326
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

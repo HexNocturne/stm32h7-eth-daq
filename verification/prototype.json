@@ -1,0 +1,198 @@
+{
+  "documentUuid": "9c28dc261c8d4d39",
+  "mode": "preview",
+  "layerCount": 6,
+  "copper": [
+    {
+      "id": 1,
+      "name": "Top Layer",
+      "outer": true,
+      "material": "1 oz",
+      "thicknessMm": 0.035,
+      "labelOz": 1,
+      "estimatedOz": 1,
+      "expectedOz": 1,
+      "matches": true
+    },
+    {
+      "id": 15,
+      "name": "Inner1",
+      "outer": false,
+      "material": "0.5 oz",
+      "thicknessMm": 0.0175,
+      "labelOz": 0.5,
+      "estimatedOz": 0.5,
+      "expectedOz": 0.5,
+      "matches": true
+    },
+    {
+      "id": 16,
+      "name": "Inner2",
+      "outer": false,
+      "material": "0.5 oz",
+      "thicknessMm": 0.0175,
+      "labelOz": 0.5,
+      "estimatedOz": 0.5,
+      "expectedOz": 0.5,
+      "matches": true
+    },
+    {
+      "id": 17,
+      "name": "Inner3",
+      "outer": false,
+      "material": "0.5 oz",
+      "thicknessMm": 0.0175,
+      "labelOz": 0.5,
+      "estimatedOz": 0.5,
+      "expectedOz": 0.5,
+      "matches": true
+    },
+    {
+      "id": 18,
+      "name": "Inner4",
+      "outer": false,
+      "material": "0.5 oz",
+      "thicknessMm": 0.0175,
+      "labelOz": 0.5,
+      "estimatedOz": 0.5,
+      "expectedOz": 0.5,
+      "matches": true
+    },
+    {
+      "id": 2,
+      "name": "Bottom Layer",
+      "outer": true,
+      "material": "1 oz",
+      "thicknessMm": 0.035,
+      "labelOz": 1,
+      "estimatedOz": 1,
+      "expectedOz": 1,
+      "matches": true
+    }
+  ],
+  "unit": "mm",
+  "changes": [
+    {
+      "label": "Track min",
+      "before": 0.127,
+      "after": 0.15
+    },
+    {
+      "label": "Via pad min",
+      "before": 0.49999899999999997,
+      "after": 0.6
+    },
+    {
+      "label": "Board Outline/Track",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/SMD Pad",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/TH Pad",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/SMD Test Point",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/TH Test Point",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/Via",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/Fill Region/Teardrop",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Board Outline/Copper/Plane Zone",
+      "before": 0.254,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/Track",
+      "before": 0.29972,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/SMD Pad",
+      "before": 0.15239999999999998,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/TH Pad",
+      "before": 0.15239999999999998,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/SMD Test Point",
+      "before": 0.15239999999999998,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/TH Test Point",
+      "before": 0.15239999999999998,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/Via",
+      "before": 0.15239999999999998,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/Fill Region/Teardrop",
+      "before": 0.15239999999999998,
+      "after": 0.3
+    },
+    {
+      "label": "Slot Region/Copper/Plane Zone",
+      "before": 0.254,
+      "after": 0.3
+    }
+  ],
+  "findings": [],
+  "limitations": [],
+  "profile": "6L-FR4",
+  "netConstraints": {},
+  "configuration": {
+    "requested": "preview",
+    "blockers": []
+  },
+  "drillDensity": {
+    "holes": 173,
+    "areaMm2": 5016.000032,
+    "perM2": 34490,
+    "basis": "过孔和圆形焊盘孔，按板框面积估算"
+  },
+  "coverage": {
+    "routeObjects": 333,
+    "vias": 147,
+    "outlineObjects": 1
+  },
+  "nativeDrc": {
+    "state": "passed",
+    "failedItems": 0,
+    "total": 0,
+    "violations": []
+  },
+  "findingCount": 0,
+  "countsByRule": {},
+  "page": {
+    "offset": 0,
+    "limit": 5000,
+    "nextOffset": null
+  }
+}

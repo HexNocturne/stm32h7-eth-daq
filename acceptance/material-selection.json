@@ -1,0 +1,272 @@
+[
+  {
+    "mount": "smd",
+    "manufacturer": "ST(意法半导体)",
+    "mpn": "STM32H743ZIT6",
+    "boardValue": "STM32H743ZIT6",
+    "boardFootprint": "LQFP-144_20x20mm_P0.5mm",
+    "code": "C114408",
+    "references": [
+      "U1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "MICROCHIP(美国微芯)",
+    "mpn": "LAN8742A-CZ-TR",
+    "boardValue": "LAN8742A-CZ-TR",
+    "boardFootprint": "VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm",
+    "code": "C621424",
+    "references": [
+      "U2"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "HANRUN(汉仁)",
+    "mpn": "HR911105A",
+    "boardValue": "HR911105A",
+    "boardFootprint": "RJ45_Hanrun_HR911105A_Horizontal",
+    "code": "C12074",
+    "references": [
+      "J1"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "XFCN(兴飞)",
+    "mpn": "PZ254V-11-02P",
+    "boardValue": "1x02 2.54",
+    "boardFootprint": "PinHeader_1x02_P2.54mm_Vertical",
+    "code": "C492401",
+    "references": [
+      "J2"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "XFCN(兴飞)",
+    "mpn": "PZ254V-11-05P",
+    "boardValue": "1x05 2.54",
+    "boardFootprint": "PinHeader_1x05_P2.54mm_Vertical",
+    "code": "C492404",
+    "references": [
+      "J3"
+    ]
+  },
+  {
+    "mount": "throughHole",
+    "manufacturer": "BOURNS",
+    "mpn": "3296W-1-103",
+    "boardValue": "10k 3296W",
+    "boardFootprint": "Potentiometer_Bourns_3296W_Vertical",
+    "code": "C5892179",
+    "references": [
+      "RV1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "HELE(台湾加高)",
+    "mpn": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃",
+    "boardValue": "50 MHz",
+    "boardFootprint": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+    "code": "C160451",
+    "references": [
+      "Y1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "YAGEO(国巨)",
+    "mpn": "CC0603KRX7R9BB104",
+    "boardValue": "100n",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C14663",
+    "references": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C11",
+      "C12",
+      "C13",
+      "C17",
+      "C21",
+      "C22",
+      "C23",
+      "C25",
+      "C26",
+      "C27",
+      "C30",
+      "C31",
+      "C33"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL10A225KP8NNNC",
+    "boardValue": "2u2",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C1607",
+    "references": [
+      "C14",
+      "C15"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL10A105KB8NNNC",
+    "boardValue": "1u",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C15849",
+    "references": [
+      "C16",
+      "C18",
+      "C28"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL10A475KO8NNNC",
+    "boardValue": "4u7",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C19666",
+    "references": [
+      "C19",
+      "C32"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL21A106KAYNNNE",
+    "boardValue": "10u",
+    "boardFootprint": "C_0805_2012Metric",
+    "code": "C15850",
+    "references": [
+      "C20",
+      "C24"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1001T5E",
+    "boardValue": "1k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C21190",
+    "references": [
+      "R1"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1002T5E",
+    "boardValue": "10k",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C25804",
+    "references": [
+      "R2",
+      "R3",
+      "R12"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "muRata(村田)",
+    "mpn": "BLM18AG601SN1D",
+    "boardValue": "600R @100M",
+    "boardFootprint": "L_0603_1608Metric",
+    "code": "C19330",
+    "references": [
+      "L1",
+      "L2"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "SAMSUNG(三星)",
+    "mpn": "CL10C471JB8NNNC",
+    "boardValue": "470p",
+    "boardFootprint": "C_0603_1608Metric",
+    "code": "C27694",
+    "references": [
+      "C29"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1212T5E",
+    "boardValue": "12k1",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C22864",
+    "references": [
+      "R4"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF4701T5E",
+    "boardValue": "4k7",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C23162",
+    "references": [
+      "R5",
+      "R6",
+      "R7",
+      "R8",
+      "R9",
+      "R10"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF1501T5E",
+    "boardValue": "1k5",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C22843",
+    "references": [
+      "R11"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF220JT5E",
+    "boardValue": "22R",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C23345",
+    "references": [
+      "R13",
+      "R14"
+    ]
+  },
+  {
+    "mount": "smd",
+    "manufacturer": "UNI-ROYAL(厚声)",
+    "mpn": "0603WAF499JT5E",
+    "boardValue": "49R9",
+    "boardFootprint": "R_0603_1608Metric",
+    "code": "C23185",
+    "references": [
+      "R15",
+      "R16",
+      "R17",
+      "R18"
+    ]
+  }
+]

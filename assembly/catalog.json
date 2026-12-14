@@ -1,0 +1,297 @@
+{
+  "source": "LCEDA Pro 4.1.128 / lib_Device",
+  "stockAndPlacementEligibility": "not verified",
+  "items": [
+    {
+      "references": [
+        "U1"
+      ],
+      "code": "C114408",
+      "mpn": "STM32H743ZIT6",
+      "manufacturer": "ST(意法半导体)",
+      "deviceUuid": "b135b21d32144291bccfb59876e9bb3d",
+      "footprint": "LQFP-144_L20.0-W20.0-P0.50-LS22.0-BL",
+      "modelUuid": "4b55735481674d0c808bacd550892b80",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "U2"
+      ],
+      "code": "C621424",
+      "mpn": "LAN8742A-CZ-TR",
+      "manufacturer": "MICROCHIP(美国微芯)",
+      "deviceUuid": "602238035b9742e9b55cfddcce9047cf",
+      "footprint": "QFN-24_L4.0-W4.0-P0.50-TL-EP2.5",
+      "modelUuid": "0429c42c88eb4575a2d4a5142e6e6327",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "code": "C12074",
+      "mpn": "HR911105A",
+      "manufacturer": "HANRUN(汉仁)",
+      "deviceUuid": "2e885c0ce7204691b1040f25216c14e0",
+      "footprint": "RJ45-TH_HR911105A",
+      "modelUuid": "269ece015cf14129b359f9a66aa2dc0d",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "code": "C492401",
+      "mpn": "PZ254V-11-02P",
+      "manufacturer": "XFCN(兴飞)",
+      "deviceUuid": "99b1039acd624894acb0c01cac9f07f5",
+      "footprint": "插件,P=2.54mm",
+      "modelUuid": "e35305ec3aa84b66b849f914b715e73f",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "code": "C492404",
+      "mpn": "PZ254V-11-05P",
+      "manufacturer": "XFCN(兴飞)",
+      "deviceUuid": "a39f9c9126e24625a6e7edb3fdff00c6",
+      "footprint": "HDR-TH_5P-P2.54-V-M",
+      "modelUuid": "47d466e4a34f4fc5bc626cf773a24dd5",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "RV1"
+      ],
+      "code": "C5892179",
+      "mpn": "3296W-1-103",
+      "manufacturer": "BOURNS",
+      "deviceUuid": "ac65c90001c44c5abe25b9db7d9ea576",
+      "footprint": "RES-ADJ-TH_3296W",
+      "modelUuid": "3664f7b541aa4725a8b6d3b7a961f078",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "Y1"
+      ],
+      "code": "C160451",
+      "mpn": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃",
+      "manufacturer": "HELE(台湾加高)",
+      "deviceUuid": "d84dc88559bb4003b1dc95dd10008786",
+      "footprint": "OSC-SMD_4P-L3.2-W2.5-BL",
+      "modelUuid": "ae22b8d143894765bc8100c37cb6356f",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "C1",
+        "C2",
+        "C3",
+        "C4",
+        "C5",
+        "C6",
+        "C7",
+        "C8",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "C13",
+        "C17",
+        "C21",
+        "C22",
+        "C23",
+        "C25",
+        "C26",
+        "C27",
+        "C30",
+        "C31",
+        "C33"
+      ],
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "manufacturer": "YAGEO(国巨)",
+      "deviceUuid": "96b39256cc3f4d80bd3b503deb4f3328",
+      "footprint": "0603",
+      "modelUuid": "ac125912035d415993ca9572d50418b1",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "C14",
+        "C15"
+      ],
+      "code": "C1607",
+      "mpn": "CL10A225KP8NNNC",
+      "manufacturer": "SAMSUNG(三星)",
+      "deviceUuid": "c65936edd6734de99a636a2af666aaf4",
+      "footprint": "C0603",
+      "modelUuid": "ac125912035d415993ca9572d50418b1",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "C16",
+        "C18",
+        "C28"
+      ],
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "manufacturer": "SAMSUNG(三星)",
+      "deviceUuid": "f4744ff7405a46a48e360c2c6fadeca3",
+      "footprint": "C0603",
+      "modelUuid": "ac125912035d415993ca9572d50418b1",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "C19",
+        "C32"
+      ],
+      "code": "C19666",
+      "mpn": "CL10A475KO8NNNC",
+      "manufacturer": "SAMSUNG(三星)",
+      "deviceUuid": "9d6a8d9b94504b8e8615128aa8b87628",
+      "footprint": "0603",
+      "modelUuid": "ac125912035d415993ca9572d50418b1",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "C20",
+        "C24"
+      ],
+      "code": "C15850",
+      "mpn": "CL21A106KAYNNNE",
+      "manufacturer": "SAMSUNG(三星)",
+      "deviceUuid": "8c1f4a9e9d204b148b36ce719c891bd1",
+      "footprint": "0805",
+      "modelUuid": "1ba041120af144c991958decab20d241",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
+      "footprint": "0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "R2",
+        "R3",
+        "R12"
+      ],
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "b948db94476e4027ac8953235755ec96",
+      "footprint": "R0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "L1",
+        "L2"
+      ],
+      "code": "C19330",
+      "mpn": "BLM18AG601SN1D",
+      "manufacturer": "muRata(村田)",
+      "deviceUuid": "9f5e19334fd64fd79ea5377a24f5bcdd",
+      "footprint": "L0603",
+      "modelUuid": "2bc5ec593d464d6ba9807aec0b5673c2",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "C29"
+      ],
+      "code": "C27694",
+      "mpn": "CL10C471JB8NNNC",
+      "manufacturer": "SAMSUNG(三星)",
+      "deviceUuid": "e35688f5d6004967b6c365f23e7ca2c1",
+      "footprint": "C0603",
+      "modelUuid": "ac125912035d415993ca9572d50418b1",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "R4"
+      ],
+      "code": "C22864",
+      "mpn": "0603WAF1212T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "ffd2f9f7820947a1bc8dfa87d8d99df1",
+      "footprint": "R0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Extended Part"
+    },
+    {
+      "references": [
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ],
+      "code": "C23162",
+      "mpn": "0603WAF4701T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "0f0661658cdd4f45888ea39caf7e9650",
+      "footprint": "R0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "R11"
+      ],
+      "code": "C22843",
+      "mpn": "0603WAF1501T5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "ae1fd0474a7d4c19b0f0085334471738",
+      "footprint": "R0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "R13",
+        "R14"
+      ],
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "dc350a4449fc446cb76492694e54aa4c",
+      "footprint": "R0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Basic Part"
+    },
+    {
+      "references": [
+        "R15",
+        "R16",
+        "R17",
+        "R18"
+      ],
+      "code": "C23185",
+      "mpn": "0603WAF499JT5E",
+      "manufacturer": "UNI-ROYAL(厚声)",
+      "deviceUuid": "97c0dcd81ffe4c4ea4d81fe5ab7bcee8",
+      "footprint": "R0603",
+      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
+      "smtClass": "Basic Part"
+    }
+  ]
+}

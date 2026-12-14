@@ -1,0 +1,164 @@
+{
+  "impedance": [
+    {
+      "pair": [
+        "TX_P",
+        "TX_N"
+      ],
+      "targetOhm": 100,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "pair": [
+        "RX_P",
+        "RX_N"
+      ],
+      "targetOhm": 100,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "REF_M",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "REF_P",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "XO",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "TXD0",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "TXD1",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "TXEN",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "RXD0",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "RXD1",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    },
+    {
+      "net": "CRS_DV",
+      "targetOhm": 50,
+      "tolerancePercent": 10,
+      "referenceNet": "GND",
+      "references": {
+        "1": [
+          15
+        ],
+        "2": [
+          18
+        ]
+      }
+    }
+  ]
+}

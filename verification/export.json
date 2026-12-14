@@ -1,0 +1,241 @@
+{
+  "uuid": "9c28dc261c8d4d39",
+  "stack": {
+    "layers": [
+      {
+        "layerId": 3,
+        "layerName": "Top Silkscreen Layer",
+        "layerType": "TOP_SILK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1
+      },
+      {
+        "layerId": 7,
+        "layerName": "Top Paste Mask Layer",
+        "layerType": "TOP_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 2
+      },
+      {
+        "layerId": 5,
+        "layerName": "Top Solder Mask Layer",
+        "layerType": "TOP_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 3
+      },
+      {
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "layerType": "TOP",
+        "kind": "copper",
+        "material": "1 oz",
+        "thickness": 1.377952755905512,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1000
+      },
+      {
+        "layerId": 361,
+        "layerName": "Dielectric1",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 4.92126,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1001
+      },
+      {
+        "layerId": 15,
+        "layerName": "Inner1",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1002
+      },
+      {
+        "layerId": 362,
+        "layerName": "Dielectric2",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 8.26772,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1003
+      },
+      {
+        "layerId": 16,
+        "layerName": "Inner2",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1004
+      },
+      {
+        "layerId": 363,
+        "layerName": "Dielectric3",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 31.10236,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1005
+      },
+      {
+        "layerId": 17,
+        "layerName": "Inner3",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1006
+      },
+      {
+        "layerId": 364,
+        "layerName": "Dielectric4",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 8.26772,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1007
+      },
+      {
+        "layerId": 18,
+        "layerName": "Inner4",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1008
+      },
+      {
+        "layerId": 365,
+        "layerName": "Dielectric5",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 4.92126,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1009
+      },
+      {
+        "layerId": 2,
+        "layerName": "Bottom Layer",
+        "layerType": "BOTTOM",
+        "kind": "copper",
+        "material": "1 oz",
+        "thickness": 1.377952755905512,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1010
+      },
+      {
+        "layerId": 6,
+        "layerName": "Bottom Solder Mask Layer",
+        "layerType": "BOT_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 10000
+      },
+      {
+        "layerId": 8,
+        "layerName": "Bottom Paste Mask Layer",
+        "layerType": "BOT_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10001
+      },
+      {
+        "layerId": 4,
+        "layerName": "Bottom Silkscreen Layer",
+        "layerType": "BOT_SILK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10002
+      }
+    ],
+    "totalThickness": 63.780131023622054,
+    "unit": "mil"
+  },
+  "nativeDfm": {
+    "availability": {
+      "available": false,
+      "reason": "NOT_PRIVATE",
+      "buildType": "unknown"
+    }
+  },
+  "pinCheck": {
+    "status": "passed",
+    "schematicRefs": 60,
+    "pcbRefs": 60,
+    "schematicPins": 302,
+    "pcbPins": 302,
+    "unnumberedNetlessEntries": {
+      "schematic": [],
+      "pcb": [
+        "J1"
+      ]
+    },
+    "errors": [],
+    "differences": []
+  },
+  "sha256": {
+    "gerber.zip": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
+    "board.356": "21c532b9c49c8db78c6e82a64afc19d662bfd592075c6df01790afa764ee053a",
+    "pcb-netlist.json": "e71496263720bee3eda5d406987a3b429b5a8d496ec7ad969630d136a81e6d9d",
+    "schematic-netlist.json": "73caf707b586024e21fe3584508b4464f842bdbb5cdb47b3e4c44b0b7d0f9ed8"
+  }
+}

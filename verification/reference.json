@@ -1,0 +1,482 @@
+{
+  "status": "review",
+  "issues": [
+    {
+      "net": "TX_P",
+      "id": "15f36677754e6b62",
+      "positionMm": [
+        31.307143206911164,
+        16.260078430634074
+      ],
+      "layer": 1,
+      "nearestSameNetDrill": {
+        "net": "TX_P",
+        "centerMm": [
+          30.50000000000004,
+          15.500000000000012
+        ],
+        "distanceMm": 1.10869264324154
+      },
+      "nearestOtherDrill": {
+        "net": "TX_N",
+        "centerMm": [
+          31.759999999999977,
+          18.03999999999998
+        ],
+        "distanceMm": 1.836627362352167
+      },
+      "missingGroundMm2": 0.0821050414504264,
+      "missingTraceMm": 0.0
+    },
+    {
+      "net": "TXD0",
+      "id": "0940db4ed850e002",
+      "positionMm": [
+        31.3344539575449,
+        27.720643352644345
+      ],
+      "layer": 2,
+      "nearestSameNetDrill": {
+        "net": "TXD0",
+        "centerMm": [
+          31.29758999999999,
+          28.28780999999996
+        ],
+        "distanceMm": 0.5683634024446711
+      },
+      "nearestOtherDrill": {
+        "net": "TXEN",
+        "centerMm": [
+          30.72344999999998,
+          27.608629999999977
+        ],
+        "distanceMm": 0.6211866284025969
+      },
+      "missingGroundMm2": 7.104473456716292e-05,
+      "missingTraceMm": 0.0
+    },
+    {
+      "net": "TXEN",
+      "id": "fb21f74eee26de46",
+      "positionMm": [
+        30.679363818002077,
+        28.173532558799316
+      ],
+      "layer": 1,
+      "nearestSameNetDrill": {
+        "net": "TXEN",
+        "centerMm": [
+          30.72344999999998,
+          27.608629999999977
+        ],
+        "distanceMm": 0.5666202364734189
+      },
+      "nearestOtherDrill": {
+        "net": "TXD0",
+        "centerMm": [
+          31.29758999999999,
+          28.28780999999996
+        ],
+        "distanceMm": 0.6286994080441639
+      },
+      "missingGroundMm2": 1.5846595790556237e-05,
+      "missingTraceMm": 0.0
+    },
+    {
+      "net": "TXEN",
+      "id": "63d62e374e6ce53b",
+      "positionMm": [
+        31.181283923130607,
+        27.26777011192803
+      ],
+      "layer": 2,
+      "nearestSameNetDrill": {
+        "net": "TXEN",
+        "centerMm": [
+          30.72344999999998,
+          27.608629999999977
+        ],
+        "distanceMm": 0.5707866190316679
+      },
+      "nearestOtherDrill": {
+        "net": "PHY_A",
+        "centerMm": [
+          31.22313999999996,
+          26.60440999999998
+        ],
+        "distanceMm": 0.6646792980589121
+      },
+      "missingGroundMm2": 0.0006905026533314314,
+      "missingTraceMm": 0.0
+    }
+  ],
+  "checkedSegments": 148,
+  "groundIslandMm2": {
+    ".g1": 4688.616034082873,
+    ".g4": 4688.616034082873
+  },
+  "exclusions": [
+    {
+      "net": "TX_N",
+      "id": "9911b658e4da9d31",
+      "center": [
+        31.759999999999977,
+        18.03999999999998
+      ],
+      "radiusMm": 1.02,
+      "affectedMm2": 0.44417
+    },
+    {
+      "net": "TX_P",
+      "id": "15f36677754e6b62",
+      "center": [
+        30.50000000000004,
+        15.500000000000012
+      ],
+      "radiusMm": 1.02,
+      "affectedMm2": 0.450441
+    },
+    {
+      "net": "RX_N",
+      "id": "3aaedde20d16c47a",
+      "center": [
+        36.84000000000004,
+        18.04
+      ],
+      "radiusMm": 1.02,
+      "affectedMm2": 0.44443
+    },
+    {
+      "net": "RX_P",
+      "id": "e90b59aac6d43e72",
+      "center": [
+        33.03999999999998,
+        15.500000000000007
+      ],
+      "radiusMm": 1.02,
+      "affectedMm2": 0.444273
+    },
+    {
+      "net": "TXD0",
+      "id": "0e962cfed494d377",
+      "center": [
+        31.29758999999999,
+        28.28780999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.000552
+    },
+    {
+      "net": "TXD0",
+      "id": "961c84fd331b8e71",
+      "center": [
+        31.29758999999999,
+        28.28780999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230075
+    },
+    {
+      "net": "TXD0",
+      "id": "0b405fd03ab2c03e",
+      "center": [
+        44.43157999999999,
+        37.31807999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "TXD0",
+      "id": "0940db4ed850e002",
+      "center": [
+        31.29758999999999,
+        28.28780999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230234
+    },
+    {
+      "net": "TXD0",
+      "id": "0940db4ed850e002",
+      "center": [
+        31.29758999999999,
+        28.28780999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.0
+    },
+    {
+      "net": "TXD0",
+      "id": "a43b51c55db850f5",
+      "center": [
+        31.29758999999999,
+        28.28780999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.001354
+    },
+    {
+      "net": "TXD0",
+      "id": "356d25fe00a29a4a",
+      "center": [
+        44.43157999999999,
+        37.31807999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230078
+    },
+    {
+      "net": "TXD1",
+      "id": "aec63557bc3dddda",
+      "center": [
+        32.15829999999998,
+        28.350800000000007
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.164823
+    },
+    {
+      "net": "TXD1",
+      "id": "d8ecf22c0c3cb89f",
+      "center": [
+        32.15829999999998,
+        28.350800000000007
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.018448
+    },
+    {
+      "net": "TXD1",
+      "id": "f4ea607295b3cc1b",
+      "center": [
+        43.41240000000002,
+        47.25029999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230078
+    },
+    {
+      "net": "TXD1",
+      "id": "8fc00593daae4f12",
+      "center": [
+        32.15829999999998,
+        28.350800000000007
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230075
+    },
+    {
+      "net": "TXD1",
+      "id": "d0bd33c16075bdbf",
+      "center": [
+        43.41240000000002,
+        47.25029999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "TXEN",
+      "id": "fb21f74eee26de46",
+      "center": [
+        30.72344999999998,
+        27.608629999999977
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.04807
+    },
+    {
+      "net": "TXEN",
+      "id": "fb21f74eee26de46",
+      "center": [
+        30.72344999999998,
+        27.608629999999977
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.0
+    },
+    {
+      "net": "TXEN",
+      "id": "d43fdaffdac9fa3d",
+      "center": [
+        30.72344999999998,
+        27.608629999999977
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.193643
+    },
+    {
+      "net": "TXEN",
+      "id": "aa1acf6ffbc06886",
+      "center": [
+        40.555759999999935,
+        31.89001999999995
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230076
+    },
+    {
+      "net": "TXEN",
+      "id": "63d62e374e6ce53b",
+      "center": [
+        30.72344999999998,
+        27.608629999999977
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230372
+    },
+    {
+      "net": "TXEN",
+      "id": "63d62e374e6ce53b",
+      "center": [
+        30.72344999999998,
+        27.608629999999977
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.0
+    },
+    {
+      "net": "TXEN",
+      "id": "450816c4f4cb2f1a",
+      "center": [
+        40.555759999999935,
+        31.89001999999995
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "RXD1",
+      "id": "e29c931faa73241c",
+      "center": [
+        38.000100000000025,
+        34.18799999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230078
+    },
+    {
+      "net": "RXD1",
+      "id": "7348d937d414c940",
+      "center": [
+        35.75789999999998,
+        31.919599999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.213416
+    },
+    {
+      "net": "RXD1",
+      "id": "77a083b8625026ff",
+      "center": [
+        38.000100000000025,
+        34.18799999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "RXD1",
+      "id": "77a083b8625026ff",
+      "center": [
+        35.75789999999998,
+        31.919599999999996
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "REF_P",
+      "id": "1e7d1331239b3afb",
+      "center": [
+        27.42888999999996,
+        33.460300000000025
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "REF_P",
+      "id": "e47b9735f14c0d4c",
+      "center": [
+        36.70539999999995,
+        30.763499999999954
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "REF_P",
+      "id": "6fd687e2d836bcee",
+      "center": [
+        27.42888999999996,
+        33.460300000000025
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "REF_P",
+      "id": "4c963cc35a091b17",
+      "center": [
+        36.70539999999995,
+        30.763499999999954
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230078
+    },
+    {
+      "net": "MDIO",
+      "id": "9f33211415e83ff3",
+      "center": [
+        27.23749999999999,
+        42.87570000000004
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "MDIO",
+      "id": "7b3014101df41525",
+      "center": [
+        23.33749999999997,
+        46.7757
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.198828
+    },
+    {
+      "net": "MDIO",
+      "id": "d16b04577ff07ba0",
+      "center": [
+        27.23749999999999,
+        42.87570000000004
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230077
+    },
+    {
+      "net": "MDIO",
+      "id": "d16b04577ff07ba0",
+      "center": [
+        23.33749999999997,
+        46.7757
+      ],
+      "radiusMm": 0.565,
+      "affectedMm2": 0.230078
+    },
+    {
+      "net": "WIPER",
+      "id": "1f4da7fe57023aeb",
+      "center": [
+        8.459999999999997,
+        49.99999999999999
+      ],
+      "radiusMm": 1.02,
+      "affectedMm2": 0.406643
+    }
+  ],
+  "gerberSha256": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
+  "limits": "Individual straight traces only. Same-net drilled launches excluded. No impedance or timing signoff."
+}

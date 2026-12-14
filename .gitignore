@@ -1,0 +1,5 @@
+.DS_Store
+firmware/target/
+__pycache__/
+*.pyc
+*.lck

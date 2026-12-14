@@ -1,0 +1,5727 @@
+{
+  "status": "incomplete",
+  "coordinateUnit": "mm",
+  "impedance": [
+    {
+      "nets": [
+        "TX_P",
+        "TX_N"
+      ],
+      "targetOhm": 100.0,
+      "tolerancePercent": 10.0,
+      "status": "incomplete",
+      "widthsMm": [
+        0.19500088
+      ],
+      "edgeGapsMm": [
+        0.27876151,
+        0.28499816,
+        1.07779237,
+        3.4479992,
+        4.87495538,
+        5.48518713
+      ],
+      "geometryChanges": [
+        {
+          "layer": "1",
+          "at": [
+            32.1399992,
+            25.7099994
+          ],
+          "widthsMm": [
+            0.19500087999999996
+          ],
+          "edgeGapsMm": [
+            0.2787615119,
+            0.28499816
+          ],
+          "ids": [
+            "027e75cc9c1a7689",
+            "332a7f8137a70a19",
+            "75f67c34f88500d4",
+            "f8da272b09861c64"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "net": "TX_P",
+          "ids": [
+            "637052b4d7a49642"
+          ],
+          "layer": 1,
+          "a": [
+            33.74900032,
+            28.061899679999996
+          ],
+          "b": [
+            33.75000108,
+            27.32000124
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "027e75cc9c1a7689"
+          ],
+          "layer": 1,
+          "a": [
+            33.75000108,
+            27.32000124
+          ],
+          "b": [
+            33.58500014,
+            27.1550003
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "027e75cc9c1a7689",
+            "332a7f8137a70a19"
+          ],
+          "layer": 1,
+          "a": [
+            33.58500014,
+            27.1550003
+          ],
+          "b": [
+            32.13999922,
+            25.70999938
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 0.2787615119,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 92.491,
+          "numericalMarginOhm": 0.925,
+          "status": "passed"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "75f67c34f88500d4",
+            "f8da272b09861c64"
+          ],
+          "layer": 1,
+          "a": [
+            32.13999922,
+            25.70999938
+          ],
+          "b": [
+            32.13999922,
+            24.229999799999998
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 0.28499816,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 92.734,
+          "numericalMarginOhm": 0.927,
+          "status": "passed"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "badee6ec8d37adcc"
+          ],
+          "layer": 1,
+          "a": [
+            32.13999922,
+            24.229999799999998
+          ],
+          "b": [
+            32.90059968,
+            23.474700319999997
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "f8798cb6477c0eb1"
+          ],
+          "layer": 1,
+          "a": [
+            32.90059968,
+            23.474700319999997
+          ],
+          "b": [
+            32.90000024,
+            22.80000012
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "d47971b94f3f0aee"
+          ],
+          "layer": 1,
+          "a": [
+            32.90000024,
+            22.80000012
+          ],
+          "b": [
+            31.7999999,
+            21.69999978
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "d47971b94f3f0aee",
+            "1dcc6b6bfcbfbe65"
+          ],
+          "layer": 1,
+          "a": [
+            31.7999999,
+            21.69999978
+          ],
+          "b": [
+            31.4500006,
+            21.35000048
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 1.0777923727,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 99.66,
+          "numericalMarginOhm": 0.997,
+          "status": "passed"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "c0203732e7966557"
+          ],
+          "layer": 1,
+          "a": [
+            31.4500006,
+            21.35000048
+          ],
+          "b": [
+            31.4500006,
+            20.369999899999996
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "c0203732e7966557",
+            "743dfa30cc02e61c"
+          ],
+          "layer": 1,
+          "a": [
+            31.4500006,
+            20.369999899999996
+          ],
+          "b": [
+            31.4500006,
+            20.300000039999993
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 3.4479992,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "status": "incomplete",
+          "reason": "pair separation outside CAM-verified coupling corridor"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "aebd5ae80c73b308"
+          ],
+          "layer": 1,
+          "a": [
+            31.4500006,
+            20.300000039999993
+          ],
+          "b": [
+            33.019999999999996,
+            18.73000064
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "6ddffc9977e274ec"
+          ],
+          "layer": 1,
+          "a": [
+            33.019999999999996,
+            18.73000064
+          ],
+          "b": [
+            33.019999999999996,
+            17.55000046
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "82938d14fab8d31d",
+            "1dcc6b6bfcbfbe65"
+          ],
+          "layer": 1,
+          "a": [
+            33.019999999999996,
+            17.55000046
+          ],
+          "b": [
+            32.83499910000001,
+            17.364999560000015
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 4.8749553775,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "status": "incomplete",
+          "reason": "pair separation outside CAM-verified coupling corridor"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "82938d14fab8d31d"
+          ],
+          "layer": 1,
+          "a": [
+            32.83499910000001,
+            17.364999560000015
+          ],
+          "b": [
+            32.40349882000002,
+            16.933499280000014
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "82938d14fab8d31d",
+            "594e281ade53ac17"
+          ],
+          "layer": 1,
+          "a": [
+            32.40349882000002,
+            16.933499280000014
+          ],
+          "b": [
+            31.97999954,
+            16.509999999999998
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 5.4851871296,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "status": "incomplete",
+          "reason": "pair separation outside CAM-verified coupling corridor"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "1acb45feee7ecec9"
+          ],
+          "layer": 1,
+          "a": [
+            31.97999954,
+            16.509999999999998
+          ],
+          "b": [
+            31.510000480000002,
+            16.509999999999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "15f36677754e6b62"
+          ],
+          "layer": 1,
+          "a": [
+            31.510000480000002,
+            16.509999999999998
+          ],
+          "b": [
+            30.500299679999998,
+            15.499100319999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "d66c4efde9ec581a"
+          ],
+          "layer": 1,
+          "a": [
+            33.25109936,
+            28.061899679999996
+          ],
+          "b": [
+            33.24999954,
+            27.4900009
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "332a7f8137a70a19"
+          ],
+          "layer": 1,
+          "a": [
+            31.804999506604812,
+            26.04499855823905
+          ],
+          "b": [
+            31.660000179999997,
+            25.899998999999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "f8da272b09861c64"
+          ],
+          "layer": 1,
+          "a": [
+            31.660000179999997,
+            25.899998999999998
+          ],
+          "b": [
+            31.660000179999997,
+            25.70999938
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "021189eb897e9207"
+          ],
+          "layer": 1,
+          "a": [
+            31.660000179999997,
+            24.229999799999998
+          ],
+          "b": [
+            30.899099999999997,
+            23.474700319999997
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "80e484afdec00b66"
+          ],
+          "layer": 1,
+          "a": [
+            30.899099999999997,
+            23.474700319999997
+          ],
+          "b": [
+            30.899999159999997,
+            22.60000052
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "1dcc6b6bfcbfbe65"
+          ],
+          "layer": 1,
+          "a": [
+            30.54999943666643,
+            22.250000257878728
+          ],
+          "b": [
+            29.43499791824527,
+            21.1349970230302
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "583d882c46401420"
+          ],
+          "layer": 1,
+          "a": [
+            29.24999992,
+            20.94999874
+          ],
+          "b": [
+            28.38699936,
+            20.94999874
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "594e281ade53ac17"
+          ],
+          "layer": 1,
+          "a": [
+            27.96350007999999,
+            20.526499459999986
+          ],
+          "b": [
+            27.80700052,
+            20.369999899999996
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "743dfa30cc02e61c"
+          ],
+          "layer": 1,
+          "a": [
+            27.80700052,
+            20.300000039999993
+          ],
+          "b": [
+            27.80700052,
+            19.099999899999997
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "f263310e6d1cb201"
+          ],
+          "layer": 1,
+          "a": [
+            27.80700052,
+            19.099999899999997
+          ],
+          "b": [
+            28.86700094,
+            18.039999480000002
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_N",
+          "ids": [
+            "9911b658e4da9d31"
+          ],
+          "layer": 1,
+          "a": [
+            28.86700094,
+            18.039999480000002
+          ],
+          "b": [
+            31.760200639999997,
+            18.03910032
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "d66c4efde9ec581a": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "332a7f8137a70a19": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "f8da272b09861c64": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "021189eb897e9207": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "80e484afdec00b66": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "1dcc6b6bfcbfbe65": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "583d882c46401420": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "594e281ade53ac17": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "743dfa30cc02e61c": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "f263310e6d1cb201": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "9911b658e4da9d31": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "637052b4d7a49642": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "027e75cc9c1a7689": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "75f67c34f88500d4": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "badee6ec8d37adcc": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "f8798cb6477c0eb1": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "d47971b94f3f0aee": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c0203732e7966557": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "aebd5ae80c73b308": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "6ddffc9977e274ec": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "82938d14fab8d31d": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "1acb45feee7ecec9": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "15f36677754e6b62": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "RX_P",
+        "RX_N"
+      ],
+      "targetOhm": 100.0,
+      "tolerancePercent": 10.0,
+      "status": "incomplete",
+      "widthsMm": [
+        0.19500088
+      ],
+      "edgeGapsMm": [
+        0.27875972,
+        0.2850007,
+        3.60499914,
+        4.38500012,
+        4.42240615
+      ],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "net": "RX_P",
+          "ids": [
+            "9c27436673267d03"
+          ],
+          "layer": 1,
+          "a": [
+            34.74969936,
+            28.061899679999996
+          ],
+          "b": [
+            34.74999908,
+            27.4900009
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "e32fef97e0711eb1",
+            "9d23cc3274d89662"
+          ],
+          "layer": 1,
+          "a": [
+            34.74999908,
+            27.4900009
+          ],
+          "b": [
+            36.195,
+            26.04499998
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 0.2787597159,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 92.49,
+          "numericalMarginOhm": 0.925,
+          "status": "passed"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "e32fef97e0711eb1"
+          ],
+          "layer": 1,
+          "a": [
+            36.195,
+            26.04499998
+          ],
+          "b": [
+            36.34000098,
+            25.899998999999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "92f039473181bcce"
+          ],
+          "layer": 1,
+          "a": [
+            36.34000098,
+            25.899998999999998
+          ],
+          "b": [
+            36.34000098,
+            25.70999938
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "92f039473181bcce",
+            "c4d1373dcb20d02f"
+          ],
+          "layer": 1,
+          "a": [
+            36.34000098,
+            25.70999938
+          ],
+          "b": [
+            36.34000098,
+            24.229999799999998
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 0.2850007,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 92.734,
+          "numericalMarginOhm": 0.927,
+          "status": "passed"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "b4c274d9ecc41ba4"
+          ],
+          "layer": 1,
+          "a": [
+            36.34000098,
+            24.229999799999998
+          ],
+          "b": [
+            37.09919936,
+            23.474700319999997
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "0575e2273016202d"
+          ],
+          "layer": 1,
+          "a": [
+            37.09919936,
+            23.474700319999997
+          ],
+          "b": [
+            37.09999946,
+            21.000001179999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "c4a494709970393d"
+          ],
+          "layer": 1,
+          "a": [
+            37.09999946,
+            21.000001179999998
+          ],
+          "b": [
+            38.1,
+            20.00000064
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "e1bb1a8dab848762",
+            "a6ae57f8d5d33c95"
+          ],
+          "layer": 1,
+          "a": [
+            38.1,
+            20.00000064
+          ],
+          "b": [
+            38.1,
+            19.850000939999997
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 3.60499914,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "status": "incomplete",
+          "reason": "pair separation outside CAM-verified coupling corridor"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "e1bb1a8dab848762"
+          ],
+          "layer": 1,
+          "a": [
+            38.1,
+            19.850000939999997
+          ],
+          "b": [
+            38.1,
+            17.42000072
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "5d45312d507ec0ab"
+          ],
+          "layer": 1,
+          "a": [
+            38.1,
+            17.42000072
+          ],
+          "b": [
+            37.8649992,
+            17.18499992
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "5d45312d507ec0ab",
+            "d359c834b2de3f22"
+          ],
+          "layer": 1,
+          "a": [
+            37.8649992,
+            17.18499992
+          ],
+          "b": [
+            37.5649998,
+            16.885000520000002
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 4.4224061466,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "status": "incomplete",
+          "reason": "pair separation outside CAM-verified coupling corridor"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "5d45312d507ec0ab"
+          ],
+          "layer": 1,
+          "a": [
+            37.5649998,
+            16.885000520000002
+          ],
+          "b": [
+            37.44999876,
+            16.76999948
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "4ae6819c2f144ea4"
+          ],
+          "layer": 1,
+          "a": [
+            37.44999876,
+            16.76999948
+          ],
+          "b": [
+            35.50499884,
+            16.76999948
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "4ae6819c2f144ea4"
+          ],
+          "layer": 1,
+          "a": [
+            35.50499884,
+            16.76999948
+          ],
+          "b": [
+            35.33000046,
+            16.76999948
+          ],
+          "status": "incomplete",
+          "reason": "ambiguous parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "4ae6819c2f144ea4"
+          ],
+          "layer": 1,
+          "a": [
+            35.33000046,
+            16.76999948
+          ],
+          "b": [
+            34.59999938,
+            16.76999948
+          ],
+          "status": "incomplete",
+          "reason": "ambiguous parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "4ae6819c2f144ea4",
+            "6a7f5ac5de9f1160"
+          ],
+          "layer": 1,
+          "a": [
+            34.59999938,
+            16.76999948
+          ],
+          "b": [
+            34.54999948,
+            16.76999948
+          ],
+          "widthMm": 0.19500087999999996,
+          "pairWidthMm": 0.19500087999999996,
+          "edgeGapMm": 4.38500012,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "status": "incomplete",
+          "reason": "pair separation outside CAM-verified coupling corridor"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "4ae6819c2f144ea4"
+          ],
+          "layer": 1,
+          "a": [
+            34.54999948,
+            16.76999948
+          ],
+          "b": [
+            34.30999995999999,
+            16.76999948
+          ],
+          "status": "incomplete",
+          "reason": "ambiguous parallel partner"
+        },
+        {
+          "net": "RX_P",
+          "ids": [
+            "e90b59aac6d43e72"
+          ],
+          "layer": 1,
+          "a": [
+            34.30999995999999,
+            16.76999948
+          ],
+          "b": [
+            33.04029968,
+            15.499100319999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "cfaa31224aad0ad1"
+          ],
+          "layer": 1,
+          "a": [
+            34.24940064,
+            28.061899679999996
+          ],
+          "b": [
+            34.25000007999999,
+            27.32000124
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "9d23cc3274d89662"
+          ],
+          "layer": 1,
+          "a": [
+            34.25000007999999,
+            27.32000124
+          ],
+          "b": [
+            34.4149993555911,
+            27.155001704099366
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "69df1db1bc4946fb"
+          ],
+          "layer": 1,
+          "a": [
+            35.8599994,
+            24.229999799999998
+          ],
+          "b": [
+            35.10030063999999,
+            23.474700319999997
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "fab6d67d2a0023d9"
+          ],
+          "layer": 1,
+          "a": [
+            35.10030063999999,
+            23.474700319999997
+          ],
+          "b": [
+            35.10000092,
+            22.80000012
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "4b499366ba0f580b"
+          ],
+          "layer": 1,
+          "a": [
+            35.10000092,
+            22.80000012
+          ],
+          "b": [
+            34.54999948,
+            22.250001219999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "2b715c7a48dada91"
+          ],
+          "layer": 1,
+          "a": [
+            34.30999995999999,
+            22.250001219999998
+          ],
+          "b": [
+            33.19999964,
+            22.250001219999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "9fdb2ce5b3b22345"
+          ],
+          "layer": 1,
+          "a": [
+            33.19999964,
+            22.250001219999998
+          ],
+          "b": [
+            32.90000024,
+            21.949999279999997
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "f590a8e668946e91"
+          ],
+          "layer": 1,
+          "a": [
+            32.90000024,
+            21.949999279999997
+          ],
+          "b": [
+            32.90000024,
+            21.64999988
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "9aee0eba882a22fa"
+          ],
+          "layer": 1,
+          "a": [
+            32.90000024,
+            21.64999988
+          ],
+          "b": [
+            33.19999964,
+            21.35000048
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "6a7f5ac5de9f1160"
+          ],
+          "layer": 1,
+          "a": [
+            33.19999964,
+            21.35000048
+          ],
+          "b": [
+            34.30999995999999,
+            21.35000048
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "5ed601f867114b89"
+          ],
+          "layer": 1,
+          "a": [
+            35.50499884,
+            21.35000048
+          ],
+          "b": [
+            35.80500078,
+            21.050001079999998
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "ccb11ff47c5784f2"
+          ],
+          "layer": 1,
+          "a": [
+            35.80500078,
+            21.050001079999998
+          ],
+          "b": [
+            35.80500078,
+            20.749999139999996
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "ebc8803f26deb7f5"
+          ],
+          "layer": 1,
+          "a": [
+            35.80500078,
+            20.749999139999996
+          ],
+          "b": [
+            35.50499884,
+            20.449999739999996
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "a6ae57f8d5d33c95"
+          ],
+          "layer": 1,
+          "a": [
+            34.29999998,
+            20.15000034
+          ],
+          "b": [
+            34.29999998,
+            20.00000064
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "c2feb82b955129d4"
+          ],
+          "layer": 1,
+          "a": [
+            34.29999998,
+            19.850000939999997
+          ],
+          "b": [
+            34.59999938,
+            19.549998999999996
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "RX_N",
+          "ids": [
+            "3aaedde20d16c47a"
+          ],
+          "layer": 1,
+          "a": [
+            35.33000046,
+            19.549998999999996
+          ],
+          "b": [
+            36.84020064,
+            18.03910032
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "cfaa31224aad0ad1": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "9d23cc3274d89662": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c4d1373dcb20d02f": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "69df1db1bc4946fb": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "fab6d67d2a0023d9": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "4b499366ba0f580b": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "2b715c7a48dada91": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "9fdb2ce5b3b22345": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "f590a8e668946e91": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "9aee0eba882a22fa": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "6a7f5ac5de9f1160": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "5ed601f867114b89": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "ccb11ff47c5784f2": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "ebc8803f26deb7f5": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "7f3e818bb3ecf82e": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "d359c834b2de3f22": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "a6ae57f8d5d33c95": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c2feb82b955129d4": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c91868850b537ba2": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "3aaedde20d16c47a": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "9c27436673267d03": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "e32fef97e0711eb1": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "92f039473181bcce": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "b4c274d9ecc41ba4": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "0575e2273016202d": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c4a494709970393d": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "e1bb1a8dab848762": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "5d45312d507ec0ab": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "4ae6819c2f144ea4": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "e90b59aac6d43e72": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "REF_M"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "passed",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "net": "REF_M",
+          "ids": [
+            "e4842302c3eed144"
+          ],
+          "layer": 1,
+          "a": [
+            24.800600640000003,
+            37.82570032
+          ],
+          "b": [
+            24.78749932,
+            47.0756996
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "REF_M",
+          "ids": [
+            "3beeee22753c4640"
+          ],
+          "layer": 1,
+          "a": [
+            24.78749932,
+            47.0756996
+          ],
+          "b": [
+            24.137500619999997,
+            47.725700839999995
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "REF_M",
+          "ids": [
+            "6d1f22ddc90b62eb"
+          ],
+          "layer": 1,
+          "a": [
+            24.137500619999997,
+            47.725700839999995
+          ],
+          "b": [
+            23.337499679999997,
+            47.74950064
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "e4842302c3eed144": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "3beeee22753c4640": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "6d1f22ddc90b62eb": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "REF_P"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "incomplete",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "id": "8d9cb01a4423f489",
+          "net": "REF_P",
+          "x": 27.42889358,
+          "y": 33.46030392,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "id": "b6913e8f66f0494f",
+          "net": "REF_P",
+          "x": 36.705400299999994,
+          "y": 30.763499559999996,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "net": "REF_P",
+          "ids": [
+            "1e7d1331239b3afb"
+          ],
+          "layer": 1,
+          "a": [
+            26.82489936,
+            34.30020064
+          ],
+          "b": [
+            27.42889358,
+            33.46030392
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "1e7d1331239b3afb",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "REF_P",
+          "ids": [
+            "6fd687e2d836bcee"
+          ],
+          "layer": 2,
+          "a": [
+            27.42889358,
+            33.46030392
+          ],
+          "b": [
+            30.4300001,
+            30.69999956
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "6fd687e2d836bcee",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "REF_P",
+          "ids": [
+            "4c963cc35a091b17"
+          ],
+          "layer": 2,
+          "a": [
+            30.4300001,
+            30.69999956
+          ],
+          "b": [
+            36.705400299999994,
+            30.763499559999996
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "4c963cc35a091b17",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "REF_P",
+          "ids": [
+            "e47b9735f14c0d4c"
+          ],
+          "layer": 1,
+          "a": [
+            36.705400299999994,
+            30.763499559999996
+          ],
+          "b": [
+            35.93850064,
+            30.749199360000002
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "e47b9735f14c0d4c",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "1e7d1331239b3afb": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "6fd687e2d836bcee": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "4c963cc35a091b17": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "e47b9735f14c0d4c": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "XO"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "passed",
+      "widthsMm": [
+        0.1999996
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "net": "XO",
+          "ids": [
+            "0826e3a10b5bd825"
+          ],
+          "layer": 1,
+          "a": [
+            25.173899359999997,
+            34.30020064
+          ],
+          "b": [
+            25.15059994,
+            35.800200180000004
+          ],
+          "widthMm": 0.19999959999999997,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 49.683,
+          "numericalMarginOhm": 0.497,
+          "status": "passed"
+        },
+        {
+          "net": "XO",
+          "ids": [
+            "f18d75950b34a361"
+          ],
+          "layer": 1,
+          "a": [
+            25.15059994,
+            35.800200180000004
+          ],
+          "b": [
+            24.800600640000003,
+            36.17470032
+          ],
+          "widthMm": 0.19999959999999997,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 49.683,
+          "numericalMarginOhm": 0.497,
+          "status": "passed"
+        },
+        {
+          "net": "XO",
+          "ids": [
+            "c3b43b2eb97f97ec"
+          ],
+          "layer": 1,
+          "a": [
+            25.173899359999997,
+            34.30020064
+          ],
+          "b": [
+            23.600498899999998,
+            34.30020064
+          ],
+          "widthMm": 0.19999959999999997,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 49.683,
+          "numericalMarginOhm": 0.497,
+          "status": "passed"
+        },
+        {
+          "net": "XO",
+          "ids": [
+            "bca42d2269ad7fba"
+          ],
+          "layer": 1,
+          "a": [
+            23.600498899999998,
+            34.30020064
+          ],
+          "b": [
+            23.0505,
+            34.82589936000001
+          ],
+          "widthMm": 0.19999959999999997,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 49.683,
+          "numericalMarginOhm": 0.497,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "0826e3a10b5bd825": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "f18d75950b34a361": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c3b43b2eb97f97ec": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "bca42d2269ad7fba": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "TXD0"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "issues",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "id": "af69c4e656a56d8e",
+          "net": "TXD0",
+          "x": 31.297587899999996,
+          "y": 28.28781236,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "id": "8366c097e78ffda3",
+          "net": "TXD0",
+          "x": 44.431582459999994,
+          "y": 37.31808132,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "413fe307f2ce6d33"
+          ],
+          "layer": 1,
+          "a": [
+            32.06239968,
+            29.250599360000002
+          ],
+          "b": [
+            31.612400579999996,
+            29.250599360000002
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "0e962cfed494d377"
+          ],
+          "layer": 1,
+          "a": [
+            31.612400579999996,
+            29.250599360000002
+          ],
+          "b": [
+            31.31240118,
+            28.950599959999998
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "issues",
+          "reason": "reference plane has a confirmed interruption",
+          "referenceGaps": [
+            {
+              "id": "0e962cfed494d377",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": false,
+                "reason": "参考层投影范围实际缺铜",
+                "positionMm": [
+                  31.46089348666945,
+                  28.810760782324706
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "961c84fd331b8e71"
+          ],
+          "layer": 1,
+          "a": [
+            31.31240118,
+            28.950599959999998
+          ],
+          "b": [
+            31.297587899999996,
+            28.28781236
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "961c84fd331b8e71",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "0940db4ed850e002"
+          ],
+          "layer": 2,
+          "a": [
+            31.297587899999996,
+            28.28781236
+          ],
+          "b": [
+            31.57638592,
+            27.68834696
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "0940db4ed850e002",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "a43b51c55db850f5"
+          ],
+          "layer": 2,
+          "a": [
+            31.57638592,
+            27.68834696
+          ],
+          "b": [
+            34.70833546,
+            26.69869438
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "issues",
+          "reason": "reference plane has a confirmed interruption",
+          "referenceGaps": [
+            {
+              "id": "a43b51c55db850f5",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": false,
+                "reason": "参考层投影范围实际缺铜",
+                "positionMm": [
+                  31.637431454358826,
+                  27.849267389347045
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "356d25fe00a29a4a"
+          ],
+          "layer": 2,
+          "a": [
+            34.70833546,
+            26.69869438
+          ],
+          "b": [
+            44.431582459999994,
+            37.31808132
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "356d25fe00a29a4a",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "0b405fd03ab2c03e"
+          ],
+          "layer": 1,
+          "a": [
+            44.431582459999994,
+            37.31808132
+          ],
+          "b": [
+            44.61239998,
+            47.200599020000006
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "0b405fd03ab2c03e",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD0",
+          "ids": [
+            "c4855b72f5ea5ba5"
+          ],
+          "layer": 1,
+          "a": [
+            44.61239998,
+            47.200599020000006
+          ],
+          "b": [
+            44.66340064,
+            47.24910032
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "413fe307f2ce6d33": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "0e962cfed494d377": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": false,
+            "reason": "参考层投影范围实际缺铜",
+            "positionMm": [
+              31.46089348666945,
+              28.810760782324706
+            ]
+          }
+        },
+        "961c84fd331b8e71": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "0940db4ed850e002": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "a43b51c55db850f5": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": false,
+            "reason": "参考层投影范围实际缺铜",
+            "positionMm": [
+              31.637431454358826,
+              27.849267389347045
+            ]
+          }
+        },
+        "356d25fe00a29a4a": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "0b405fd03ab2c03e": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "c4855b72f5ea5ba5": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "TXD1"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "incomplete",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "id": "0d243ad2148e9c82",
+          "net": "TXD1",
+          "x": 32.158299920000005,
+          "y": 28.350799279999997,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "id": "87f13c4eb23b58a3",
+          "net": "TXD1",
+          "x": 43.41239984,
+          "y": 47.2502992,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "aec63557bc3dddda"
+          ],
+          "layer": 1,
+          "a": [
+            32.06239968,
+            28.750300639999995
+          ],
+          "b": [
+            32.115699039999996,
+            28.361500299999996
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "aec63557bc3dddda",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "d8ecf22c0c3cb89f"
+          ],
+          "layer": 1,
+          "a": [
+            32.115699039999996,
+            28.361500299999996
+          ],
+          "b": [
+            32.158299920000005,
+            28.350799279999997
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "d8ecf22c0c3cb89f",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "8fc00593daae4f12"
+          ],
+          "layer": 2,
+          "a": [
+            32.158299920000005,
+            28.350799279999997
+          ],
+          "b": [
+            35.37810044,
+            28.189699779999998
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "8fc00593daae4f12",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "7b5a453e02c58f1e"
+          ],
+          "layer": 2,
+          "a": [
+            35.37810044,
+            28.189699779999998
+          ],
+          "b": [
+            42.5673774,
+            35.77520658
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "af3cdb0b87c853c4"
+          ],
+          "layer": 2,
+          "a": [
+            42.5673774,
+            35.77520658
+          ],
+          "b": [
+            42.55885824,
+            46.499899379999995
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "d0bd33c16075bdbf"
+          ],
+          "layer": 2,
+          "a": [
+            42.55885824,
+            46.499899379999995
+          ],
+          "b": [
+            43.412399840000006,
+            47.2502992
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "d0bd33c16075bdbf",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "f4ea607295b3cc1b"
+          ],
+          "layer": 1,
+          "a": [
+            43.412399840000006,
+            47.2502992
+          ],
+          "b": [
+            43.912398839999994,
+            47.75030074
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "f4ea607295b3cc1b",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXD1",
+          "ids": [
+            "0dfb2baafed4ab60"
+          ],
+          "layer": 1,
+          "a": [
+            43.912398839999994,
+            47.75030074
+          ],
+          "b": [
+            44.66340064,
+            47.74950064
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "aec63557bc3dddda": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "d8ecf22c0c3cb89f": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "8fc00593daae4f12": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "7b5a453e02c58f1e": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "af3cdb0b87c853c4": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "d0bd33c16075bdbf": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "f4ea607295b3cc1b": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "0dfb2baafed4ab60": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "TXEN"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "issues",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "id": "0d3cab211234e560",
+          "net": "TXEN",
+          "x": 30.72345138,
+          "y": 27.608634139999996,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "id": "ab87b39b48788561",
+          "net": "TXEN",
+          "x": 40.555755819999995,
+          "y": 31.89002258,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "058b1c66c887f0dc"
+          ],
+          "layer": 1,
+          "a": [
+            32.06239968,
+            29.750999679999996
+          ],
+          "b": [
+            31.61640108,
+            29.746300679999997
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "0cbd53d6652088e9"
+          ],
+          "layer": 1,
+          "a": [
+            31.61640108,
+            29.746300679999997
+          ],
+          "b": [
+            30.55757668,
+            28.873528739999998
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "fb21f74eee26de46"
+          ],
+          "layer": 1,
+          "a": [
+            30.55757668,
+            28.873528739999998
+          ],
+          "b": [
+            30.445036899999998,
+            27.97613404
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "issues",
+          "reason": "reference plane has a confirmed interruption",
+          "referenceGaps": [
+            {
+              "id": "fb21f74eee26de46",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": false,
+                "reason": "参考层投影范围实际缺铜",
+                "positionMm": [
+                  30.53168591800462,
+                  28.063998904523455
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "d43fdaffdac9fa3d"
+          ],
+          "layer": 1,
+          "a": [
+            30.445036899999998,
+            27.97613404
+          ],
+          "b": [
+            30.72345138,
+            27.608634139999996
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "d43fdaffdac9fa3d",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "63d62e374e6ce53b"
+          ],
+          "layer": 2,
+          "a": [
+            30.72345138,
+            27.608634139999996
+          ],
+          "b": [
+            34.9519367,
+            26.272492540000002
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "63d62e374e6ce53b",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "450816c4f4cb2f1a"
+          ],
+          "layer": 2,
+          "a": [
+            34.9519367,
+            26.272492540000002
+          ],
+          "b": [
+            40.555755819999995,
+            31.89002258
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "450816c4f4cb2f1a",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "aa1acf6ffbc06886"
+          ],
+          "layer": 1,
+          "a": [
+            40.555755819999995,
+            31.89002258
+          ],
+          "b": [
+            40.31240096,
+            43.50100012
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "aa1acf6ffbc06886",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "6d75f17bb08a6d2c"
+          ],
+          "layer": 1,
+          "a": [
+            40.31240096,
+            43.50100012
+          ],
+          "b": [
+            41.112399360000005,
+            44.30100105999999
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "0aba90e401361212"
+          ],
+          "layer": 1,
+          "a": [
+            41.112399360000005,
+            44.30100105999999
+          ],
+          "b": [
+            41.462401199999995,
+            44.30100105999999
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "49509aaef09aa776"
+          ],
+          "layer": 1,
+          "a": [
+            41.462401199999995,
+            44.30100105999999
+          ],
+          "b": [
+            41.7624006,
+            44.601000459999995
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "TXEN",
+          "ids": [
+            "13142bef89719fcc"
+          ],
+          "layer": 1,
+          "a": [
+            41.7624006,
+            44.601000459999995
+          ],
+          "b": [
+            41.75000032,
+            45.336500640000004
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "058b1c66c887f0dc": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "0cbd53d6652088e9": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "fb21f74eee26de46": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": false,
+            "reason": "参考层投影范围实际缺铜",
+            "positionMm": [
+              30.53168591800462,
+              28.063998904523455
+            ]
+          }
+        },
+        "d43fdaffdac9fa3d": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "63d62e374e6ce53b": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "450816c4f4cb2f1a": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "aa1acf6ffbc06886": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "6d75f17bb08a6d2c": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "0aba90e401361212": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "49509aaef09aa776": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "13142bef89719fcc": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "RXD0"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "passed",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "net": "RXD0",
+          "ids": [
+            "fdb5ad199351e193"
+          ],
+          "layer": 1,
+          "a": [
+            37.00020032,
+            34.1757
+          ],
+          "b": [
+            35.439700519999995,
+            32.6613012
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "3112993b6bac5a46"
+          ],
+          "layer": 1,
+          "a": [
+            35.439700519999995,
+            32.6613012
+          ],
+          "b": [
+            34.99969886,
+            32.63799924
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "682f51660d609653"
+          ],
+          "layer": 1,
+          "a": [
+            34.99969886,
+            32.63799924
+          ],
+          "b": [
+            34.74969936,
+            32.38799974
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "03236e3897d9810f"
+          ],
+          "layer": 1,
+          "a": [
+            34.74969936,
+            32.38799974
+          ],
+          "b": [
+            34.74969936,
+            31.938000639999995
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "5e83e28f2fb31c09"
+          ],
+          "layer": 1,
+          "a": [
+            37.00020032,
+            34.1757
+          ],
+          "b": [
+            35.75029934,
+            35.42570004
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "01fdf5b809dc763b"
+          ],
+          "layer": 1,
+          "a": [
+            35.75029934,
+            35.42570004
+          ],
+          "b": [
+            35.75029934,
+            37.42570112
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "1ce467c209815860"
+          ],
+          "layer": 1,
+          "a": [
+            35.75029934,
+            37.42570112
+          ],
+          "b": [
+            30.10030048,
+            43.07569998
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "737e075965f3d0e6"
+          ],
+          "layer": 1,
+          "a": [
+            30.10030048,
+            43.07569998
+          ],
+          "b": [
+            30.066800419999996,
+            43.19299971999999
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "cf381841a42b2c43"
+          ],
+          "layer": 1,
+          "a": [
+            30.066800419999996,
+            43.19299971999999
+          ],
+          "b": [
+            28.73229966,
+            44.558300519999996
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD0",
+          "ids": [
+            "bf575cd29f06fe2a"
+          ],
+          "layer": 1,
+          "a": [
+            28.73229966,
+            44.558300519999996
+          ],
+          "b": [
+            28.750300639999995,
+            45.336500640000004
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "fdb5ad199351e193": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "3112993b6bac5a46": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "682f51660d609653": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "03236e3897d9810f": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "5e83e28f2fb31c09": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "01fdf5b809dc763b": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "1ce467c209815860": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "737e075965f3d0e6": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "cf381841a42b2c43": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "bf575cd29f06fe2a": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "RXD1"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "incomplete",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "id": "2a21d5b6701dc5c9",
+          "net": "RXD1",
+          "x": 38.00009926,
+          "y": 34.188001220000004,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "id": "a7f4e22e8c22d8aa",
+          "net": "RXD1",
+          "x": 35.75789902,
+          "y": 31.91960088,
+          "holeMm": 0.30500066,
+          "viaType": 0,
+          "status": "incomplete",
+          "reason": "transition or unsupported primitive lacks a 3-D cross section"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "e29c931faa73241c"
+          ],
+          "layer": 1,
+          "a": [
+            38.99920064,
+            34.1757
+          ],
+          "b": [
+            38.000099260000006,
+            34.188001220000004
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "e29c931faa73241c",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "77a083b8625026ff"
+          ],
+          "layer": 2,
+          "a": [
+            38.000099260000006,
+            34.188001220000004
+          ],
+          "b": [
+            35.75789902,
+            31.91960088
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "18"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "below": [],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "77a083b8625026ff",
+              "layer": "18",
+              "observed": {
+                "net": "GND",
+                "layer": 18,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "7348d937d414c940"
+          ],
+          "layer": 1,
+          "a": [
+            35.75789902,
+            31.91960088
+          ],
+          "b": [
+            35.25009968,
+            31.938000639999995
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "incomplete",
+          "reason": "continuous named reference plane unverified",
+          "referenceGaps": [
+            {
+              "id": "7348d937d414c940",
+              "layer": "15",
+              "observed": {
+                "net": "GND",
+                "layer": 15,
+                "marginMm": 0.125000004,
+                "continuous": null,
+                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+              }
+            }
+          ]
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "2078d22c469570ea"
+          ],
+          "layer": 1,
+          "a": [
+            38.99920064,
+            34.1757
+          ],
+          "b": [
+            39.00060018,
+            34.5756992
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "57b034737c635d22"
+          ],
+          "layer": 1,
+          "a": [
+            39.00060018,
+            34.5756992
+          ],
+          "b": [
+            37.77490032,
+            35.82580084
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "b1f680127e92a290"
+          ],
+          "layer": 1,
+          "a": [
+            37.77490032,
+            35.82580084
+          ],
+          "b": [
+            37.763201079999995,
+            38.02579898
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "250558431c3d9ee1"
+          ],
+          "layer": 1,
+          "a": [
+            37.763201079999995,
+            38.02579898
+          ],
+          "b": [
+            33.25059898,
+            42.52570107999999
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "c40d4c645bd7bee0"
+          ],
+          "layer": 1,
+          "a": [
+            33.25059898,
+            42.52570107999999
+          ],
+          "b": [
+            31.241199899999998,
+            42.46779924
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "53065c8b7c629095"
+          ],
+          "layer": 1,
+          "a": [
+            31.241199899999998,
+            42.46779924
+          ],
+          "b": [
+            29.215400040000002,
+            44.54130029999999
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "RXD1",
+          "ids": [
+            "144b4c4c90365ebd"
+          ],
+          "layer": 1,
+          "a": [
+            29.215400040000002,
+            44.54130029999999
+          ],
+          "b": [
+            29.250599360000002,
+            45.336500640000004
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "e29c931faa73241c": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "77a083b8625026ff": {
+          "18": {
+            "net": "GND",
+            "layer": 18,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "7348d937d414c940": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": null,
+            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
+          }
+        },
+        "2078d22c469570ea": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "57b034737c635d22": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "b1f680127e92a290": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "250558431c3d9ee1": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "c40d4c645bd7bee0": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "53065c8b7c629095": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "144b4c4c90365ebd": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    },
+    {
+      "nets": [
+        "CRS_DV"
+      ],
+      "targetOhm": 50.0,
+      "tolerancePercent": 10.0,
+      "status": "passed",
+      "widthsMm": [
+        0.16999966
+      ],
+      "edgeGapsMm": [],
+      "geometryChanges": [],
+      "sections": [
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "21192d04a17c41c2"
+          ],
+          "layer": 1,
+          "a": [
+            31.0007,
+            34.1757
+          ],
+          "b": [
+            32.550699439999995,
+            32.63799924
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "3fc2ad574115ddea"
+          ],
+          "layer": 1,
+          "a": [
+            32.550699439999995,
+            32.63799924
+          ],
+          "b": [
+            33.00070107999999,
+            32.63799924
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "a0cacca33e536a18"
+          ],
+          "layer": 1,
+          "a": [
+            33.00070107999999,
+            32.63799924
+          ],
+          "b": [
+            33.25070058,
+            32.38799974
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "5e5edff1d72392af"
+          ],
+          "layer": 1,
+          "a": [
+            33.25070058,
+            32.38799974
+          ],
+          "b": [
+            33.25109936,
+            31.938000639999995
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "2c71c330d10e7ca5"
+          ],
+          "layer": 1,
+          "a": [
+            31.0007,
+            34.1757
+          ],
+          "b": [
+            30.9998999,
+            34.5756992
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "2c7ebee311863193"
+          ],
+          "layer": 1,
+          "a": [
+            30.9998999,
+            34.5756992
+          ],
+          "b": [
+            29.749899860000003,
+            35.82569924
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "22a925983cebae3e"
+          ],
+          "layer": 1,
+          "a": [
+            29.749899860000003,
+            35.82569924
+          ],
+          "b": [
+            29.732201139999997,
+            43.05830098
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "06750b929dcfa1c8"
+          ],
+          "layer": 1,
+          "a": [
+            29.732201139999997,
+            43.05830098
+          ],
+          "b": [
+            28.242000919999995,
+            44.56789918
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        },
+        {
+          "net": "CRS_DV",
+          "ids": [
+            "461892ab91dab78c"
+          ],
+          "layer": 1,
+          "a": [
+            28.242000919999995,
+            44.56789918
+          ],
+          "b": [
+            28.249900320000002,
+            45.336500640000004
+          ],
+          "widthMm": 0.16999966,
+          "referenceLayers": [
+            "15"
+          ],
+          "copperThicknessMm": 0.035,
+          "above": [],
+          "below": [
+            [
+              0.125000004,
+              4.2
+            ]
+          ],
+          "coating": {
+            "source": "EDA-uniform-coating",
+            "thicknessMm": 0.0100076,
+            "dk": 3.3
+          },
+          "estimatedOhm": 53.602,
+          "numericalMarginOhm": 0.536,
+          "status": "passed"
+        }
+      ],
+      "referenceNet": "GND",
+      "referenceEvidence": {
+        "21192d04a17c41c2": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "3fc2ad574115ddea": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "a0cacca33e536a18": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "5e5edff1d72392af": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "2c71c330d10e7ca5": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "2c7ebee311863193": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "22a925983cebae3e": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "06750b929dcfa1c8": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        },
+        "461892ab91dab78c": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": true
+          }
+        }
+      }
+    }
+  ],
+  "power": [],
+  "assumptions": {
+    "impedance": "二维准静态均匀截面，以实际叠层 Dk、铜厚、线宽及实测边到边间距求解。参考平面按 Gerber 与 IPC 识别，并检查走线投影及横向一倍介质厚度的铜覆盖。模型采用理想矩形导体、无限延伸的平面和标称介质，忽略蚀刻梯形、粗糙度、频散、损耗、未配置的同层邻铜及过孔/焊盘的三维场。阻焊按各段记录的来源均匀覆盖。",
+    "power": "单电源轨静态供电方向。恒定铜温、均匀矩形截面、电阻性直线和已声明孔壁厚度的贯通孔，同电位理想源与恒流负载，焊盘按理想连接点处理。电源源阻抗、地回路、接触电阻、温升和瞬态响应需另行建模。"
+  },
+  "inputSpec": {
+    "power": [],
+    "impedance": [
+      {
+        "pair": [
+          "TX_P",
+          "TX_N"
+        ],
+        "targetOhm": 100,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "pair": [
+          "RX_P",
+          "RX_N"
+        ],
+        "targetOhm": 100,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "REF_M",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "REF_P",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "XO",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "TXD0",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "TXD1",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "TXEN",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "RXD0",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "RXD1",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      },
+      {
+        "net": "CRS_DV",
+        "targetOhm": 50,
+        "tolerancePercent": 10,
+        "referenceNet": "GND",
+        "references": {
+          "1": [
+            15
+          ],
+          "2": [
+            18
+          ]
+        }
+      }
+    ]
+  },
+  "specSha256": "2a6c3b2ec82e47444bf19c048e54dca20f9e52681acf544942c5f644879cacf8",
+  "documentUuid": "9c28dc261c8d4d39",
+  "stack": {
+    "layers": [
+      {
+        "layerId": 3,
+        "layerName": "Top Silkscreen Layer",
+        "layerType": "TOP_SILK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1
+      },
+      {
+        "layerId": 7,
+        "layerName": "Top Paste Mask Layer",
+        "layerType": "TOP_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 2
+      },
+      {
+        "layerId": 5,
+        "layerName": "Top Solder Mask Layer",
+        "layerType": "TOP_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 3
+      },
+      {
+        "layerId": 1,
+        "layerName": "Top Layer",
+        "layerType": "TOP",
+        "kind": "copper",
+        "material": "1 oz",
+        "thickness": 1.377952755905512,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1000
+      },
+      {
+        "layerId": 361,
+        "layerName": "Dielectric1",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 4.92126,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1001
+      },
+      {
+        "layerId": 15,
+        "layerName": "Inner1",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1002
+      },
+      {
+        "layerId": 362,
+        "layerName": "Dielectric2",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 8.26772,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1003
+      },
+      {
+        "layerId": 16,
+        "layerName": "Inner2",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1004
+      },
+      {
+        "layerId": 363,
+        "layerName": "Dielectric3",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 31.10236,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1005
+      },
+      {
+        "layerId": 17,
+        "layerName": "Inner3",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1006
+      },
+      {
+        "layerId": 364,
+        "layerName": "Dielectric4",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 8.26772,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1007
+      },
+      {
+        "layerId": 18,
+        "layerName": "Inner4",
+        "layerType": "SIGNAL",
+        "kind": "copper",
+        "material": "0.5 oz",
+        "thickness": 0.688976377952756,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1008
+      },
+      {
+        "layerId": 365,
+        "layerName": "Dielectric5",
+        "layerType": "SUBSTRATE",
+        "kind": "dielectric",
+        "material": "FR-4",
+        "thickness": 4.92126,
+        "permittivity": 4.2,
+        "lossTangent": 0.016,
+        "isKeepIsland": true,
+        "zIndex": 1009
+      },
+      {
+        "layerId": 2,
+        "layerName": "Bottom Layer",
+        "layerType": "BOTTOM",
+        "kind": "copper",
+        "material": "1 oz",
+        "thickness": 1.377952755905512,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 1010
+      },
+      {
+        "layerId": 6,
+        "layerName": "Bottom Solder Mask Layer",
+        "layerType": "BOT_SOLDER_MASK",
+        "kind": "other",
+        "material": "",
+        "thickness": 0.394,
+        "permittivity": 3.3,
+        "lossTangent": 0.02,
+        "isKeepIsland": true,
+        "zIndex": 10000
+      },
+      {
+        "layerId": 8,
+        "layerName": "Bottom Paste Mask Layer",
+        "layerType": "BOT_PASTE_MASK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10001
+      },
+      {
+        "layerId": 4,
+        "layerName": "Bottom Silkscreen Layer",
+        "layerType": "BOT_SILK",
+        "kind": "other",
+        "material": null,
+        "thickness": 0,
+        "permittivity": 0,
+        "lossTangent": 0,
+        "isKeepIsland": true,
+        "zIndex": 10002
+      }
+    ],
+    "totalThickness": 63.780131023622054,
+    "unit": "mil"
+  },
+  "layerCount": 6,
+  "copperLayers": [
+    {
+      "id": 1,
+      "name": "Top Layer",
+      "thicknessMm": 0.035
+    },
+    {
+      "id": 15,
+      "name": "Inner1",
+      "thicknessMm": 0.0175
+    },
+    {
+      "id": 16,
+      "name": "Inner2",
+      "thicknessMm": 0.0175
+    },
+    {
+      "id": 17,
+      "name": "Inner3",
+      "thicknessMm": 0.0175
+    },
+    {
+      "id": 18,
+      "name": "Inner4",
+      "thicknessMm": 0.0175
+    },
+    {
+      "id": 2,
+      "name": "Bottom Layer",
+      "thicknessMm": 0.035
+    }
+  ],
+  "geometryCounts": {
+    "lines": 120,
+    "vias": 10,
+    "pads": 0,
+    "unsupported": 0
+  },
+  "nativePairs": [],
+  "cam": {
+    "sha256": {
+      "board.zip": "e5f9c6f45a9ced553e7779c3e74148cff90f603ce178b8a474d3e9afb1bb962d",
+      "board.356": "65363a33a9068b3c031c8615ad445d174cd3b42050b00b7b5cb9c7280d761eb0"
+    },
+    "ipcElectricalPoints": 450,
+    "layerOrder": [
+      ".gtl",
+      ".g1",
+      ".g2",
+      ".g3",
+      ".g4",
+      ".gbl"
+    ],
+    "parserNotes": [
+      "<unknown>:11 \"G90\": G90 header statement found after end of header",
+      "<unknown>:21 \"G90\": G90 header statement found after end of header"
+    ]
+  },
+  "hasLimitViolations": true,
+  "hasIncompleteChecks": true
+}

@@ -1,0 +1,853 @@
+{
+  "inputsSha256": {
+    "BOM.csv": "b5a574dc86c98a7328b2dd65f477d8d05274ebf4f49ec42ec2d8a49de9a2860f",
+    "CPL.csv": "fdd8927f2b1632996cedd732c334c48394f519e4bb002ad2e6a297fe9b4a9a31",
+    "gerber.zip": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
+    "board.356": "21c532b9c49c8db78c6e82a64afc19d662bfd592075c6df01790afa764ee053a"
+  },
+  "placedReferences": 60,
+  "nativeIpcPadChecks": 303,
+  "maxIpcOffsetMm": 0.0,
+  "placements": {
+    "R18": {
+      "code": "C23185",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        37.1,
+        24.3
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R17": {
+      "code": "C23185",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        35.1,
+        24.3
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R16": {
+      "code": "C23185",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        32.9,
+        24.3
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R15": {
+      "code": "C23185",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        30.9,
+        24.3
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R14": {
+      "code": "C23345",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        26.0,
+        34.3
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R13": {
+      "code": "C23345",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        24.8,
+        37.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R12": {
+      "code": "C25804",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        28.0,
+        30.3
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R11": {
+      "code": "C22843",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        29.0,
+        35.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R10": {
+      "code": "C23162",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        31.0,
+        35.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R9": {
+      "code": "C23162",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        37.0,
+        35.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R8": {
+      "code": "C23162",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        39.0,
+        35.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R7": {
+      "code": "C23162",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        33.0,
+        35.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R6": {
+      "code": "C23162",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        42.5,
+        30.7
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R5": {
+      "code": "C23162",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        42.5,
+        29.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R4": {
+      "code": "C22864",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        40.2,
+        26.2
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C33": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        28.0,
+        32.0
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C32": {
+      "code": "C19666",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.0,
+        61.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C31": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        42.0,
+        19.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C30": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        19.0,
+        34.0
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C29": {
+      "code": "C27694",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        38.6,
+        31.3
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C28": {
+      "code": "C15849",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        38.6,
+        33.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C27": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        35.0,
+        35.0
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C26": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        39.1,
+        28.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C25": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        29.0,
+        27.1
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C24": {
+      "code": "C15850",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0805_2012Metric.step",
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.0,
+        25.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "L2": {
+      "code": "C19330",
+      "provider": "KiCad 10 package approximation",
+      "file": "L_0603_1608Metric.step",
+      "sha256": "b0136ad7160588d2f5dac8c85da84a35646db656b5bc54bbb873b6b548eedbb3",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.0,
+        27.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "L1": {
+      "code": "C19330",
+      "provider": "KiCad 10 package approximation",
+      "file": "L_0603_1608Metric.step",
+      "sha256": "b0136ad7160588d2f5dac8c85da84a35646db656b5bc54bbb873b6b548eedbb3",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        13.0,
+        46.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R3": {
+      "code": "C25804",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        54.7
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R2": {
+      "code": "C25804",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        27.75,
+        69.5
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "R1": {
+      "code": "C21190",
+      "provider": "KiCad 10 package approximation",
+      "file": "R_0603_1608Metric.step",
+      "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        15.0,
+        51.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C23": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        17.0,
+        53.0
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C22": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        53.0
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C21": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        11.0,
+        65.7
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C20": {
+      "code": "C15850",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0805_2012Metric.step",
+      "sha256": "9a669c1a2f1ea25b88b401acef6efeaa80a067bd7da9db6993de719a7fbe155c",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        11.0,
+        68.0
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C19": {
+      "code": "C19666",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        17.0,
+        47.9
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C18": {
+      "code": "C15849",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        46.85
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C17": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        48.55
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C16": {
+      "code": "C15849",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        50.3,
+        58.25
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C15": {
+      "code": "C1607",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.5,
+        63.2
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C14": {
+      "code": "C1607",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        41.7,
+        42.5
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C13": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 270,
+      "placementMm": [
+        24.75,
+        69.5
+      ],
+      "boardRotationDeg": 270.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C12": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 270,
+      "placementMm": [
+        31.75,
+        69.5
+      ],
+      "boardRotationDeg": 270.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C11": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 270,
+      "placementMm": [
+        36.75,
+        69.5
+      ],
+      "boardRotationDeg": 270.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C10": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.5,
+        65.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C9": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.5,
+        58.25
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C8": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        47.5,
+        52.75
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C7": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        43.5,
+        42.5
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C6": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        37.75,
+        42.5
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C5": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        32.75,
+        42.5
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C4": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 90,
+      "placementMm": [
+        26.25,
+        42.5
+      ],
+      "boardRotationDeg": 90.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C3": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        50.25
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C2": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        56.75
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "C1": {
+      "code": "C14663",
+      "provider": "KiCad 10 package approximation",
+      "file": "C_0603_1608Metric.step",
+      "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        20.5,
+        62.25
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "Y1": {
+      "code": "C160451",
+      "provider": "Nominal 3225 package approximation",
+      "file": "y.wrl",
+      "sha256": "0a708a913593ae2d8766a606ede4bc5a003bdcadcdbccfd011ccca86caf64de0",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        22.0,
+        34.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 4,
+      "maxIpcOffsetMm": 0.0
+    },
+    "RV1": {
+      "code": "C5892179",
+      "provider": "KiCad 10 package approximation",
+      "file": "Potentiometer_Bourns_3296W_Vertical.step",
+      "sha256": "6840ef2119b907fb521c96fbec3b264341231a06f36ecb9ee71e11da5bfcab4a",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        11.0,
+        50.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 3,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J3": {
+      "code": "C492404",
+      "provider": "KiCad 10 package approximation",
+      "file": "PinHeader_1x05_P2.54mm_Vertical.step",
+      "sha256": "f03b716e453f6d4f2a111a227c671d96f92708e72a5a663cd4889296d021f4c3",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        60.0,
+        66.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 5,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J2": {
+      "code": "C492401",
+      "provider": "KiCad 10 package approximation",
+      "file": "PinHeader_1x02_P2.54mm_Vertical.step",
+      "sha256": "ea4d0799007ebdd3945072bf255d673d2fe87eb05fda85fd8d7993ad9397da41",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        6.0,
+        68.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 2,
+      "maxIpcOffsetMm": 0.0
+    },
+    "J1": {
+      "code": "C12074",
+      "provider": "JLCEDA C12074 model 269ece015cf14129b359f9a66aa2dc0d, aligned to lead array",
+      "file": "j.wrl",
+      "sha256": "68c2a4bbf31749e114d588ab0dc69d963aa06de0b4dbcb7b20bbaeb04c398748",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        30.5,
+        15.5
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 14,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U2": {
+      "code": "C621424",
+      "provider": "KiCad 10 exterior proxy only, actual PCB EP 2.50 mm",
+      "file": "QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step",
+      "sha256": "096fc110543e6d324c5120c2d38e3dca87a389da9b6fac234f1fe40856295ef4",
+      "modelRotationDeg": 180,
+      "placementMm": [
+        34.0,
+        30.0
+      ],
+      "boardRotationDeg": 180.0,
+      "refPadsComparedToIpc": 25,
+      "maxIpcOffsetMm": 0.0
+    },
+    "U1": {
+      "code": "C114408",
+      "provider": "KiCad 10 package approximation",
+      "file": "LQFP-144_20x20mm_P0.5mm.step",
+      "sha256": "b4d698da8bb7697b754adb5655c932342462d9b9341cdaa081b3604dbdf7559b",
+      "modelRotationDeg": 0,
+      "placementMm": [
+        34.0,
+        56.0
+      ],
+      "boardRotationDeg": 0.0,
+      "refPadsComparedToIpc": 144,
+      "maxIpcOffsetMm": 0.0
+    }
+  }
+}

@@ -1,0 +1,821 @@
+{
+  "components": {
+    "U1": {
+      "pins": {
+        "1": null,
+        "2": null,
+        "3": null,
+        "4": null,
+        "5": null,
+        "6": "3V3",
+        "7": null,
+        "8": null,
+        "9": null,
+        "10": null,
+        "11": null,
+        "12": null,
+        "13": null,
+        "14": null,
+        "15": null,
+        "16": "GND",
+        "17": "3V3",
+        "18": null,
+        "19": null,
+        "20": null,
+        "21": null,
+        "22": null,
+        "23": null,
+        "24": null,
+        "25": "NRST",
+        "26": "ADC_IN",
+        "27": "MDC",
+        "28": null,
+        "29": null,
+        "30": "3V3",
+        "31": "GND",
+        "32": "VDDA",
+        "33": "VDDA",
+        "34": null,
+        "35": "REF_M",
+        "36": "MDIO",
+        "37": null,
+        "38": "GND",
+        "39": "3V3",
+        "40": null,
+        "41": null,
+        "42": null,
+        "43": "CRS_DV",
+        "44": "RXD0",
+        "45": "RXD1",
+        "46": "PHY_RST",
+        "47": null,
+        "48": null,
+        "49": null,
+        "50": null,
+        "51": "GND",
+        "52": "3V3",
+        "53": null,
+        "54": null,
+        "55": null,
+        "56": null,
+        "57": null,
+        "58": null,
+        "59": null,
+        "60": null,
+        "61": "GND",
+        "62": "3V3",
+        "63": null,
+        "64": null,
+        "65": null,
+        "66": null,
+        "67": null,
+        "68": null,
+        "69": null,
+        "70": "TXEN",
+        "71": "VCAP71",
+        "72": "3V3",
+        "73": "TXD0",
+        "74": "TXD1",
+        "75": null,
+        "76": null,
+        "77": null,
+        "78": null,
+        "79": null,
+        "80": null,
+        "81": null,
+        "82": null,
+        "83": "GND",
+        "84": "3V3",
+        "85": null,
+        "86": null,
+        "87": null,
+        "88": null,
+        "89": null,
+        "90": null,
+        "91": null,
+        "92": null,
+        "93": null,
+        "94": "GND",
+        "95": "3V3",
+        "96": null,
+        "97": null,
+        "98": null,
+        "99": null,
+        "100": null,
+        "101": null,
+        "102": null,
+        "103": null,
+        "104": null,
+        "105": "SWDIO",
+        "106": "VCAP106",
+        "107": "GND",
+        "108": "3V3",
+        "109": "SWCLK",
+        "110": null,
+        "111": null,
+        "112": null,
+        "113": null,
+        "114": null,
+        "115": null,
+        "116": null,
+        "117": null,
+        "118": null,
+        "119": null,
+        "120": "GND",
+        "121": "3V3",
+        "122": null,
+        "123": null,
+        "124": null,
+        "125": null,
+        "126": null,
+        "127": null,
+        "128": null,
+        "129": null,
+        "130": "GND",
+        "131": "3V3",
+        "132": null,
+        "133": null,
+        "134": null,
+        "135": null,
+        "136": null,
+        "137": null,
+        "138": "BOOT",
+        "139": null,
+        "140": null,
+        "141": null,
+        "142": null,
+        "143": "3V3",
+        "144": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C114408",
+        "Manufacturer Part": "STM32H743ZIT6"
+      }
+    },
+    "U2": {
+      "pins": {
+        "1": "PHY_A",
+        "2": "INTSEL",
+        "3": "REGOFF",
+        "4": null,
+        "5": "REF_P",
+        "6": "VDDCR",
+        "7": "RXD1",
+        "8": "RXD0",
+        "9": "3V3",
+        "10": "PHYAD0",
+        "11": "CRS_DV",
+        "12": "MDIO",
+        "13": "MDC",
+        "14": null,
+        "15": "PHY_RST",
+        "16": "TXEN",
+        "17": "TXD0",
+        "18": "TXD1",
+        "19": "PHY_A",
+        "20": "TX_N",
+        "21": "TX_P",
+        "22": "RX_N",
+        "23": "RX_P",
+        "24": "RBIAS",
+        "25": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C621424",
+        "Manufacturer Part": "LAN8742A-CZ-TR"
+      }
+    },
+    "J1": {
+      "pins": {
+        "1": "TX_P",
+        "2": "TX_N",
+        "3": "RX_P",
+        "4": "PHY_A",
+        "5": "PHY_A",
+        "6": "RX_N",
+        "7": null,
+        "8": "GND",
+        "9": null,
+        "10": null,
+        "11": null,
+        "12": null,
+        "SH": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C12074",
+        "Manufacturer Part": "HR911105A"
+      }
+    },
+    "J2": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C492401",
+        "Manufacturer Part": "PZ254V-11-02P"
+      }
+    },
+    "J3": {
+      "pins": {
+        "1": "3V3",
+        "2": "SWDIO",
+        "3": "GND",
+        "4": "SWCLK",
+        "5": "NRST"
+      },
+      "properties": {
+        "Supplier Part": "C492404",
+        "Manufacturer Part": "PZ254V-11-05P"
+      }
+    },
+    "RV1": {
+      "pins": {
+        "1": "GND",
+        "2": "WIPER",
+        "3": "VDDA"
+      },
+      "properties": {
+        "Supplier Part": "C5892179",
+        "Manufacturer Part": "3296W-1-103"
+      }
+    },
+    "Y1": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "XO",
+        "4": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C160451",
+        "Manufacturer Part": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃"
+      }
+    },
+    "C1": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C2": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C3": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C4": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C5": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C6": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C7": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C8": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C9": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C10": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C11": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C12": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C13": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C14": {
+      "pins": {
+        "1": "VCAP71",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C1607",
+        "Manufacturer Part": "CL10A225KP8NNNC"
+      }
+    },
+    "C15": {
+      "pins": {
+        "1": "VCAP106",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C1607",
+        "Manufacturer Part": "CL10A225KP8NNNC"
+      }
+    },
+    "C16": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C15849",
+        "Manufacturer Part": "CL10A105KB8NNNC"
+      }
+    },
+    "C17": {
+      "pins": {
+        "1": "VDDA",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C18": {
+      "pins": {
+        "1": "VDDA",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C15849",
+        "Manufacturer Part": "CL10A105KB8NNNC"
+      }
+    },
+    "C19": {
+      "pins": {
+        "1": "VDDA",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C19666",
+        "Manufacturer Part": "CL10A475KO8NNNC"
+      }
+    },
+    "C20": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C15850",
+        "Manufacturer Part": "CL21A106KAYNNNE"
+      }
+    },
+    "C21": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C22": {
+      "pins": {
+        "1": "NRST",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C23": {
+      "pins": {
+        "1": "ADC_IN",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "R1": {
+      "pins": {
+        "1": "WIPER",
+        "2": "ADC_IN"
+      },
+      "properties": {
+        "Supplier Part": "C21190",
+        "Manufacturer Part": "0603WAF1001T5E"
+      }
+    },
+    "R2": {
+      "pins": {
+        "1": "BOOT",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C25804",
+        "Manufacturer Part": "0603WAF1002T5E"
+      }
+    },
+    "R3": {
+      "pins": {
+        "1": "NRST",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C25804",
+        "Manufacturer Part": "0603WAF1002T5E"
+      }
+    },
+    "L1": {
+      "pins": {
+        "1": "3V3",
+        "2": "VDDA"
+      },
+      "properties": {
+        "Supplier Part": "C19330",
+        "Manufacturer Part": "BLM18AG601SN1D"
+      }
+    },
+    "L2": {
+      "pins": {
+        "1": "3V3",
+        "2": "PHY_A"
+      },
+      "properties": {
+        "Supplier Part": "C19330",
+        "Manufacturer Part": "BLM18AG601SN1D"
+      }
+    },
+    "C24": {
+      "pins": {
+        "1": "PHY_A",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C15850",
+        "Manufacturer Part": "CL21A106KAYNNNE"
+      }
+    },
+    "C25": {
+      "pins": {
+        "1": "PHY_A",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C26": {
+      "pins": {
+        "1": "PHY_A",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C27": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C28": {
+      "pins": {
+        "1": "VDDCR",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C15849",
+        "Manufacturer Part": "CL10A105KB8NNNC"
+      }
+    },
+    "C29": {
+      "pins": {
+        "1": "VDDCR",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C27694",
+        "Manufacturer Part": "CL10C471JB8NNNC"
+      }
+    },
+    "C30": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C31": {
+      "pins": {
+        "1": "PHY_A",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "C32": {
+      "pins": {
+        "1": "3V3",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C19666",
+        "Manufacturer Part": "CL10A475KO8NNNC"
+      }
+    },
+    "C33": {
+      "pins": {
+        "1": "PHY_RST",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C14663",
+        "Manufacturer Part": "CC0603KRX7R9BB104"
+      }
+    },
+    "R4": {
+      "pins": {
+        "1": "RBIAS",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C22864",
+        "Manufacturer Part": "0603WAF1212T5E"
+      }
+    },
+    "R5": {
+      "pins": {
+        "1": "INTSEL",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C23162",
+        "Manufacturer Part": "0603WAF4701T5E"
+      }
+    },
+    "R6": {
+      "pins": {
+        "1": "REGOFF",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C23162",
+        "Manufacturer Part": "0603WAF4701T5E"
+      }
+    },
+    "R7": {
+      "pins": {
+        "1": "PHYAD0",
+        "2": "GND"
+      },
+      "properties": {
+        "Supplier Part": "C23162",
+        "Manufacturer Part": "0603WAF4701T5E"
+      }
+    },
+    "R8": {
+      "pins": {
+        "1": "RXD1",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C23162",
+        "Manufacturer Part": "0603WAF4701T5E"
+      }
+    },
+    "R9": {
+      "pins": {
+        "1": "RXD0",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C23162",
+        "Manufacturer Part": "0603WAF4701T5E"
+      }
+    },
+    "R10": {
+      "pins": {
+        "1": "CRS_DV",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C23162",
+        "Manufacturer Part": "0603WAF4701T5E"
+      }
+    },
+    "R11": {
+      "pins": {
+        "1": "MDIO",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C22843",
+        "Manufacturer Part": "0603WAF1501T5E"
+      }
+    },
+    "R12": {
+      "pins": {
+        "1": "PHY_RST",
+        "2": "3V3"
+      },
+      "properties": {
+        "Supplier Part": "C25804",
+        "Manufacturer Part": "0603WAF1002T5E"
+      }
+    },
+    "R13": {
+      "pins": {
+        "1": "XO",
+        "2": "REF_M"
+      },
+      "properties": {
+        "Supplier Part": "C23345",
+        "Manufacturer Part": "0603WAF220JT5E"
+      }
+    },
+    "R14": {
+      "pins": {
+        "1": "XO",
+        "2": "REF_P"
+      },
+      "properties": {
+        "Supplier Part": "C23345",
+        "Manufacturer Part": "0603WAF220JT5E"
+      }
+    },
+    "R15": {
+      "pins": {
+        "1": "TX_N",
+        "2": "PHY_A"
+      },
+      "properties": {
+        "Supplier Part": "C23185",
+        "Manufacturer Part": "0603WAF499JT5E"
+      }
+    },
+    "R16": {
+      "pins": {
+        "1": "TX_P",
+        "2": "PHY_A"
+      },
+      "properties": {
+        "Supplier Part": "C23185",
+        "Manufacturer Part": "0603WAF499JT5E"
+      }
+    },
+    "R17": {
+      "pins": {
+        "1": "RX_N",
+        "2": "PHY_A"
+      },
+      "properties": {
+        "Supplier Part": "C23185",
+        "Manufacturer Part": "0603WAF499JT5E"
+      }
+    },
+    "R18": {
+      "pins": {
+        "1": "RX_P",
+        "2": "PHY_A"
+      },
+      "properties": {
+        "Supplier Part": "C23185",
+        "Manufacturer Part": "0603WAF499JT5E"
+      }
+    }
+  },
+  "exclusiveNets": [
+    "3V3",
+    "GND",
+    "NRST",
+    "ADC_IN",
+    "MDC",
+    "VDDA",
+    "REF_M",
+    "MDIO",
+    "CRS_DV",
+    "RXD0",
+    "RXD1",
+    "PHY_RST",
+    "TXEN",
+    "VCAP71",
+    "TXD0",
+    "TXD1",
+    "SWDIO",
+    "VCAP106",
+    "SWCLK",
+    "BOOT",
+    "PHY_A",
+    "INTSEL",
+    "REGOFF",
+    "REF_P",
+    "VDDCR",
+    "PHYAD0",
+    "TX_N",
+    "TX_P",
+    "RX_N",
+    "RX_P",
+    "RBIAS",
+    "WIPER",
+    "XO"
+  ]
+}
