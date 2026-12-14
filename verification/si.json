@@ -11,15 +11,15 @@
       "tolerancePercent": 10.0,
       "status": "incomplete",
       "widthsMm": [
-        0.19500088
+        0.182499
       ],
       "edgeGapsMm": [
-        0.27876151,
-        0.28499816,
-        1.07779237,
-        3.4479992,
-        4.87495538,
-        5.48518713
+        0.29126339,
+        0.29750004,
+        1.09029425,
+        3.63875066,
+        4.88745726,
+        5.6237305
       ],
       "geometryChanges": [
         {
@@ -29,17 +29,17 @@
             25.7099994
           ],
           "widthsMm": [
-            0.19500087999999996
+            0.18249899999999997
           ],
           "edgeGapsMm": [
-            0.2787615119,
-            0.28499816
+            0.2912633919,
+            0.29750004
           ],
           "ids": [
-            "027e75cc9c1a7689",
-            "332a7f8137a70a19",
-            "75f67c34f88500d4",
-            "f8da272b09861c64"
+            "3b8d6e56b5bf48fd",
+            "48792aca1575243e",
+            "e9de371e454fd9a7",
+            "eed0c9c172355c77"
           ]
         }
       ],
@@ -47,7 +47,7 @@
         {
           "net": "TX_P",
           "ids": [
-            "637052b4d7a49642"
+            "b450a68b9dc523ad"
           ],
           "layer": 1,
           "a": [
@@ -64,7 +64,7 @@
         {
           "net": "TX_P",
           "ids": [
-            "027e75cc9c1a7689"
+            "eed0c9c172355c77"
           ],
           "layer": 1,
           "a": [
@@ -81,8 +81,8 @@
         {
           "net": "TX_P",
           "ids": [
-            "027e75cc9c1a7689",
-            "332a7f8137a70a19"
+            "eed0c9c172355c77",
+            "48792aca1575243e"
           ],
           "layer": 1,
           "a": [
@@ -93,9 +93,9 @@
             32.13999922,
             25.70999938
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 0.2787615119,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 0.2912633919,
           "referenceLayers": [
             "15"
           ],
@@ -112,15 +112,15 @@
             "thicknessMm": 0.0100076,
             "dk": 3.3
           },
-          "estimatedOhm": 92.491,
-          "numericalMarginOhm": 0.925,
+          "estimatedOhm": 95.857,
+          "numericalMarginOhm": 0.959,
           "status": "passed"
         },
         {
           "net": "TX_P",
           "ids": [
-            "75f67c34f88500d4",
-            "f8da272b09861c64"
+            "e9de371e454fd9a7",
+            "3b8d6e56b5bf48fd"
           ],
           "layer": 1,
           "a": [
@@ -131,9 +131,9 @@
             32.13999922,
             24.229999799999998
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 0.28499816,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 0.29750004,
           "referenceLayers": [
             "15"
           ],
@@ -150,14 +150,14 @@
             "thicknessMm": 0.0100076,
             "dk": 3.3
           },
-          "estimatedOhm": 92.734,
-          "numericalMarginOhm": 0.927,
+          "estimatedOhm": 96.109,
+          "numericalMarginOhm": 0.961,
           "status": "passed"
         },
         {
           "net": "TX_P",
           "ids": [
-            "badee6ec8d37adcc"
+            "b1c78b790f367b50"
           ],
           "layer": 1,
           "a": [
@@ -174,7 +174,7 @@
         {
           "net": "TX_P",
           "ids": [
-            "f8798cb6477c0eb1"
+            "bbf28cd2dc5d4a8d"
           ],
           "layer": 1,
           "a": [
@@ -191,7 +191,7 @@
         {
           "net": "TX_P",
           "ids": [
-            "d47971b94f3f0aee"
+            "5e9e01338e6eaa67"
           ],
           "layer": 1,
           "a": [
@@ -208,8 +208,8 @@
         {
           "net": "TX_P",
           "ids": [
-            "d47971b94f3f0aee",
-            "1dcc6b6bfcbfbe65"
+            "5e9e01338e6eaa67",
+            "1808583c37089156"
           ],
           "layer": 1,
           "a": [
@@ -220,9 +220,9 @@
             31.4500006,
             21.35000048
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 1.0777923727,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 1.0902942527,
           "referenceLayers": [
             "15"
           ],
@@ -239,14 +239,14 @@
             "thicknessMm": 0.0100076,
             "dk": 3.3
           },
-          "estimatedOhm": 99.66,
-          "numericalMarginOhm": 0.997,
+          "estimatedOhm": 102.874,
+          "numericalMarginOhm": 1.029,
           "status": "passed"
         },
         {
           "net": "TX_P",
           "ids": [
-            "c0203732e7966557"
+            "fa2003f2479088e3"
           ],
           "layer": 1,
           "a": [
@@ -263,8 +263,8 @@
         {
           "net": "TX_P",
           "ids": [
-            "c0203732e7966557",
-            "743dfa30cc02e61c"
+            "fa2003f2479088e3",
+            "e1129b1806f1f4a1"
           ],
           "layer": 1,
           "a": [
@@ -275,9 +275,9 @@
             31.4500006,
             20.300000039999993
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 3.4479992,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 3.63875066,
           "referenceLayers": [
             "15"
           ],
@@ -295,7 +295,7 @@
         {
           "net": "TX_P",
           "ids": [
-            "aebd5ae80c73b308"
+            "8a72007285339174"
           ],
           "layer": 1,
           "a": [
@@ -312,7 +312,7 @@
         {
           "net": "TX_P",
           "ids": [
-            "6ddffc9977e274ec"
+            "a14c19d3c1c5d16f"
           ],
           "layer": 1,
           "a": [
@@ -329,8 +329,8 @@
         {
           "net": "TX_P",
           "ids": [
-            "82938d14fab8d31d",
-            "1dcc6b6bfcbfbe65"
+            "356e6db2f596e419",
+            "1808583c37089156"
           ],
           "layer": 1,
           "a": [
@@ -338,12 +338,12 @@
             17.55000046
           ],
           "b": [
-            32.83499910000001,
-            17.364999560000015
+            32.834999100000005,
+            17.364999560000008
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 4.8749553775,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 4.8874572575,
           "referenceLayers": [
             "15"
           ],
@@ -361,16 +361,16 @@
         {
           "net": "TX_P",
           "ids": [
-            "82938d14fab8d31d"
+            "356e6db2f596e419"
           ],
           "layer": 1,
           "a": [
-            32.83499910000001,
-            17.364999560000015
+            32.834999100000005,
+            17.364999560000008
           ],
           "b": [
-            32.40349882000002,
-            16.933499280000014
+            32.31437403,
+            16.844374490000007
           ],
           "status": "incomplete",
           "reason": "no overlapping parallel partner"
@@ -378,21 +378,21 @@
         {
           "net": "TX_P",
           "ids": [
-            "82938d14fab8d31d",
-            "594e281ade53ac17"
+            "356e6db2f596e419",
+            "4bcc07e4ae2cdf7e"
           ],
           "layer": 1,
           "a": [
-            32.40349882000002,
-            16.933499280000014
+            32.31437403,
+            16.844374490000007
           ],
           "b": [
-            31.97999954,
-            16.509999999999998
+            31.80999988,
+            16.34000034
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 5.4851871296,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 5.6237304964,
           "referenceLayers": [
             "15"
           ],
@@ -410,16 +410,16 @@
         {
           "net": "TX_P",
           "ids": [
-            "1acb45feee7ecec9"
+            "4c6f8fe1a73737e0"
           ],
           "layer": 1,
           "a": [
-            31.97999954,
-            16.509999999999998
+            31.80999988,
+            16.34000034
           ],
           "b": [
-            31.510000480000002,
-            16.509999999999998
+            31.80999988,
+            15.72999902
           ],
           "status": "incomplete",
           "reason": "no overlapping parallel partner"
@@ -427,16 +427,33 @@
         {
           "net": "TX_P",
           "ids": [
-            "15f36677754e6b62"
+            "fe48c646aa9cea51"
           ],
           "layer": 1,
           "a": [
-            31.510000480000002,
-            16.509999999999998
+            31.80999988,
+            15.72999902
           ],
           "b": [
-            30.500299679999998,
-            15.499100319999998
+            31.580000339999998,
+            15.499999480000001
+          ],
+          "status": "incomplete",
+          "reason": "no overlapping parallel partner"
+        },
+        {
+          "net": "TX_P",
+          "ids": [
+            "07797becd0558a39"
+          ],
+          "layer": 1,
+          "a": [
+            31.580000339999998,
+            15.499999480000001
+          ],
+          "b": [
+            30.499999959999997,
+            15.499999480000001
           ],
           "status": "incomplete",
           "reason": "no overlapping parallel partner"
@@ -444,7 +461,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "d66c4efde9ec581a"
+            "b74185a61479708c"
           ],
           "layer": 1,
           "a": [
@@ -461,7 +478,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "332a7f8137a70a19"
+            "48792aca1575243e"
           ],
           "layer": 1,
           "a": [
@@ -478,7 +495,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "f8da272b09861c64"
+            "3b8d6e56b5bf48fd"
           ],
           "layer": 1,
           "a": [
@@ -495,7 +512,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "021189eb897e9207"
+            "6f6b74fd6a806fe3"
           ],
           "layer": 1,
           "a": [
@@ -512,7 +529,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "80e484afdec00b66"
+            "0378e592bd2b5e03"
           ],
           "layer": 1,
           "a": [
@@ -529,7 +546,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "1dcc6b6bfcbfbe65"
+            "1808583c37089156"
           ],
           "layer": 1,
           "a": [
@@ -546,7 +563,7 @@
         {
           "net": "TX_N",
           "ids": [
-            "583d882c46401420"
+            "ead722f8f95fd6fb"
           ],
           "layer": 1,
           "a": [
@@ -554,7 +571,7 @@
             20.94999874
           ],
           "b": [
-            28.38699936,
+            28.208749779999998,
             20.94999874
           ],
           "status": "incomplete",
@@ -563,15 +580,15 @@
         {
           "net": "TX_N",
           "ids": [
-            "594e281ade53ac17"
+            "4bcc07e4ae2cdf7e"
           ],
           "layer": 1,
           "a": [
-            27.96350007999999,
-            20.526499459999986
+            27.704375629999976,
+            20.445624589999973
           ],
           "b": [
-            27.80700052,
+            27.62875094,
             20.369999899999996
           ],
           "status": "incomplete",
@@ -580,15 +597,15 @@
         {
           "net": "TX_N",
           "ids": [
-            "743dfa30cc02e61c"
+            "e1129b1806f1f4a1"
           ],
           "layer": 1,
           "a": [
-            27.80700052,
+            27.62875094,
             20.300000039999993
           ],
           "b": [
-            27.80700052,
+            27.62875094,
             19.099999899999997
           ],
           "status": "incomplete",
@@ -597,15 +614,15 @@
         {
           "net": "TX_N",
           "ids": [
-            "f263310e6d1cb201"
+            "1d84e8cfd853847c"
           ],
           "layer": 1,
           "a": [
-            27.80700052,
+            27.62875094,
             19.099999899999997
           ],
           "b": [
-            28.86700094,
+            28.688748819999997,
             18.039999480000002
           ],
           "status": "incomplete",
@@ -614,11 +631,11 @@
         {
           "net": "TX_N",
           "ids": [
-            "9911b658e4da9d31"
+            "52ef29d778e5cad2"
           ],
           "layer": 1,
           "a": [
-            28.86700094,
+            28.688748819999997,
             18.039999480000002
           ],
           "b": [
@@ -631,7 +648,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "d66c4efde9ec581a": {
+        "b74185a61479708c": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -639,7 +656,7 @@
             "continuous": true
           }
         },
-        "332a7f8137a70a19": {
+        "48792aca1575243e": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -647,7 +664,7 @@
             "continuous": true
           }
         },
-        "f8da272b09861c64": {
+        "3b8d6e56b5bf48fd": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -655,7 +672,7 @@
             "continuous": true
           }
         },
-        "021189eb897e9207": {
+        "6f6b74fd6a806fe3": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -663,7 +680,7 @@
             "continuous": true
           }
         },
-        "80e484afdec00b66": {
+        "0378e592bd2b5e03": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -671,7 +688,7 @@
             "continuous": true
           }
         },
-        "1dcc6b6bfcbfbe65": {
+        "1808583c37089156": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -679,7 +696,7 @@
             "continuous": true
           }
         },
-        "583d882c46401420": {
+        "ead722f8f95fd6fb": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -687,7 +704,7 @@
             "continuous": true
           }
         },
-        "594e281ade53ac17": {
+        "4bcc07e4ae2cdf7e": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -695,7 +712,7 @@
             "continuous": true
           }
         },
-        "743dfa30cc02e61c": {
+        "e1129b1806f1f4a1": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -703,7 +720,7 @@
             "continuous": true
           }
         },
-        "f263310e6d1cb201": {
+        "1d84e8cfd853847c": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -711,7 +728,7 @@
             "continuous": true
           }
         },
-        "9911b658e4da9d31": {
+        "52ef29d778e5cad2": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -720,7 +737,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "637052b4d7a49642": {
+        "b450a68b9dc523ad": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -728,7 +745,7 @@
             "continuous": true
           }
         },
-        "027e75cc9c1a7689": {
+        "eed0c9c172355c77": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -736,7 +753,7 @@
             "continuous": true
           }
         },
-        "75f67c34f88500d4": {
+        "e9de371e454fd9a7": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -744,7 +761,7 @@
             "continuous": true
           }
         },
-        "badee6ec8d37adcc": {
+        "b1c78b790f367b50": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -752,7 +769,7 @@
             "continuous": true
           }
         },
-        "f8798cb6477c0eb1": {
+        "bbf28cd2dc5d4a8d": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -760,7 +777,7 @@
             "continuous": true
           }
         },
-        "d47971b94f3f0aee": {
+        "5e9e01338e6eaa67": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -768,7 +785,7 @@
             "continuous": true
           }
         },
-        "c0203732e7966557": {
+        "fa2003f2479088e3": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -776,7 +793,7 @@
             "continuous": true
           }
         },
-        "aebd5ae80c73b308": {
+        "8a72007285339174": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -784,7 +801,7 @@
             "continuous": true
           }
         },
-        "6ddffc9977e274ec": {
+        "a14c19d3c1c5d16f": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -792,7 +809,7 @@
             "continuous": true
           }
         },
-        "82938d14fab8d31d": {
+        "356e6db2f596e419": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -800,7 +817,7 @@
             "continuous": true
           }
         },
-        "1acb45feee7ecec9": {
+        "4c6f8fe1a73737e0": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -808,7 +825,20 @@
             "continuous": true
           }
         },
-        "15f36677754e6b62": {
+        "fe48c646aa9cea51": {
+          "15": {
+            "net": "GND",
+            "layer": 15,
+            "marginMm": 0.125000004,
+            "continuous": false,
+            "reason": "参考层投影范围实际缺铜",
+            "positionMm": [
+              31.486677212323343,
+              15.613185395353316
+            ]
+          }
+        },
+        "07797becd0558a39": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -828,21 +858,21 @@
       "tolerancePercent": 10.0,
       "status": "incomplete",
       "widthsMm": [
-        0.19500088
+        0.182499
       ],
       "edgeGapsMm": [
-        0.27875972,
-        0.2850007,
-        3.60499914,
-        4.38500012,
-        4.42240615
+        0.2912616,
+        0.29750258,
+        3.61750102,
+        4.397502,
+        4.43490803
       ],
       "geometryChanges": [],
       "sections": [
         {
           "net": "RX_P",
           "ids": [
-            "9c27436673267d03"
+            "14860bae6271ffab"
           ],
           "layer": 1,
           "a": [
@@ -859,8 +889,8 @@
         {
           "net": "RX_P",
           "ids": [
-            "e32fef97e0711eb1",
-            "9d23cc3274d89662"
+            "807339e3dc9b26e9",
+            "90922e13f6ea9265"
           ],
           "layer": 1,
           "a": [
@@ -871,9 +901,9 @@
             36.195,
             26.04499998
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 0.2787597159,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 0.2912615959,
           "referenceLayers": [
             "15"
           ],
@@ -890,14 +920,14 @@
             "thicknessMm": 0.0100076,
             "dk": 3.3
           },
-          "estimatedOhm": 92.49,
-          "numericalMarginOhm": 0.925,
+          "estimatedOhm": 95.857,
+          "numericalMarginOhm": 0.959,
           "status": "passed"
         },
         {
           "net": "RX_P",
           "ids": [
-            "e32fef97e0711eb1"
+            "807339e3dc9b26e9"
           ],
           "layer": 1,
           "a": [
@@ -914,7 +944,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "92f039473181bcce"
+            "02df4d78b4272988"
           ],
           "layer": 1,
           "a": [
@@ -931,8 +961,8 @@
         {
           "net": "RX_P",
           "ids": [
-            "92f039473181bcce",
-            "c4d1373dcb20d02f"
+            "02df4d78b4272988",
+            "3b1260bc21bc90f9"
           ],
           "layer": 1,
           "a": [
@@ -943,9 +973,9 @@
             36.34000098,
             24.229999799999998
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 0.2850007,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 0.29750258,
           "referenceLayers": [
             "15"
           ],
@@ -962,14 +992,14 @@
             "thicknessMm": 0.0100076,
             "dk": 3.3
           },
-          "estimatedOhm": 92.734,
-          "numericalMarginOhm": 0.927,
+          "estimatedOhm": 96.11,
+          "numericalMarginOhm": 0.961,
           "status": "passed"
         },
         {
           "net": "RX_P",
           "ids": [
-            "b4c274d9ecc41ba4"
+            "87dd0857d2decad1"
           ],
           "layer": 1,
           "a": [
@@ -986,7 +1016,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "0575e2273016202d"
+            "2fca18d1de334bf7"
           ],
           "layer": 1,
           "a": [
@@ -1003,7 +1033,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "c4a494709970393d"
+            "9be8380164782114"
           ],
           "layer": 1,
           "a": [
@@ -1020,8 +1050,8 @@
         {
           "net": "RX_P",
           "ids": [
-            "e1bb1a8dab848762",
-            "a6ae57f8d5d33c95"
+            "84a6f3a7aee0108e",
+            "7570531a2f9ef0bc"
           ],
           "layer": 1,
           "a": [
@@ -1032,9 +1062,9 @@
             38.1,
             19.850000939999997
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 3.60499914,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 3.61750102,
           "referenceLayers": [
             "15"
           ],
@@ -1052,7 +1082,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "e1bb1a8dab848762"
+            "84a6f3a7aee0108e"
           ],
           "layer": 1,
           "a": [
@@ -1069,7 +1099,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "5d45312d507ec0ab"
+            "9f999961196d5c1a"
           ],
           "layer": 1,
           "a": [
@@ -1086,8 +1116,8 @@
         {
           "net": "RX_P",
           "ids": [
-            "5d45312d507ec0ab",
-            "d359c834b2de3f22"
+            "9f999961196d5c1a",
+            "aad34ef738f2aa79"
           ],
           "layer": 1,
           "a": [
@@ -1098,9 +1128,9 @@
             37.5649998,
             16.885000520000002
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 4.4224061466,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 4.4349080266,
           "referenceLayers": [
             "15"
           ],
@@ -1118,7 +1148,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "5d45312d507ec0ab"
+            "9f999961196d5c1a"
           ],
           "layer": 1,
           "a": [
@@ -1135,7 +1165,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "4ae6819c2f144ea4"
+            "fe54dabfc7f44388"
           ],
           "layer": 1,
           "a": [
@@ -1152,7 +1182,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "4ae6819c2f144ea4"
+            "fe54dabfc7f44388"
           ],
           "layer": 1,
           "a": [
@@ -1169,7 +1199,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "4ae6819c2f144ea4"
+            "fe54dabfc7f44388"
           ],
           "layer": 1,
           "a": [
@@ -1186,8 +1216,8 @@
         {
           "net": "RX_P",
           "ids": [
-            "4ae6819c2f144ea4",
-            "6a7f5ac5de9f1160"
+            "fe54dabfc7f44388",
+            "5d4c22375d850d22"
           ],
           "layer": 1,
           "a": [
@@ -1198,9 +1228,9 @@
             34.54999948,
             16.76999948
           ],
-          "widthMm": 0.19500087999999996,
-          "pairWidthMm": 0.19500087999999996,
-          "edgeGapMm": 4.38500012,
+          "widthMm": 0.18249899999999997,
+          "pairWidthMm": 0.18249899999999997,
+          "edgeGapMm": 4.397502,
           "referenceLayers": [
             "15"
           ],
@@ -1218,7 +1248,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "4ae6819c2f144ea4"
+            "fe54dabfc7f44388"
           ],
           "layer": 1,
           "a": [
@@ -1235,7 +1265,7 @@
         {
           "net": "RX_P",
           "ids": [
-            "e90b59aac6d43e72"
+            "2a2f21ac56083f57"
           ],
           "layer": 1,
           "a": [
@@ -1252,7 +1282,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "cfaa31224aad0ad1"
+            "67f3d3d3d3ff4ef7"
           ],
           "layer": 1,
           "a": [
@@ -1269,7 +1299,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "9d23cc3274d89662"
+            "90922e13f6ea9265"
           ],
           "layer": 1,
           "a": [
@@ -1286,7 +1316,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "69df1db1bc4946fb"
+            "0d6b72543459a4bc"
           ],
           "layer": 1,
           "a": [
@@ -1303,7 +1333,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "fab6d67d2a0023d9"
+            "1185c467b7c79252"
           ],
           "layer": 1,
           "a": [
@@ -1320,7 +1350,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "4b499366ba0f580b"
+            "5eee508a9bca4ea0"
           ],
           "layer": 1,
           "a": [
@@ -1337,7 +1367,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "2b715c7a48dada91"
+            "f448304825ce06b9"
           ],
           "layer": 1,
           "a": [
@@ -1354,7 +1384,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "9fdb2ce5b3b22345"
+            "e4ecc77228290a84"
           ],
           "layer": 1,
           "a": [
@@ -1371,7 +1401,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "f590a8e668946e91"
+            "fa4dc0888835dd48"
           ],
           "layer": 1,
           "a": [
@@ -1388,7 +1418,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "9aee0eba882a22fa"
+            "3b25b120d0c139ed"
           ],
           "layer": 1,
           "a": [
@@ -1405,7 +1435,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "6a7f5ac5de9f1160"
+            "5d4c22375d850d22"
           ],
           "layer": 1,
           "a": [
@@ -1422,7 +1452,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "5ed601f867114b89"
+            "848ce0fa2abbd23d"
           ],
           "layer": 1,
           "a": [
@@ -1439,7 +1469,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "ccb11ff47c5784f2"
+            "6dfae45f30900474"
           ],
           "layer": 1,
           "a": [
@@ -1456,7 +1486,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "ebc8803f26deb7f5"
+            "3054893762cbfc26"
           ],
           "layer": 1,
           "a": [
@@ -1473,7 +1503,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "a6ae57f8d5d33c95"
+            "7570531a2f9ef0bc"
           ],
           "layer": 1,
           "a": [
@@ -1490,7 +1520,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "c2feb82b955129d4"
+            "bdc7e7ed939ee027"
           ],
           "layer": 1,
           "a": [
@@ -1507,7 +1537,7 @@
         {
           "net": "RX_N",
           "ids": [
-            "3aaedde20d16c47a"
+            "027566f4da1556f1"
           ],
           "layer": 1,
           "a": [
@@ -1524,7 +1554,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "cfaa31224aad0ad1": {
+        "67f3d3d3d3ff4ef7": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1532,7 +1562,7 @@
             "continuous": true
           }
         },
-        "9d23cc3274d89662": {
+        "90922e13f6ea9265": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1540,7 +1570,7 @@
             "continuous": true
           }
         },
-        "c4d1373dcb20d02f": {
+        "3b1260bc21bc90f9": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1548,7 +1578,7 @@
             "continuous": true
           }
         },
-        "69df1db1bc4946fb": {
+        "0d6b72543459a4bc": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1556,7 +1586,7 @@
             "continuous": true
           }
         },
-        "fab6d67d2a0023d9": {
+        "1185c467b7c79252": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1564,7 +1594,7 @@
             "continuous": true
           }
         },
-        "4b499366ba0f580b": {
+        "5eee508a9bca4ea0": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1572,7 +1602,7 @@
             "continuous": true
           }
         },
-        "2b715c7a48dada91": {
+        "f448304825ce06b9": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1580,7 +1610,7 @@
             "continuous": true
           }
         },
-        "9fdb2ce5b3b22345": {
+        "e4ecc77228290a84": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1588,7 +1618,7 @@
             "continuous": true
           }
         },
-        "f590a8e668946e91": {
+        "fa4dc0888835dd48": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1596,7 +1626,7 @@
             "continuous": true
           }
         },
-        "9aee0eba882a22fa": {
+        "3b25b120d0c139ed": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1604,7 +1634,7 @@
             "continuous": true
           }
         },
-        "6a7f5ac5de9f1160": {
+        "5d4c22375d850d22": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1612,7 +1642,7 @@
             "continuous": true
           }
         },
-        "5ed601f867114b89": {
+        "848ce0fa2abbd23d": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1620,7 +1650,7 @@
             "continuous": true
           }
         },
-        "ccb11ff47c5784f2": {
+        "6dfae45f30900474": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1628,7 +1658,7 @@
             "continuous": true
           }
         },
-        "ebc8803f26deb7f5": {
+        "3054893762cbfc26": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1636,7 +1666,7 @@
             "continuous": true
           }
         },
-        "7f3e818bb3ecf82e": {
+        "b53587ca63b02344": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1644,7 +1674,7 @@
             "continuous": true
           }
         },
-        "d359c834b2de3f22": {
+        "aad34ef738f2aa79": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1652,7 +1682,7 @@
             "continuous": true
           }
         },
-        "a6ae57f8d5d33c95": {
+        "7570531a2f9ef0bc": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1660,7 +1690,7 @@
             "continuous": true
           }
         },
-        "c2feb82b955129d4": {
+        "bdc7e7ed939ee027": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1668,7 +1698,7 @@
             "continuous": true
           }
         },
-        "c91868850b537ba2": {
+        "5bc7c11cbfb1be2f": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1676,7 +1706,7 @@
             "continuous": true
           }
         },
-        "3aaedde20d16c47a": {
+        "027566f4da1556f1": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1685,7 +1715,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "9c27436673267d03": {
+        "14860bae6271ffab": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1693,7 +1723,7 @@
             "continuous": true
           }
         },
-        "e32fef97e0711eb1": {
+        "807339e3dc9b26e9": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1701,7 +1731,7 @@
             "continuous": true
           }
         },
-        "92f039473181bcce": {
+        "02df4d78b4272988": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1709,7 +1739,7 @@
             "continuous": true
           }
         },
-        "b4c274d9ecc41ba4": {
+        "87dd0857d2decad1": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1717,7 +1747,7 @@
             "continuous": true
           }
         },
-        "0575e2273016202d": {
+        "2fca18d1de334bf7": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1725,7 +1755,7 @@
             "continuous": true
           }
         },
-        "c4a494709970393d": {
+        "9be8380164782114": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1733,7 +1763,7 @@
             "continuous": true
           }
         },
-        "e1bb1a8dab848762": {
+        "84a6f3a7aee0108e": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1741,7 +1771,7 @@
             "continuous": true
           }
         },
-        "5d45312d507ec0ab": {
+        "9f999961196d5c1a": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1749,7 +1779,7 @@
             "continuous": true
           }
         },
-        "4ae6819c2f144ea4": {
+        "fe54dabfc7f44388": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1757,7 +1787,7 @@
             "continuous": true
           }
         },
-        "e90b59aac6d43e72": {
+        "2a2f21ac56083f57": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1784,7 +1814,7 @@
         {
           "net": "REF_M",
           "ids": [
-            "e4842302c3eed144"
+            "68673e0abfa78fab"
           ],
           "layer": 1,
           "a": [
@@ -1819,7 +1849,7 @@
         {
           "net": "REF_M",
           "ids": [
-            "3beeee22753c4640"
+            "8e1cbb4698caa14a"
           ],
           "layer": 1,
           "a": [
@@ -1854,7 +1884,7 @@
         {
           "net": "REF_M",
           "ids": [
-            "6d1f22ddc90b62eb"
+            "7d8a13aa776686c6"
           ],
           "layer": 1,
           "a": [
@@ -1889,7 +1919,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "e4842302c3eed144": {
+        "68673e0abfa78fab": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1897,7 +1927,7 @@
             "continuous": true
           }
         },
-        "3beeee22753c4640": {
+        "8e1cbb4698caa14a": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1905,7 +1935,7 @@
             "continuous": true
           }
         },
-        "6d1f22ddc90b62eb": {
+        "7d8a13aa776686c6": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -1929,17 +1959,17 @@
       "geometryChanges": [],
       "sections": [
         {
-          "id": "8d9cb01a4423f489",
+          "id": "4d3c1ed8ebc0f76e",
           "net": "REF_P",
-          "x": 27.42889358,
-          "y": 33.46030392,
+          "x": 27.4289012,
+          "y": 33.46029883999999,
           "holeMm": 0.30500066,
           "viaType": 0,
           "status": "incomplete",
           "reason": "transition or unsupported primitive lacks a 3-D cross section"
         },
         {
-          "id": "b6913e8f66f0494f",
+          "id": "4093825347fbda0e",
           "net": "REF_P",
           "x": 36.705400299999994,
           "y": 30.763499559999996,
@@ -1951,7 +1981,7 @@
         {
           "net": "REF_P",
           "ids": [
-            "1e7d1331239b3afb"
+            "46a70acd9de399a5"
           ],
           "layer": 1,
           "a": [
@@ -1959,8 +1989,8 @@
             34.30020064
           ],
           "b": [
-            27.42889358,
-            33.46030392
+            27.4289012,
+            33.46029883999999
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -1985,7 +2015,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "1e7d1331239b3afb",
+              "id": "46a70acd9de399a5",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -2000,12 +2030,12 @@
         {
           "net": "REF_P",
           "ids": [
-            "6fd687e2d836bcee"
+            "68161165dba6b032"
           ],
           "layer": 2,
           "a": [
-            27.42889358,
-            33.46030392
+            27.4289012,
+            33.46029883999999
           ],
           "b": [
             30.4300001,
@@ -2034,7 +2064,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "6fd687e2d836bcee",
+              "id": "68161165dba6b032",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -2049,7 +2079,7 @@
         {
           "net": "REF_P",
           "ids": [
-            "4c963cc35a091b17"
+            "8e17377e8add28fe"
           ],
           "layer": 2,
           "a": [
@@ -2083,7 +2113,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "4c963cc35a091b17",
+              "id": "8e17377e8add28fe",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -2098,7 +2128,7 @@
         {
           "net": "REF_P",
           "ids": [
-            "e47b9735f14c0d4c"
+            "900add390ff39a1f"
           ],
           "layer": 1,
           "a": [
@@ -2132,7 +2162,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "e47b9735f14c0d4c",
+              "id": "900add390ff39a1f",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -2147,7 +2177,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "1e7d1331239b3afb": {
+        "46a70acd9de399a5": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2156,7 +2186,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "6fd687e2d836bcee": {
+        "68161165dba6b032": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -2165,7 +2195,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "4c963cc35a091b17": {
+        "8e17377e8add28fe": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -2174,7 +2204,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "e47b9735f14c0d4c": {
+        "900add390ff39a1f": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2201,7 +2231,7 @@
         {
           "net": "XO",
           "ids": [
-            "0826e3a10b5bd825"
+            "b7d7e46fd2a32df1"
           ],
           "layer": 1,
           "a": [
@@ -2236,7 +2266,7 @@
         {
           "net": "XO",
           "ids": [
-            "f18d75950b34a361"
+            "c395b664cd51f652"
           ],
           "layer": 1,
           "a": [
@@ -2271,7 +2301,7 @@
         {
           "net": "XO",
           "ids": [
-            "c3b43b2eb97f97ec"
+            "2a33f59c499a3cf1"
           ],
           "layer": 1,
           "a": [
@@ -2306,7 +2336,7 @@
         {
           "net": "XO",
           "ids": [
-            "bca42d2269ad7fba"
+            "98907d7b661ec573"
           ],
           "layer": 1,
           "a": [
@@ -2341,7 +2371,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "0826e3a10b5bd825": {
+        "b7d7e46fd2a32df1": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2349,7 +2379,7 @@
             "continuous": true
           }
         },
-        "f18d75950b34a361": {
+        "c395b664cd51f652": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2357,7 +2387,7 @@
             "continuous": true
           }
         },
-        "c3b43b2eb97f97ec": {
+        "2a33f59c499a3cf1": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2365,7 +2395,7 @@
             "continuous": true
           }
         },
-        "bca42d2269ad7fba": {
+        "98907d7b661ec573": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2381,7 +2411,7 @@
       ],
       "targetOhm": 50.0,
       "tolerancePercent": 10.0,
-      "status": "issues",
+      "status": "incomplete",
       "widthsMm": [
         0.16999966
       ],
@@ -2389,20 +2419,20 @@
       "geometryChanges": [],
       "sections": [
         {
-          "id": "af69c4e656a56d8e",
+          "id": "62fb71ce93e66248",
           "net": "TXD0",
-          "x": 31.297587899999996,
-          "y": 28.28781236,
+          "x": 30.92033948,
+          "y": 28.68898504,
           "holeMm": 0.30500066,
           "viaType": 0,
           "status": "incomplete",
           "reason": "transition or unsupported primitive lacks a 3-D cross section"
         },
         {
-          "id": "8366c097e78ffda3",
+          "id": "ef0d7b427e544453",
           "net": "TXD0",
-          "x": 44.431582459999994,
-          "y": 37.31808132,
+          "x": 44.431600239999995,
+          "y": 37.3180991,
           "holeMm": 0.30500066,
           "viaType": 0,
           "status": "incomplete",
@@ -2411,7 +2441,7 @@
         {
           "net": "TXD0",
           "ids": [
-            "413fe307f2ce6d33"
+            "b08afcf9d0052da4"
           ],
           "layer": 1,
           "a": [
@@ -2446,7 +2476,7 @@
         {
           "net": "TXD0",
           "ids": [
-            "0e962cfed494d377"
+            "f3c95919d2f06b2b"
           ],
           "layer": 1,
           "a": [
@@ -2454,61 +2484,8 @@
             29.250599360000002
           ],
           "b": [
-            31.31240118,
-            28.950599959999998
-          ],
-          "widthMm": 0.16999966,
-          "referenceLayers": [
-            "15"
-          ],
-          "copperThicknessMm": 0.035,
-          "above": [],
-          "below": [
-            [
-              0.125000004,
-              4.2
-            ]
-          ],
-          "coating": {
-            "source": "EDA-uniform-coating",
-            "thicknessMm": 0.0100076,
-            "dk": 3.3
-          },
-          "estimatedOhm": 53.602,
-          "numericalMarginOhm": 0.536,
-          "status": "issues",
-          "reason": "reference plane has a confirmed interruption",
-          "referenceGaps": [
-            {
-              "id": "0e962cfed494d377",
-              "layer": "15",
-              "observed": {
-                "net": "GND",
-                "layer": 15,
-                "marginMm": 0.125000004,
-                "continuous": false,
-                "reason": "参考层投影范围实际缺铜",
-                "positionMm": [
-                  31.46089348666945,
-                  28.810760782324706
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "net": "TXD0",
-          "ids": [
-            "961c84fd331b8e71"
-          ],
-          "layer": 1,
-          "a": [
-            31.31240118,
-            28.950599959999998
-          ],
-          "b": [
-            31.297587899999996,
-            28.28781236
+            30.92033948,
+            28.68898504
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -2533,7 +2510,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "961c84fd331b8e71",
+              "id": "f3c95919d2f06b2b",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -2548,16 +2525,16 @@
         {
           "net": "TXD0",
           "ids": [
-            "0940db4ed850e002"
+            "6aa62c9a4bed8bae"
           ],
           "layer": 2,
           "a": [
-            31.297587899999996,
-            28.28781236
+            30.92033948,
+            28.68898504
           ],
           "b": [
-            31.57638592,
-            27.68834696
+            31.54921046,
+            27.491001659999995
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -2582,7 +2559,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "0940db4ed850e002",
+              "id": "6aa62c9a4bed8bae",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -2597,16 +2574,16 @@
         {
           "net": "TXD0",
           "ids": [
-            "a43b51c55db850f5"
+            "547a00787e04d058"
           ],
           "layer": 2,
           "a": [
-            31.57638592,
-            27.68834696
+            31.54921046,
+            27.491001659999995
           ],
           "b": [
-            34.70833546,
-            26.69869438
+            34.7082999,
+            26.698699459999997
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -2627,39 +2604,21 @@
           },
           "estimatedOhm": 53.602,
           "numericalMarginOhm": 0.536,
-          "status": "issues",
-          "reason": "reference plane has a confirmed interruption",
-          "referenceGaps": [
-            {
-              "id": "a43b51c55db850f5",
-              "layer": "18",
-              "observed": {
-                "net": "GND",
-                "layer": 18,
-                "marginMm": 0.125000004,
-                "continuous": false,
-                "reason": "参考层投影范围实际缺铜",
-                "positionMm": [
-                  31.637431454358826,
-                  27.849267389347045
-                ]
-              }
-            }
-          ]
+          "status": "passed"
         },
         {
           "net": "TXD0",
           "ids": [
-            "356d25fe00a29a4a"
+            "f617d6707c2283b6"
           ],
           "layer": 2,
           "a": [
-            34.70833546,
-            26.69869438
+            34.7082999,
+            26.698699459999997
           ],
           "b": [
-            44.431582459999994,
-            37.31808132
+            44.431600239999995,
+            37.3180991
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -2684,7 +2643,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "356d25fe00a29a4a",
+              "id": "f617d6707c2283b6",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -2699,12 +2658,12 @@
         {
           "net": "TXD0",
           "ids": [
-            "0b405fd03ab2c03e"
+            "3d933f05cb9fc564"
           ],
           "layer": 1,
           "a": [
-            44.431582459999994,
-            37.31808132
+            44.431600239999995,
+            37.3180991
           ],
           "b": [
             44.61239998,
@@ -2733,7 +2692,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "0b405fd03ab2c03e",
+              "id": "3d933f05cb9fc564",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -2748,7 +2707,7 @@
         {
           "net": "TXD0",
           "ids": [
-            "c4855b72f5ea5ba5"
+            "3d81f7d22f3b1bef"
           ],
           "layer": 1,
           "a": [
@@ -2783,7 +2742,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "413fe307f2ce6d33": {
+        "b08afcf9d0052da4": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2791,20 +2750,7 @@
             "continuous": true
           }
         },
-        "0e962cfed494d377": {
-          "15": {
-            "net": "GND",
-            "layer": 15,
-            "marginMm": 0.125000004,
-            "continuous": false,
-            "reason": "参考层投影范围实际缺铜",
-            "positionMm": [
-              31.46089348666945,
-              28.810760782324706
-            ]
-          }
-        },
-        "961c84fd331b8e71": {
+        "f3c95919d2f06b2b": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2813,7 +2759,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "0940db4ed850e002": {
+        "6aa62c9a4bed8bae": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -2822,20 +2768,15 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "a43b51c55db850f5": {
+        "547a00787e04d058": {
           "18": {
             "net": "GND",
             "layer": 18,
             "marginMm": 0.125000004,
-            "continuous": false,
-            "reason": "参考层投影范围实际缺铜",
-            "positionMm": [
-              31.637431454358826,
-              27.849267389347045
-            ]
+            "continuous": true
           }
         },
-        "356d25fe00a29a4a": {
+        "f617d6707c2283b6": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -2844,7 +2785,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "0b405fd03ab2c03e": {
+        "3d933f05cb9fc564": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2853,7 +2794,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "c4855b72f5ea5ba5": {
+        "3d81f7d22f3b1bef": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -2877,17 +2818,17 @@
       "geometryChanges": [],
       "sections": [
         {
-          "id": "0d243ad2148e9c82",
+          "id": "3fb55bdbfe07aed9",
           "net": "TXD1",
-          "x": 32.158299920000005,
-          "y": 28.350799279999997,
+          "x": 32.158355799999995,
+          "y": 28.176382559999997,
           "holeMm": 0.30500066,
           "viaType": 0,
           "status": "incomplete",
           "reason": "transition or unsupported primitive lacks a 3-D cross section"
         },
         {
-          "id": "87f13c4eb23b58a3",
+          "id": "644102af7bb209f8",
           "net": "TXD1",
           "x": 43.41239984,
           "y": 47.2502992,
@@ -2899,7 +2840,7 @@
         {
           "net": "TXD1",
           "ids": [
-            "aec63557bc3dddda"
+            "d7f35732f18a24ff"
           ],
           "layer": 1,
           "a": [
@@ -2907,8 +2848,8 @@
             28.750300639999995
           ],
           "b": [
-            32.115699039999996,
-            28.361500299999996
+            32.158355799999995,
+            28.176382559999997
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -2933,7 +2874,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "aec63557bc3dddda",
+              "id": "d7f35732f18a24ff",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -2948,61 +2889,12 @@
         {
           "net": "TXD1",
           "ids": [
-            "d8ecf22c0c3cb89f"
-          ],
-          "layer": 1,
-          "a": [
-            32.115699039999996,
-            28.361500299999996
-          ],
-          "b": [
-            32.158299920000005,
-            28.350799279999997
-          ],
-          "widthMm": 0.16999966,
-          "referenceLayers": [
-            "15"
-          ],
-          "copperThicknessMm": 0.035,
-          "above": [],
-          "below": [
-            [
-              0.125000004,
-              4.2
-            ]
-          ],
-          "coating": {
-            "source": "EDA-uniform-coating",
-            "thicknessMm": 0.0100076,
-            "dk": 3.3
-          },
-          "estimatedOhm": 53.602,
-          "numericalMarginOhm": 0.536,
-          "status": "incomplete",
-          "reason": "continuous named reference plane unverified",
-          "referenceGaps": [
-            {
-              "id": "d8ecf22c0c3cb89f",
-              "layer": "15",
-              "observed": {
-                "net": "GND",
-                "layer": 15,
-                "marginMm": 0.125000004,
-                "continuous": null,
-                "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
-              }
-            }
-          ]
-        },
-        {
-          "net": "TXD1",
-          "ids": [
-            "8fc00593daae4f12"
+            "aa76bbb3fe7bf934"
           ],
           "layer": 2,
           "a": [
-            32.158299920000005,
-            28.350799279999997
+            32.158355799999995,
+            28.176382559999997
           ],
           "b": [
             35.37810044,
@@ -3031,7 +2923,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "8fc00593daae4f12",
+              "id": "aa76bbb3fe7bf934",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -3046,7 +2938,7 @@
         {
           "net": "TXD1",
           "ids": [
-            "7b5a453e02c58f1e"
+            "78186f6c58235da8"
           ],
           "layer": 2,
           "a": [
@@ -3054,8 +2946,8 @@
             28.189699779999998
           ],
           "b": [
-            42.5673774,
-            35.77520658
+            42.56740025999999,
+            35.775198960000004
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3081,15 +2973,15 @@
         {
           "net": "TXD1",
           "ids": [
-            "af3cdb0b87c853c4"
+            "6cfbf57177e67c3a"
           ],
           "layer": 2,
           "a": [
-            42.5673774,
-            35.77520658
+            42.56740025999999,
+            35.775198960000004
           ],
           "b": [
-            42.55885824,
+            42.55889888,
             46.499899379999995
           ],
           "widthMm": 0.16999966,
@@ -3116,11 +3008,11 @@
         {
           "net": "TXD1",
           "ids": [
-            "d0bd33c16075bdbf"
+            "82db7ef0754e8ef8"
           ],
           "layer": 2,
           "a": [
-            42.55885824,
+            42.55889888,
             46.499899379999995
           ],
           "b": [
@@ -3150,7 +3042,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "d0bd33c16075bdbf",
+              "id": "82db7ef0754e8ef8",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -3165,7 +3057,7 @@
         {
           "net": "TXD1",
           "ids": [
-            "f4ea607295b3cc1b"
+            "b258a5aa89cd234e"
           ],
           "layer": 1,
           "a": [
@@ -3199,7 +3091,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "f4ea607295b3cc1b",
+              "id": "b258a5aa89cd234e",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -3214,7 +3106,7 @@
         {
           "net": "TXD1",
           "ids": [
-            "0dfb2baafed4ab60"
+            "91cfe515981e0221"
           ],
           "layer": 1,
           "a": [
@@ -3249,7 +3141,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "aec63557bc3dddda": {
+        "d7f35732f18a24ff": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3258,16 +3150,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "d8ecf22c0c3cb89f": {
-          "15": {
-            "net": "GND",
-            "layer": 15,
-            "marginMm": 0.125000004,
-            "continuous": null,
-            "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
-          }
-        },
-        "8fc00593daae4f12": {
+        "aa76bbb3fe7bf934": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -3276,7 +3159,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "7b5a453e02c58f1e": {
+        "78186f6c58235da8": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -3284,7 +3167,7 @@
             "continuous": true
           }
         },
-        "af3cdb0b87c853c4": {
+        "6cfbf57177e67c3a": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -3292,7 +3175,7 @@
             "continuous": true
           }
         },
-        "d0bd33c16075bdbf": {
+        "82db7ef0754e8ef8": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -3301,7 +3184,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "f4ea607295b3cc1b": {
+        "b258a5aa89cd234e": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3310,7 +3193,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "0dfb2baafed4ab60": {
+        "91cfe515981e0221": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3326,7 +3209,7 @@
       ],
       "targetOhm": 50.0,
       "tolerancePercent": 10.0,
-      "status": "issues",
+      "status": "incomplete",
       "widthsMm": [
         0.16999966
       ],
@@ -3334,20 +3217,20 @@
       "geometryChanges": [],
       "sections": [
         {
-          "id": "0d3cab211234e560",
+          "id": "81299f18a1368b44",
           "net": "TXEN",
-          "x": 30.72345138,
-          "y": 27.608634139999996,
+          "x": 30.694106759999997,
+          "y": 27.366996320000002,
           "holeMm": 0.30500066,
           "viaType": 0,
           "status": "incomplete",
           "reason": "transition or unsupported primitive lacks a 3-D cross section"
         },
         {
-          "id": "ab87b39b48788561",
+          "id": "65c7d8ae89629447",
           "net": "TXEN",
-          "x": 40.555755819999995,
-          "y": 31.89002258,
+          "x": 40.555799,
+          "y": 31.88999972,
           "holeMm": 0.30500066,
           "viaType": 0,
           "status": "incomplete",
@@ -3356,7 +3239,7 @@
         {
           "net": "TXEN",
           "ids": [
-            "058b1c66c887f0dc"
+            "918d097ad4b1829a"
           ],
           "layer": 1,
           "a": [
@@ -3364,8 +3247,8 @@
             29.750999679999996
           ],
           "b": [
-            31.61640108,
-            29.746300679999997
+            31.34617302,
+            29.94236328
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3391,16 +3274,16 @@
         {
           "net": "TXEN",
           "ids": [
-            "0cbd53d6652088e9"
+            "0bedb54c25773a11"
           ],
           "layer": 1,
           "a": [
-            31.61640108,
-            29.746300679999997
+            31.34617302,
+            29.94236328
           ],
           "b": [
-            30.55757668,
-            28.873528739999998
+            30.007438079999996,
+            29.061519219999997
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3426,16 +3309,16 @@
         {
           "net": "TXEN",
           "ids": [
-            "fb21f74eee26de46"
+            "87f820dc5fdea765"
           ],
           "layer": 1,
           "a": [
-            30.55757668,
-            28.873528739999998
+            30.007438079999996,
+            29.061519219999997
           ],
           "b": [
-            30.445036899999998,
-            27.97613404
+            30.24923592,
+            27.94878332
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3456,39 +3339,21 @@
           },
           "estimatedOhm": 53.602,
           "numericalMarginOhm": 0.536,
-          "status": "issues",
-          "reason": "reference plane has a confirmed interruption",
-          "referenceGaps": [
-            {
-              "id": "fb21f74eee26de46",
-              "layer": "15",
-              "observed": {
-                "net": "GND",
-                "layer": 15,
-                "marginMm": 0.125000004,
-                "continuous": false,
-                "reason": "参考层投影范围实际缺铜",
-                "positionMm": [
-                  30.53168591800462,
-                  28.063998904523455
-                ]
-              }
-            }
-          ]
+          "status": "passed"
         },
         {
           "net": "TXEN",
           "ids": [
-            "d43fdaffdac9fa3d"
+            "c629427cde6fadd6"
           ],
           "layer": 1,
           "a": [
-            30.445036899999998,
-            27.97613404
+            30.24923592,
+            27.94878332
           ],
           "b": [
-            30.72345138,
-            27.608634139999996
+            30.694106759999997,
+            27.366996320000002
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3513,7 +3378,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "d43fdaffdac9fa3d",
+              "id": "c629427cde6fadd6",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -3528,16 +3393,16 @@
         {
           "net": "TXEN",
           "ids": [
-            "63d62e374e6ce53b"
+            "bc68ff75a69b5ffb"
           ],
           "layer": 2,
           "a": [
-            30.72345138,
-            27.608634139999996
+            30.694106759999997,
+            27.366996320000002
           ],
           "b": [
-            34.9519367,
-            26.272492540000002
+            34.95190114,
+            26.27250016
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3562,7 +3427,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "63d62e374e6ce53b",
+              "id": "bc68ff75a69b5ffb",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -3577,16 +3442,16 @@
         {
           "net": "TXEN",
           "ids": [
-            "450816c4f4cb2f1a"
+            "d892271538b76ae8"
           ],
           "layer": 2,
           "a": [
-            34.9519367,
-            26.272492540000002
+            34.95190114,
+            26.27250016
           ],
           "b": [
-            40.555755819999995,
-            31.89002258
+            40.555799,
+            31.88999972
           ],
           "widthMm": 0.16999966,
           "referenceLayers": [
@@ -3611,7 +3476,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "450816c4f4cb2f1a",
+              "id": "d892271538b76ae8",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -3626,12 +3491,12 @@
         {
           "net": "TXEN",
           "ids": [
-            "aa1acf6ffbc06886"
+            "3b5060a421b03dd8"
           ],
           "layer": 1,
           "a": [
-            40.555755819999995,
-            31.89002258
+            40.555799,
+            31.88999972
           ],
           "b": [
             40.31240096,
@@ -3660,7 +3525,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "aa1acf6ffbc06886",
+              "id": "3b5060a421b03dd8",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -3675,7 +3540,7 @@
         {
           "net": "TXEN",
           "ids": [
-            "6d75f17bb08a6d2c"
+            "ec4b40df8eafce54"
           ],
           "layer": 1,
           "a": [
@@ -3710,7 +3575,7 @@
         {
           "net": "TXEN",
           "ids": [
-            "0aba90e401361212"
+            "52503a242bf7e3cb"
           ],
           "layer": 1,
           "a": [
@@ -3745,7 +3610,7 @@
         {
           "net": "TXEN",
           "ids": [
-            "49509aaef09aa776"
+            "28261139aa651bf8"
           ],
           "layer": 1,
           "a": [
@@ -3780,7 +3645,7 @@
         {
           "net": "TXEN",
           "ids": [
-            "13142bef89719fcc"
+            "0b059a5e12975251"
           ],
           "layer": 1,
           "a": [
@@ -3815,7 +3680,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "058b1c66c887f0dc": {
+        "918d097ad4b1829a": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3823,7 +3688,7 @@
             "continuous": true
           }
         },
-        "0cbd53d6652088e9": {
+        "0bedb54c25773a11": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3831,20 +3696,15 @@
             "continuous": true
           }
         },
-        "fb21f74eee26de46": {
+        "87f820dc5fdea765": {
           "15": {
             "net": "GND",
             "layer": 15,
             "marginMm": 0.125000004,
-            "continuous": false,
-            "reason": "参考层投影范围实际缺铜",
-            "positionMm": [
-              30.53168591800462,
-              28.063998904523455
-            ]
+            "continuous": true
           }
         },
-        "d43fdaffdac9fa3d": {
+        "c629427cde6fadd6": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3853,7 +3713,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "63d62e374e6ce53b": {
+        "bc68ff75a69b5ffb": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -3862,7 +3722,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "450816c4f4cb2f1a": {
+        "d892271538b76ae8": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -3871,7 +3731,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "aa1acf6ffbc06886": {
+        "3b5060a421b03dd8": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3880,7 +3740,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "6d75f17bb08a6d2c": {
+        "ec4b40df8eafce54": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3888,7 +3748,7 @@
             "continuous": true
           }
         },
-        "0aba90e401361212": {
+        "52503a242bf7e3cb": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3896,7 +3756,7 @@
             "continuous": true
           }
         },
-        "49509aaef09aa776": {
+        "28261139aa651bf8": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3904,7 +3764,7 @@
             "continuous": true
           }
         },
-        "13142bef89719fcc": {
+        "0b059a5e12975251": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -3930,7 +3790,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "fdb5ad199351e193"
+            "24e77aaee7e47e3c"
           ],
           "layer": 1,
           "a": [
@@ -3965,7 +3825,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "3112993b6bac5a46"
+            "6376c234aee16030"
           ],
           "layer": 1,
           "a": [
@@ -4000,7 +3860,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "682f51660d609653"
+            "8241cbf894e7626d"
           ],
           "layer": 1,
           "a": [
@@ -4035,7 +3895,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "03236e3897d9810f"
+            "aa1ee029ea907a95"
           ],
           "layer": 1,
           "a": [
@@ -4070,7 +3930,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "5e83e28f2fb31c09"
+            "d42c462af48fc8b2"
           ],
           "layer": 1,
           "a": [
@@ -4105,7 +3965,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "01fdf5b809dc763b"
+            "4a078dfa25c2e458"
           ],
           "layer": 1,
           "a": [
@@ -4140,7 +4000,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "1ce467c209815860"
+            "8e1ce18d40e6e5d3"
           ],
           "layer": 1,
           "a": [
@@ -4175,7 +4035,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "737e075965f3d0e6"
+            "429aea270d7997f5"
           ],
           "layer": 1,
           "a": [
@@ -4210,7 +4070,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "cf381841a42b2c43"
+            "19690dac5526ce9a"
           ],
           "layer": 1,
           "a": [
@@ -4245,7 +4105,7 @@
         {
           "net": "RXD0",
           "ids": [
-            "bf575cd29f06fe2a"
+            "fcae57e5240af981"
           ],
           "layer": 1,
           "a": [
@@ -4280,7 +4140,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "fdb5ad199351e193": {
+        "24e77aaee7e47e3c": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4288,7 +4148,7 @@
             "continuous": true
           }
         },
-        "3112993b6bac5a46": {
+        "6376c234aee16030": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4296,7 +4156,7 @@
             "continuous": true
           }
         },
-        "682f51660d609653": {
+        "8241cbf894e7626d": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4304,7 +4164,7 @@
             "continuous": true
           }
         },
-        "03236e3897d9810f": {
+        "aa1ee029ea907a95": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4312,7 +4172,7 @@
             "continuous": true
           }
         },
-        "5e83e28f2fb31c09": {
+        "d42c462af48fc8b2": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4320,7 +4180,7 @@
             "continuous": true
           }
         },
-        "01fdf5b809dc763b": {
+        "4a078dfa25c2e458": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4328,7 +4188,7 @@
             "continuous": true
           }
         },
-        "1ce467c209815860": {
+        "8e1ce18d40e6e5d3": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4336,7 +4196,7 @@
             "continuous": true
           }
         },
-        "737e075965f3d0e6": {
+        "429aea270d7997f5": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4344,7 +4204,7 @@
             "continuous": true
           }
         },
-        "cf381841a42b2c43": {
+        "19690dac5526ce9a": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4352,7 +4212,7 @@
             "continuous": true
           }
         },
-        "bf575cd29f06fe2a": {
+        "fcae57e5240af981": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4376,7 +4236,7 @@
       "geometryChanges": [],
       "sections": [
         {
-          "id": "2a21d5b6701dc5c9",
+          "id": "86a9461ddcbd41ff",
           "net": "RXD1",
           "x": 38.00009926,
           "y": 34.188001220000004,
@@ -4386,7 +4246,7 @@
           "reason": "transition or unsupported primitive lacks a 3-D cross section"
         },
         {
-          "id": "a7f4e22e8c22d8aa",
+          "id": "d5efbe96631f0fff",
           "net": "RXD1",
           "x": 35.75789902,
           "y": 31.91960088,
@@ -4398,7 +4258,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "e29c931faa73241c"
+            "bae58c8791829647"
           ],
           "layer": 1,
           "a": [
@@ -4432,7 +4292,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "e29c931faa73241c",
+              "id": "bae58c8791829647",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -4447,7 +4307,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "77a083b8625026ff"
+            "8ad056680beedf88"
           ],
           "layer": 2,
           "a": [
@@ -4481,7 +4341,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "77a083b8625026ff",
+              "id": "8ad056680beedf88",
               "layer": "18",
               "observed": {
                 "net": "GND",
@@ -4496,7 +4356,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "7348d937d414c940"
+            "33a091b25faad85d"
           ],
           "layer": 1,
           "a": [
@@ -4530,7 +4390,7 @@
           "reason": "continuous named reference plane unverified",
           "referenceGaps": [
             {
-              "id": "7348d937d414c940",
+              "id": "33a091b25faad85d",
               "layer": "15",
               "observed": {
                 "net": "GND",
@@ -4545,7 +4405,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "2078d22c469570ea"
+            "e41f6b4625c1bbf9"
           ],
           "layer": 1,
           "a": [
@@ -4580,7 +4440,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "57b034737c635d22"
+            "eb25f501ba7e2316"
           ],
           "layer": 1,
           "a": [
@@ -4615,7 +4475,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "b1f680127e92a290"
+            "7c74f64192b937b5"
           ],
           "layer": 1,
           "a": [
@@ -4650,7 +4510,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "250558431c3d9ee1"
+            "5b2d758171561be5"
           ],
           "layer": 1,
           "a": [
@@ -4685,7 +4545,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "c40d4c645bd7bee0"
+            "8747a20c9d0bf36a"
           ],
           "layer": 1,
           "a": [
@@ -4720,7 +4580,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "53065c8b7c629095"
+            "213ac43f740ffeb4"
           ],
           "layer": 1,
           "a": [
@@ -4755,7 +4615,7 @@
         {
           "net": "RXD1",
           "ids": [
-            "144b4c4c90365ebd"
+            "22537bb1d97a5c55"
           ],
           "layer": 1,
           "a": [
@@ -4790,7 +4650,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "e29c931faa73241c": {
+        "bae58c8791829647": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4799,7 +4659,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "77a083b8625026ff": {
+        "8ad056680beedf88": {
           "18": {
             "net": "GND",
             "layer": 18,
@@ -4808,7 +4668,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "7348d937d414c940": {
+        "33a091b25faad85d": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4817,7 +4677,7 @@
             "reason": "编辑器走线与信号层 Gerber 铜图未对齐"
           }
         },
-        "2078d22c469570ea": {
+        "e41f6b4625c1bbf9": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4825,7 +4685,7 @@
             "continuous": true
           }
         },
-        "57b034737c635d22": {
+        "eb25f501ba7e2316": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4833,7 +4693,7 @@
             "continuous": true
           }
         },
-        "b1f680127e92a290": {
+        "7c74f64192b937b5": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4841,7 +4701,7 @@
             "continuous": true
           }
         },
-        "250558431c3d9ee1": {
+        "5b2d758171561be5": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4849,7 +4709,7 @@
             "continuous": true
           }
         },
-        "c40d4c645bd7bee0": {
+        "8747a20c9d0bf36a": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4857,7 +4717,7 @@
             "continuous": true
           }
         },
-        "53065c8b7c629095": {
+        "213ac43f740ffeb4": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4865,7 +4725,7 @@
             "continuous": true
           }
         },
-        "144b4c4c90365ebd": {
+        "22537bb1d97a5c55": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -4891,7 +4751,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "21192d04a17c41c2"
+            "57cfb4dec8ac9638"
           ],
           "layer": 1,
           "a": [
@@ -4926,7 +4786,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "3fc2ad574115ddea"
+            "ce4094e7efd65849"
           ],
           "layer": 1,
           "a": [
@@ -4961,7 +4821,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "a0cacca33e536a18"
+            "5425e07c00489790"
           ],
           "layer": 1,
           "a": [
@@ -4996,7 +4856,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "5e5edff1d72392af"
+            "ca84f6a6feba5783"
           ],
           "layer": 1,
           "a": [
@@ -5031,7 +4891,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "2c71c330d10e7ca5"
+            "1b447cfba577771f"
           ],
           "layer": 1,
           "a": [
@@ -5066,7 +4926,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "2c7ebee311863193"
+            "02899b0b39f9e563"
           ],
           "layer": 1,
           "a": [
@@ -5101,7 +4961,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "22a925983cebae3e"
+            "84bb784b52c80709"
           ],
           "layer": 1,
           "a": [
@@ -5136,7 +4996,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "06750b929dcfa1c8"
+            "b9d78c99ff2c4345"
           ],
           "layer": 1,
           "a": [
@@ -5171,7 +5031,7 @@
         {
           "net": "CRS_DV",
           "ids": [
-            "461892ab91dab78c"
+            "7ea5abe877ead0ca"
           ],
           "layer": 1,
           "a": [
@@ -5206,7 +5066,7 @@
       ],
       "referenceNet": "GND",
       "referenceEvidence": {
-        "21192d04a17c41c2": {
+        "57cfb4dec8ac9638": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5214,7 +5074,7 @@
             "continuous": true
           }
         },
-        "3fc2ad574115ddea": {
+        "ce4094e7efd65849": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5222,7 +5082,7 @@
             "continuous": true
           }
         },
-        "a0cacca33e536a18": {
+        "5425e07c00489790": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5230,7 +5090,7 @@
             "continuous": true
           }
         },
-        "5e5edff1d72392af": {
+        "ca84f6a6feba5783": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5238,7 +5098,7 @@
             "continuous": true
           }
         },
-        "2c71c330d10e7ca5": {
+        "1b447cfba577771f": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5246,7 +5106,7 @@
             "continuous": true
           }
         },
-        "2c7ebee311863193": {
+        "02899b0b39f9e563": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5254,7 +5114,7 @@
             "continuous": true
           }
         },
-        "22a925983cebae3e": {
+        "84bb784b52c80709": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5262,7 +5122,7 @@
             "continuous": true
           }
         },
-        "06750b929dcfa1c8": {
+        "b9d78c99ff2c4345": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5270,7 +5130,7 @@
             "continuous": true
           }
         },
-        "461892ab91dab78c": {
+        "7ea5abe877ead0ca": {
           "15": {
             "net": "GND",
             "layer": 15,
@@ -5697,7 +5557,7 @@
     }
   ],
   "geometryCounts": {
-    "lines": 120,
+    "lines": 119,
     "vias": 10,
     "pads": 0,
     "unsupported": 0
@@ -5705,10 +5565,10 @@
   "nativePairs": [],
   "cam": {
     "sha256": {
-      "board.zip": "e5f9c6f45a9ced553e7779c3e74148cff90f603ce178b8a474d3e9afb1bb962d",
-      "board.356": "65363a33a9068b3c031c8615ad445d174cd3b42050b00b7b5cb9c7280d761eb0"
+      "board.zip": "864f1c1d4c64e44aa54acc78c21446488d70d0fa52e0db00f59cfe5a4dad6ae7",
+      "board.356": "4f18e541a0bd4c68e0dd7ad47b5154f5f9ab74903728e786cf6893574570af54"
     },
-    "ipcElectricalPoints": 450,
+    "ipcElectricalPoints": 453,
     "layerOrder": [
       ".gtl",
       ".g1",
@@ -5722,6 +5582,6 @@
       "<unknown>:21 \"G90\": G90 header statement found after end of header"
     ]
   },
-  "hasLimitViolations": true,
+  "hasLimitViolations": false,
   "hasIncompleteChecks": true
 }

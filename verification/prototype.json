@@ -172,14 +172,14 @@
     "blockers": []
   },
   "drillDensity": {
-    "holes": 173,
+    "holes": 176,
     "areaMm2": 5016.000032,
-    "perM2": 34490,
+    "perM2": 35088,
     "basis": "过孔和圆形焊盘孔，按板框面积估算"
   },
   "coverage": {
-    "routeObjects": 333,
-    "vias": 147,
+    "routeObjects": 332,
+    "vias": 150,
     "outlineObjects": 1
   },
   "nativeDrc": {

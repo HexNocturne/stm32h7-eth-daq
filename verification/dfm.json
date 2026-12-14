@@ -12,25 +12,25 @@
       ".gbl"
     ],
     "viaDrills": {
-      "ipcVias": 147,
-      "verifiedVias": 147,
-      "spacingHoles": 147,
+      "ipcVias": 150,
+      "verifiedVias": 150,
+      "spacingHoles": 150,
       "excludedConflictingHits": 0,
       "minRequiredGapMm": 0.2,
       "ipcMatchToleranceMm": 0.003,
-      "uniqueRoundDrills": 173,
-      "viaSubsetHoles": 147
+      "uniqueRoundDrills": 176,
+      "viaSubsetHoles": 150
     },
-    "testPoints": 450,
+    "testPoints": 453,
     "verifiedViaInPadProbes": 1,
     "ipcMechanicalHoles": 2,
-    "drillShapes": 320,
+    "drillShapes": 326,
     "testedNets": 33,
-    "copperIslands": 925
+    "copperIslands": 936
   },
   "inputsSha256": {
-    "gerber.zip": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
-    "board.356": "21c532b9c49c8db78c6e82a64afc19d662bfd592075c6df01790afa764ee053a"
+    "gerber.zip": "7abdc94aea193fa16d5888ae082fe2f92df511524ff61b8d72b24b2a126d1b1e",
+    "board.356": "ee7af806d278b3b42f4636482f40fafc367c4b08ea4695e1a15b3e318cae7945"
   },
   "parserNotes": [
     "<unknown>:11 \"G90\": G90 header statement found after end of header",

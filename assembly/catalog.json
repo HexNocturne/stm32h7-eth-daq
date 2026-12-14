@@ -66,10 +66,10 @@
       "references": [
         "RV1"
       ],
-      "code": "C5892179",
-      "mpn": "3296W-1-103",
+      "code": "C83685",
+      "mpn": "3296W-1-201LF",
       "manufacturer": "BOURNS",
-      "deviceUuid": "ac65c90001c44c5abe25b9db7d9ea576",
+      "deviceUuid": "3ad56805126e4fe1ab87d3a3d4888a54",
       "footprint": "RES-ADJ-TH_3296W",
       "modelUuid": "3664f7b541aa4725a8b6d3b7a961f078",
       "smtClass": "Extended Part"
@@ -104,7 +104,6 @@
         "C17",
         "C21",
         "C22",
-        "C23",
         "C25",
         "C26",
         "C27",
@@ -150,7 +149,8 @@
     {
       "references": [
         "C19",
-        "C32"
+        "C32",
+        "C23"
       ],
       "code": "C19666",
       "mpn": "CL10A475KO8NNNC",
@@ -171,18 +171,6 @@
       "deviceUuid": "8c1f4a9e9d204b148b36ce719c891bd1",
       "footprint": "0805",
       "modelUuid": "1ba041120af144c991958decab20d241",
-      "smtClass": "Basic Part"
-    },
-    {
-      "references": [
-        "R1"
-      ],
-      "code": "C21190",
-      "mpn": "0603WAF1001T5E",
-      "manufacturer": "UNI-ROYAL(厚声)",
-      "deviceUuid": "18db11499a04403ba8c98e2f7a687fbc",
-      "footprint": "0603",
-      "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
       "smtClass": "Basic Part"
     },
     {
@@ -267,6 +255,7 @@
     },
     {
       "references": [
+        "R1",
         "R13",
         "R14"
       ],

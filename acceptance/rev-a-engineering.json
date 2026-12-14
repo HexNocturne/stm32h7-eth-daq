@@ -1,0 +1,145 @@
+{
+  "rmii": {
+    "oscillatorPpm": 50,
+    "psPerMm": [
+      5.5,
+      7.0
+    ],
+    "viaPs": [
+      9,
+      14
+    ],
+    "uncertaintyNs": 0.5,
+    "V": {
+      "tx": [
+        8,
+        11
+      ],
+      "enable": [
+        7,
+        9.5
+      ],
+      "rx": [
+        2,
+        2
+      ],
+      "crs": [
+        1.5,
+        1.5
+      ]
+    },
+    "Y": {
+      "tx": [
+        7,
+        11.5
+      ],
+      "enable": [
+        4,
+        7
+      ],
+      "rx": [
+        2,
+        3
+      ],
+      "crs": [
+        2.5,
+        2
+      ]
+    },
+    "phy": {
+      "launch": [
+        3,
+        15
+      ],
+      "capture": [
+        4,
+        1.5
+      ]
+    },
+    "paths": {
+      "TXD0": [
+        "U1.73",
+        "U2.17"
+      ],
+      "TXD1": [
+        "U1.74",
+        "U2.18"
+      ],
+      "TXEN": [
+        "U1.70",
+        "U2.16"
+      ],
+      "RXD0": [
+        "U2.8",
+        "U1.44"
+      ],
+      "RXD1": [
+        "U2.7",
+        "U1.45"
+      ],
+      "CRS_DV": [
+        "U2.11",
+        "U1.43"
+      ]
+    }
+  },
+  "return": {
+    "maxDistanceMm": 1.6,
+    "edgeNs": 1,
+    "currentMA": 20
+  },
+  "mdi": {
+    "corners": [
+      [
+        "nominal",
+        0,
+        0,
+        0
+      ],
+      [
+        "tight",
+        0.005,
+        -0.005,
+        0.1
+      ],
+      [
+        "loose",
+        -0.005,
+        0.005,
+        -0.1
+      ],
+      [
+        "stressLow",
+        0.01,
+        -0.0125,
+        0.2
+      ],
+      [
+        "stressHigh",
+        -0.01,
+        0.0125,
+        -0.2
+      ]
+    ]
+  },
+  "adc": {
+    "clockMHz": 16,
+    "sampleCycles": 810.5,
+    "conversionCycles": 8.5,
+    "samples": 50,
+    "rate": 1000,
+    "vref": 3.3,
+    "refTolerance": 0.01,
+    "sampleCapPf": 4,
+    "temperatureC": 25,
+    "switchOhms": 2000,
+    "snrDB": 77,
+    "leakNA": 100,
+    "potOhms": 10000,
+    "seriesOhms": 1000,
+    "capNF": 100,
+    "seriesTolerance": 0.01,
+    "contactBudgetOhms": 100,
+    "effectiveCapFloor": 0.7
+  }
+}

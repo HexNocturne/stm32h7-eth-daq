@@ -1,8 +1,10 @@
-# EtherDAQ · 六层百兆以太网采集板 Rev A
+# EtherDAQ · 六层百兆以太网采集板 Rev B
 
 旋转板载 RV1，STM32H743ZIT6 用 ADC1 采样，数据通过 LAN8742A 和带变压器的 HR911105A 送到局域网。浏览器直接打开板上网页即可看电压、原始码和最近 30 秒的曲线。适合单板、单路、慢变化信号的台架验证。
 
-**当前阶段为上板前设计验证。** 原生 PCB DRC 和导出文件连通性检查通过。投板前仍需复核参考面、阻抗叠层、器件匹配及 PHY 盘中孔。尚无实板测量。
+**Rev B 已完成本地投板前验证，待板厂工艺和物料确认。** 本版要求 STM32H743 硅版本 V、100 Ω 受控差分阻抗和两处盘中孔填孔盖帽。尚未下单或实测。
+
+[Rev A / B 仿真对比与验收条件](ENGINEERING.md) · [投板交接单](fabrication/ORDER.md) · [Gerber](fabrication/gerber.zip) · [SMT BOM](assembly/BOM.csv) · [CPL](assembly/CPL.csv)
 
 ![整板斜视图](previews/assembly-oblique.png)
 
@@ -15,7 +17,7 @@
 | J2 | 1 为外部稳压 3.3 V，2 为 GND。无输入稳压、反接保护或 PoE。禁止接 5 V。 |
 | J3 | 单排 2.54 mm，1 为 VTref，2 SWDIO，3 GND，4 SWCLK，5 NRST。调试器只检测板端电压，由 J2 供电。 |
 | J1 | RJ45 接电脑或同网段交换机。内置 LED 引脚留空，通过电脑网口或交换机检查协商速率。 |
-| RV1 | 10 kΩ 多圈电位器在 VDDA 和地之间分压。先调到中点，再缓慢调到两端。板上未引出外部传感器输入。 |
+| RV1 | 200 Ω 多圈电位器在 VDDA 和地之间分压。先调到中点，再缓慢调到两端。板上未引出外部传感器输入。 |
 
 1. 断电检查 J2 极性、对地阻值、U1/U2 首脚、J1 定位柱和焊点。用限流电源上电，确认 3V3、VDDA、PHY_A，检查 U1 两个 VCAP 与 U2 VDDCR。异常发热或电流异常立即断电。
 2. 用 ST-Link 通过 SWD 将 [etherdaq.bin](firmware/dist/etherdaq.bin) 写到 **0x08000000**，校验后复位。测量 Y1、PA1 与 PHY 时钟输入，确认 50 MHz。PB0 在初始化时拉低 PHY 复位 30 ms，释放后再等待 30 ms。
@@ -24,13 +26,15 @@
 
 ### 采样和网络行为
 
-[固件](firmware/src/main.rs) 使用 Rust 与 Embassy，MCU 用内部 HSI。软件定时目标约 1 kS/s，16 位转换，每 50 个样本取一次四舍五入平均。HTTP 返回最新一批，页面每次请求结束约 250 ms 后再拉取。没有逐样本流传输、硬实时采样保证或持久化。以太网 DMA 队列位于 AXI SRAM，本次 ELF 中起址为 `0x240026D0`，未开启 D-cache。
+[固件](firmware/src/main.rs) 使用 Rust 与 Embassy，MCU 用内部 HSI。软件定时目标约 1 kS/s，16 位转换，每 50 个样本取一次四舍五入平均。HTTP 返回最新一批，页面每次请求结束约 250 ms 后再拉取。没有逐样本流传输、硬实时采样保证或持久化。以太网 DMA 队列位于 AXI SRAM，本次 ELF 中起址为 `0x24002778`，未开启 D-cache。
 
 ```json
-{"seq":17,"raw":32768,"mv":1650}
+{"seq":17,"raw":32768,"mv":1650,"pp":14,"std_uv":161,"gap_us":1012,"rev_id":8195}
 ```
 
-`seq` 为 16 位批次号，65535 后回到 0。`raw` 为该批平均码，`mv` 按标称 3300 mV 计算。VREF+ 与 RV1 共用 VDDA，读数反映分压比。16 位指转换分辨率，实际精度和噪声需要校准测量。R1 为 1 kΩ，C23 为 100 nF。中点源阻抗最大，标称时间常数 350 µs，截止频率约 455 Hz。理想满量程阶跃稳定至半个最低有效位约需 4.12 ms。
+`seq` 为 16 位批次号，65535 后回到 0。`raw` 为该批平均码，`mv` 按标称 3300 mV 计算。VREF+ 与 RV1 共用 VDDA，读数反映分压比。16 位指转换分辨率，实际精度和噪声需要校准测量。RV1 分压电流约 16.5 mA。R1 为 22 Ω，C23 为 4.7 µF。标称中点源阻抗为 72 Ω，时间常数 338.4 µs，截止频率约 470 Hz。理想满量程阶跃稳定至半个最低有效位约需 3.99 ms。
+
+上方 JSON 是接口示例。每批返回峰峰值 `pp`（LSB）、批内总体标准差 `std_uv`（按标称电压折算，µV）、软件采样开始间隔最大值 `gap_us` 和硅版本 `rev_id`。8195 即 0x2003。若网页显示“复核”，请先核对 MCU 版本。转动电位器时标准差包含输入变化。
 
 ## 硬件与约束
 
@@ -49,9 +53,9 @@
 
 | [接口分组](acceptance/groups.json) | 组内最大铜长差 mm | 工程上限 mm |
 | --- | ---: | ---: |
-| MDI TX | 0.0004 | 0.5 |
+| MDI TX | 0.000003 | 0.5 |
 | MDI RX | 0.0084 | 0.5 |
-| RMII TX | 2.405 | 10 |
+| RMII TX | 3.229 | 10 |
 | RMII RX | 5.398 | 10 |
 | 参考时钟两支路 | 1.185 | 4 |
 
@@ -59,23 +63,17 @@
 
 ## 投板前复核
 
-- [信号完整性](verification/si.json) 的状态为 `incomplete`。MDI 线宽 0.195 mm，目标差分 100 Ω，模型可计算的平行段约为 92.49–99.66 Ω。0.17 mm 单端段估算为 53.60 Ω。非平行扇出、耦合变化及过孔没有全路径模型。TXD0 两段和 TXEN 一段有参考面中断提示，需核对换层回流及阻抗。
-- [生产铜形复核](verification/reference.json) 另对 148 条线段检查走线宽度及两侧各 0.125 mm 的参考区域。扣除同网过孔半径 0.565 mm、通孔半径 1.02 mm 的引出区域后，仍有下表四处局部缺地。中心线未检出断铜。报告保留每个排除区域、最近同网孔和异网孔，图层 ID 2 表示底层。
-- U2.25 的 2.50 mm 方形裸露地焊盘中心有一个盘中孔，坐标 (34, 30) mm，孔径 0.305 mm，盘径 0.610 mm。投板前确认树脂塞孔、电镀盖帽、钢网开窗和附加费用，避免焊料流失。
-- [ERC](verification/erc.json) 保留两组 `ATTRMATCHCODE` 警告，涉及 60 个本地器件。已用 CLI 库核对 [21 项商城选型](assembly/catalog.json) 与工程型号，仍需核实官方库匹配、库存、代贴资格及贴装方向。尤其检查 J1、Y1 实物脚位。
-
-| 网络 | 层 | 复核坐标 mm | 局部缺地 mm² |
-| --- | --- | --- | ---: |
-| TX_P | 顶 | 31.307, 16.260 | 0.082105 |
-| TXD0 | 底 | 31.334, 27.721 | 0.000071 |
-| TXEN | 顶 | 30.679, 28.174 | 0.000016 |
-| TXEN | 底 | 31.181, 27.268 | 0.000691 |
+- [RMII 时序](verification/engineering.json) 计入 0.5 ns 综合余量后，硅版本 V 最小建立和保持余量分别为 2.278 ns、0.589 ns。硅版本 Y 最小保持余量为负，本版不接受。
+- [信号完整性](verification/si.json) 未检出已知超限段，非平行段、过孔和部分参考面仍未完整建模。MDI 线宽 0.1825 mm，目标 100 Ω ±10%。压合压力角存在越界，需板厂确认。
+- [参考面](verification/reference.json) 检查保留同一 RJ45 首脚引出处的两条提示。已按最终 Gerber 验证，合并余量区没有超出该焊盘自身避空。完整边界与回流仿真见 [工程分析](ENGINEERING.md)。
+- U2 裸露地焊盘内有两个通孔，需要树脂塞孔和电镀盖帽。按 [交接单](fabrication/ORDER.md) 核对实际钻孔与钢网。
+- [ERC](verification/erc.json) 保留两组 `ATTRMATCHCODE` 警告，涉及 60 个本地器件。已核对 [20 项商城选型](assembly/catalog.json) 的编号和型号。代贴资格、库存、批次、方向和额外费用仍需在下单时确认。
 
 ## 制造与装配资料
 
 - 保留整个 [eda](eda/) 目录，在嘉立创 EDA 专业版打开 `EtherDAQ.eprj3`。原理图和 PCB 由内置 CLI 4.1.128 验证。[原生 DRC](verification/drc.json) 为 0，[网表](verification/intent.json) 两侧均匹配 60 个器件、302 个引脚。
-- [Gerber 与钻孔](fabrication/gerber.zip) 配套 [IPC-D-356](fabrication/board.356)。原生 DFM 接口返回 `NOT_PRIVATE`，采用 [独立生产文件检查](verification/dfm.json)，覆盖 33 个网络、450 个测试点及 147/147 个过孔。钻孔解析保留两条 G90 表头提示。工厂审单仍需单独完成。
-- [SMT BOM](assembly/BOM.csv) 与 [CPL](assembly/CPL.csv) 包含 17 种料、56 个贴装位。J1、J2、J3 和 RV1 见 [通孔清单](assembly/separate-process.csv)。原始全板导出为 native-BOM.tsv、native-CPL.tsv。装配与生产分别导出 CAM，已比较图形、钻孔与 IPC 记录，原始文件哈希随导出批次不同。
+- [Gerber 与钻孔](fabrication/gerber.zip) 配套 [IPC-D-356](fabrication/board.356)。原生 DFM 接口返回 `NOT_PRIVATE`，采用 [独立生产文件检查](verification/dfm.json)，覆盖 33 个网络、453 个测试点及 150/150 个过孔。钻孔解析保留两条 G90 表头提示。工厂审单仍需单独完成。
+- [SMT BOM](assembly/BOM.csv) 与 [CPL](assembly/CPL.csv) 包含 16 种料、56 个贴装位。J1、J2、J3 和 RV1 见 [通孔清单](assembly/separate-process.csv)。原始全板导出为 native-BOM.tsv、native-CPL.tsv。装配与生产分别导出 CAM，已比较图形、钻孔与 IPC 记录，原始文件哈希随导出批次不同。
 - [丝印](verification/silkscreen.json) 与 [实装遮挡和方向](verification/assembly-silkscreen.json) 检查通过。下图为基于坐标和生产文件的渲染，非实拍。J1 使用商城模型，Y1 按外形近似，U2 采用相近的 4 mm 封装三维模型，实际焊盘以 PCB 为准。[模型清单](previews/placement-models.json) 记录来源。部分封装和模型适配自 KiCad 10 官方库，遵循其 CC BY-SA 4.0 及设计例外条款。
 
 | 正面 | 背面 |
@@ -84,7 +82,7 @@
 
 ## 复现
 
-在仓库根目录运行以下命令。Python 3.9+ 与 Node.js 可通过 [SHA-256 清单](verification/sha256.json) 和本地测试核对已导出文件、固件引脚、向量表和网页逻辑。板上运行结果需另测。
+在仓库根目录运行以下命令。固件已用 Rust 1.92.0 构建。Python 3.9+ 与 Node.js 可通过 [SHA-256 清单](verification/sha256.json) 和本地测试核对已导出文件、固件引脚、向量表和网页逻辑。板上运行结果需另测。
 
 ```sh
 python3 tools/verify.py
@@ -92,6 +90,8 @@ node tools/dashboard.test.mjs
 cd firmware
 rustup target add thumbv7em-none-eabihf
 cargo fmt --check
+mkdir -p target
+rustc --edition=2021 --test src/batch.rs -o target/batch-test && ./target/batch-test
 cargo clippy --locked --release -- -D warnings
 cargo build --locked --release
 arm-none-eabi-objcopy -O binary target/thumbv7em-none-eabihf/release/etherdaq dist/etherdaq.bin

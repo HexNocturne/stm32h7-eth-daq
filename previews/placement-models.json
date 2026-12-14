@@ -1,9 +1,9 @@
 {
   "inputsSha256": {
-    "BOM.csv": "b5a574dc86c98a7328b2dd65f477d8d05274ebf4f49ec42ec2d8a49de9a2860f",
-    "CPL.csv": "fdd8927f2b1632996cedd732c334c48394f519e4bb002ad2e6a297fe9b4a9a31",
-    "gerber.zip": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
-    "board.356": "21c532b9c49c8db78c6e82a64afc19d662bfd592075c6df01790afa764ee053a"
+    "BOM.csv": "eb74515787fa70d58cdf0f8f19bfc8b8d7ac605dc50cf9c9c8b821208064a6e3",
+    "CPL.csv": "e04dfafd80c2534850680f46416062bf9a48a065c413d34f75a5470afda05e6b",
+    "gerber.zip": "7abdc94aea193fa16d5888ae082fe2f92df511524ff61b8d72b24b2a126d1b1e",
+    "board.356": "ee7af806d278b3b42f4636482f40fafc367c4b08ea4695e1a15b3e318cae7945"
   },
   "placedReferences": 60,
   "nativeIpcPadChecks": 303,
@@ -416,7 +416,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "R1": {
-      "code": "C21190",
+      "code": "C23345",
       "provider": "KiCad 10 package approximation",
       "file": "R_0603_1608Metric.step",
       "sha256": "1875571c326d0d9e96f36b4efeb8094068ef7619f0a449c781caf0b49c2e5861",
@@ -430,7 +430,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "C23": {
-      "code": "C14663",
+      "code": "C19666",
       "provider": "KiCad 10 package approximation",
       "file": "C_0603_1608Metric.step",
       "sha256": "4857b3dc717675bf1fb22edda622ac3b3ae03cf44d81eefaf3fa3ba3a86d84c1",
@@ -766,7 +766,7 @@
       "maxIpcOffsetMm": 0.0
     },
     "RV1": {
-      "code": "C5892179",
+      "code": "C83685",
       "provider": "KiCad 10 package approximation",
       "file": "Potentiometer_Bourns_3296W_Vertical.step",
       "sha256": "6840ef2119b907fb521c96fbec3b264341231a06f36ecb9ee71e11da5bfcab4a",

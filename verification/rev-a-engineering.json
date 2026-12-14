@@ -1,0 +1,1190 @@
+{
+  "j1": {
+    "j1VoidBounds": [
+      29.493460000000002,
+      14.493459999999999,
+      31.506539999999998,
+      16.506539999999998
+    ],
+    "residualUnionMm2": 0.08229390656972115,
+    "outsideJ1VoidMm2": 0.0
+  },
+  "exposedPadVias": [
+    [
+      [
+        34.00044,
+        29.99994
+      ],
+      0.3048
+    ]
+  ],
+  "inputs": {
+    "fabrication/board.356": "21c532b9c49c8db78c6e82a64afc19d662bfd592075c6df01790afa764ee053a",
+    "fabrication/gerber.zip": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
+    "verification/groups.json": "7054a48b9f2d1c6d1f7b26b131d76081221d96eb72f5211cdcf708a45f5920b2",
+    "verification/export.json": "07786f9cf8786e1607d422e1e15fb0a49caf8bcfedeccf2f8a5a90bccf790ee0",
+    "acceptance/engineering.json": "b29aa95e111782ffef81027a1827d2ca9f31440f9d79ac12cfae1cd6d0784e0c"
+  },
+  "timing": {
+    "paths": {
+      "TXD0": {
+        "xyMm": 29.835846674234524,
+        "viaCount": 2,
+        "ns": [
+          0.18209715670828988,
+          0.23685092671964167
+        ]
+      },
+      "TXD1": {
+        "xyMm": 27.43060117978784,
+        "viaCount": 2,
+        "ns": [
+          0.16886830648883314,
+          0.2200142082585149
+        ]
+      },
+      "TXEN": {
+        "xyMm": 29.80769752076989,
+        "viaCount": 2,
+        "ns": [
+          0.1819423363642344,
+          0.23665388264538922
+        ]
+      },
+      "RXD0": {
+        "xyMm": 17.98626928788494,
+        "viaCount": 0,
+        "ns": [
+          0.09892448108336717,
+          0.1259038850151946
+        ]
+      },
+      "RXD1": {
+        "xyMm": 21.125472731338345,
+        "viaCount": 2,
+        "ns": [
+          0.1341901000223609,
+          0.17587830911936841
+        ]
+      },
+      "CRS_DV": {
+        "xyMm": 15.727159279299741,
+        "viaCount": 0,
+        "ns": [
+          0.08649937603614857,
+          0.11009011495509818
+        ]
+      }
+    },
+    "clocks": {
+      "REF_M": {
+        "xo": {
+          "xyMm": 4.346999405093697,
+          "viaCount": 0,
+          "ns": [
+            0.023908496728015333,
+            0.030428995835655875
+          ]
+        },
+        "branch": {
+          "xyMm": 10.969602211537683,
+          "viaCount": 0,
+          "ns": [
+            0.06033281216345726,
+            0.0767872154807638
+          ]
+        },
+        "ns": [
+          0.08424130889147259,
+          0.10721621131641967
+        ]
+      },
+      "REF_P": {
+        "xo": {
+          "xyMm": 2.3342275981929363,
+          "viaCount": 0,
+          "ns": [
+            0.01283825179006115,
+            0.016339593187350555
+          ]
+        },
+        "branch": {
+          "xyMm": 12.154765805224411,
+          "viaCount": 2,
+          "ns": [
+            0.08485121192873425,
+            0.11308336063657087
+          ]
+        },
+        "ns": [
+          0.0976894637187954,
+          0.12942295382392144
+        ]
+      }
+    },
+    "periodMinNs": 19.9990000499975,
+    "margin": {
+      "V": {
+        "TXD0": {
+          "setupNs": 4.252622375680231,
+          "holdNs": 6.136915511775841,
+          "positive": true
+        },
+        "TXD1": {
+          "setupNs": 4.269459094141357,
+          "holdNs": 6.123686661556384,
+          "positive": true
+        },
+        "TXEN": {
+          "setupNs": 5.752819419754484,
+          "holdNs": 5.136760691431785,
+          "positive": true
+        },
+        "RXD0": {
+          "setupNs": 2.327914520049852,
+          "holdNs": 0.5893977334857428,
+          "positive": true
+        },
+        "RXD1": {
+          "setupNs": 2.277940095945678,
+          "holdNs": 0.6246633524247365,
+          "positive": true
+        },
+        "CRS_DV": {
+          "setupNs": 2.843728290109948,
+          "holdNs": 1.0769726284385244,
+          "positive": true
+        }
+      },
+      "Y": {
+        "TXD0": {
+          "setupNs": 3.7526223756802306,
+          "holdNs": 5.1369155117758405,
+          "positive": true
+        },
+        "TXD1": {
+          "setupNs": 3.7694590941413573,
+          "holdNs": 5.123686661556384,
+          "positive": true
+        },
+        "TXEN": {
+          "setupNs": 8.252819419754484,
+          "holdNs": 2.1367606914317854,
+          "positive": true
+        },
+        "RXD0": {
+          "setupNs": 2.327914520049852,
+          "holdNs": -0.41060226651425724,
+          "positive": false
+        },
+        "RXD1": {
+          "setupNs": 2.277940095945678,
+          "holdNs": -0.3753366475752635,
+          "positive": false
+        },
+        "CRS_DV": {
+          "setupNs": 1.843728290109948,
+          "holdNs": 0.5769726284385244,
+          "positive": true
+        }
+      }
+    }
+  },
+  "groundSpanMm": 1.26250012,
+  "transitions": [
+    {
+      "net": "TXD0",
+      "via": [
+        31.297587899999996,
+        28.28781236
+      ],
+      "nearestGnd": [
+        30.627319999999997,
+        29.662119999999998
+      ],
+      "spacingMm": 1.5290456327830024,
+      "loopNH": 1.1593815896845276,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.12860778729029732,
+          "transmissionPercent": 99.99991730015105
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.8991686294241561,
+          "transmissionPercent": 99.99595739716611
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 2.54638789345767,
+          "transmissionPercent": 99.96757428634574
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.2640954767559477,
+          "transmissionPercent": 99.99965126728772
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 1.8511582593255094,
+          "transmissionPercent": 99.98286459738455
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 5.34081188815186,
+          "transmissionPercent": 99.8572767923068
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 23.187631793690553,
+      "withinBudget": true
+    },
+    {
+      "net": "TXD0",
+      "via": [
+        44.431582459999994,
+        37.31808132
+      ],
+      "nearestGnd": [
+        45.61332,
+        37.150040000000004
+      ],
+      "spacingMm": 1.1936253594292512,
+      "loopNH": 1.0309709235172893,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.08826711278929286,
+          "transmissionPercent": 99.9999610445764
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.6170277776236046,
+          "transmissionPercent": 99.99809636548908
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 1.7453525158266636,
+          "transmissionPercent": 99.98476756284177
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.30443464333325176,
+          "transmissionPercent": 99.99953659666599
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 2.1327818214819008,
+          "transmissionPercent": 99.9772536215211
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 6.129771236561148,
+          "transmissionPercent": 99.81195271402832
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 20.619418470345785,
+      "withinBudget": true
+    },
+    {
+      "net": "TXD1",
+      "via": [
+        32.158299920000005,
+        28.350799279999997
+      ],
+      "nearestGnd": [
+        30.627319999999997,
+        29.662119999999998
+      ],
+      "spacingMm": 2.0158029532036483,
+      "loopNH": 1.301132040716438,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.173139040623013,
+          "transmissionPercent": 99.99985011425072
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 1.2105635932187944,
+          "transmissionPercent": 99.99267241046603
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 3.4293512794328365,
+          "transmissionPercent": 99.94118045031414
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.21956581379717013,
+          "transmissionPercent": 99.99975895397654
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 1.540309101905791,
+          "transmissionPercent": 99.98813653564402
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 4.470629620118276,
+          "transmissionPercent": 99.90001737136846
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 26.02264081432876,
+      "withinBudget": false
+    },
+    {
+      "net": "TXD1",
+      "via": [
+        43.41239984,
+        47.2502992
+      ],
+      "nearestGnd": [
+        43.18508,
+        48.22444
+      ],
+      "spacingMm": 1.0003122551894819,
+      "loopNH": 0.9380350787727197,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.059070905698410454,
+          "transmissionPercent": 99.99998255313898
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.4128053699933503,
+          "transmissionPercent": 99.99914795500263
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 1.1650105394333194,
+          "transmissionPercent": 99.99321352193363
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.33362971922365586,
+          "transmissionPercent": 99.99944345450353
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 2.3366163001353026,
+          "transmissionPercent": 99.97269739416829
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 6.701078479062551,
+          "transmissionPercent": 99.77522511734787
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 18.760701575454394,
+      "withinBudget": true
+    },
+    {
+      "net": "TXEN",
+      "via": [
+        30.72345138,
+        27.608634139999996
+      ],
+      "nearestGnd": [
+        30.66288,
+        26.04008
+      ],
+      "spacingMm": 1.5697232183369882,
+      "loopNH": 1.1729049761906827,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.13285620022159664,
+          "transmissionPercent": 99.99991174611137
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.9288792279012845,
+          "transmissionPercent": 99.9956858238393
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 2.6306862613658963,
+          "transmissionPercent": 99.96539146021617
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.2598472189105393,
+          "transmissionPercent": 99.99966239654424
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 1.821500874388874,
+          "transmissionPercent": 99.98340929656581
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 5.25775775954967,
+          "transmissionPercent": 99.86168426049049
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.6848101872609107,
+        ".g4": 0.6848101872609107
+      },
+      "inductiveMv": 23.458099523813654,
+      "withinBudget": true
+    },
+    {
+      "net": "TXEN",
+      "via": [
+        40.555755819999995,
+        31.89002258
+      ],
+      "nearestGnd": [
+        40.54856,
+        31.099760000000003
+      ],
+      "spacingMm": 0.7902953404732458,
+      "loopNH": 0.8112556122356596,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.019242487307573313,
+          "transmissionPercent": 99.99999814863338
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.134183053164681,
+          "transmissionPercent": 99.9999099745007
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 0.3726339736535815,
+          "transmissionPercent": 99.99930571719825
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.37345654050451843,
+          "transmissionPercent": 99.99930264863026
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 2.6146910799800467,
+          "transmissionPercent": 99.96581110837982
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 7.48073155626348,
+          "transmissionPercent": 99.71980071872949
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 16.22511224471319,
+      "withinBudget": true
+    },
+    {
+      "net": "RXD1",
+      "via": [
+        38.00009926,
+        34.188001220000004
+      ],
+      "nearestGnd": [
+        36.95954,
+        32.095439999999996
+      ],
+      "spacingMm": 2.3370015047106136,
+      "loopNH": 1.3765469950263154,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.19683075589316226,
+          "transmissionPercent": 99.99980628808004
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 1.3762070374105315,
+          "transmissionPercent": 99.99052982252962
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 3.8984930445902384,
+          "transmissionPercent": 99.92397986460148
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.19587491291565776,
+          "transmissionPercent": 99.99980816490846
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 1.3749452539968323,
+          "transmissionPercent": 99.99054718096362
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 4.008052669748063,
+          "transmissionPercent": 99.9196452845812
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 27.530939900526306,
+      "withinBudget": false
+    },
+    {
+      "net": "RXD1",
+      "via": [
+        35.75789902,
+        31.91960088
+      ],
+      "nearestGnd": [
+        36.95954,
+        32.095439999999996
+      ],
+      "spacingMm": 1.2144383232333034,
+      "loopNH": 1.0399945649939335,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.09110192648839227,
+          "transmissionPercent": 99.99995850218633
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.6368557265336307,
+          "transmissionPercent": 99.99797205335506
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 1.8016754806786488,
+          "transmissionPercent": 99.98376851000526
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.3015999376858881,
+          "transmissionPercent": 99.99954518635367
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 2.112990932863737,
+          "transmissionPercent": 99.97767385430427
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 6.074312321501264,
+          "transmissionPercent": 99.81534315835844
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 20.79989129987867,
+      "withinBudget": true
+    },
+    {
+      "net": "REF_P",
+      "via": [
+        27.42889358,
+        33.46030392
+      ],
+      "nearestGnd": [
+        27.1272,
+        32.74822
+      ],
+      "spacingMm": 0.7733579542073521,
+      "loopNH": 0.799374646786115,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.015510016599724917,
+          "transmissionPercent": 99.99999879719692
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.10807076665829707,
+          "transmissionPercent": 99.99994160352992
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 0.2983409242579577,
+          "transmissionPercent": 99.99955496247426
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.37718885834948424,
+          "transmissionPercent": 99.99928864029553
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 2.6407509703519048,
+          "transmissionPercent": 99.96512609061516
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 7.553808693047351,
+          "transmissionPercent": 99.71429172505235
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 15.987492935722301,
+      "withinBudget": true
+    },
+    {
+      "net": "REF_P",
+      "via": [
+        36.705400299999994,
+        30.763499559999996
+      ],
+      "nearestGnd": [
+        36.95954,
+        32.095439999999996
+      ],
+      "spacingMm": 1.3559691452328426,
+      "loopNH": 1.097306940359972,
+      "frequencySweep": [
+        {
+          "MHz": 50,
+          "pF": 0.3,
+          "reflectionPercent": 0.10910682823679985,
+          "transmissionPercent": 99.99994047848244
+        },
+        {
+          "MHz": 350,
+          "pF": 0.3,
+          "reflectionPercent": 0.7627852405668009,
+          "transmissionPercent": 99.99709075106523
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.3,
+          "reflectionPercent": 2.159289831212318,
+          "transmissionPercent": 99.97668461908917
+        },
+        {
+          "MHz": 50,
+          "pF": 0.8,
+          "reflectionPercent": 0.28359571484648594,
+          "transmissionPercent": 99.99959786654404
+        },
+        {
+          "MHz": 350,
+          "pF": 0.8,
+          "reflectionPercent": 1.9872942983906132,
+          "transmissionPercent": 99.98025135681338
+        },
+        {
+          "MHz": 1000,
+          "pF": 0.8,
+          "reflectionPercent": 5.722131360153592,
+          "transmissionPercent": 99.83615183237556
+        }
+      ],
+      "gapOnReturnRayMm": {
+        ".g1": 0.0,
+        ".g4": 0.0
+      },
+      "inductiveMv": 21.94613880719944,
+      "withinBudget": true
+    }
+  ],
+  "adc": {
+    "midpointRefSweep": [
+      {
+        "hz": 0,
+        "peakUv": 0.0,
+        "afterMeanPeakUv": 0.0
+      },
+      {
+        "hz": 50,
+        "peakUv": 54.64850650078519,
+        "afterMeanPeakUv": 6.986760428621791
+      },
+      {
+        "hz": 100,
+        "peakUv": 107.38966215046503,
+        "afterMeanPeakUv": 1.6040281781866316e-14
+      },
+      {
+        "hz": 997,
+        "peakUv": 454.9170218306912,
+        "afterMeanPeakUv": 438.2725290651718
+      },
+      {
+        "hz": 1000,
+        "peakUv": 455.1518639160019,
+        "afterMeanPeakUv": 455.1518639160019
+      },
+      {
+        "hz": 1003,
+        "peakUv": 455.38496109011845,
+        "afterMeanPeakUv": 438.7233473745254
+      }
+    ],
+    "maxSourceOhms": 3860.0,
+    "withinSourceLimit": false,
+    "dividerMA": 0.33,
+    "maxDividerMW": 1.2343209999999998,
+    "lsbUv": 50.35400390625,
+    "trackUs": 50.65624999999999,
+    "busyUs": 51.1875,
+    "quantizationUv": 14.535948855024452,
+    "sampleThermalUv": 32.07960798349942,
+    "whiteProxyUv": 164.8044546197519,
+    "avgProxyUv": 23.306869486275442,
+    "typ20LsbMv": 1.007080078125,
+    "halfCodeMv": 0.025177001953125,
+    "delayMs": 24.5,
+    "cases": [
+      {
+        "wiper": 0,
+        "corner": "typ",
+        "Rohm": 1000,
+        "fcHz": 1591.5494309189535,
+        "settleHalfLsbMs": 1.1783502069519072,
+        "capThermalUv": 0.20288925534635885,
+        "leakMv": 0.09999999999999999,
+        "fullStepRecurringLsbs": 1.5798769162274473,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0,
+        "corner": "fast",
+        "Rohm": 990.0,
+        "fcHz": 2296.608125424175,
+        "settleHalfLsbMs": 0.8165966934176716,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.09899999999999999,
+        "fullStepRecurringLsbs": 1.8033469402655096,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0,
+        "corner": "slow",
+        "Rohm": 1110.0,
+        "fcHz": 1303.4802874029099,
+        "settleHalfLsbMs": 1.4387656026882787,
+        "capThermalUv": 0.1934473147326494,
+        "leakMv": 0.11099999999999999,
+        "fullStepRecurringLsbs": 1.5744810183967175,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0,
+        "corner": "weak",
+        "Rohm": 1110.0,
+        "fcHz": 2048.326165918859,
+        "settleHalfLsbMs": 0.9155781108016318,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.11099999999999999,
+        "fullStepRecurringLsbs": 1.9515827997118036,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0.25,
+        "corner": "typ",
+        "Rohm": 2875.0,
+        "fcHz": 553.5824107544186,
+        "settleHalfLsbMs": 3.3877568449867335,
+        "capThermalUv": 0.20288925534635885,
+        "leakMv": 0.2875,
+        "fullStepRecurringLsbs": 2.267996965814594,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.25,
+        "corner": "fast",
+        "Rohm": 2677.5,
+        "fcHz": 849.1660295686025,
+        "settleHalfLsbMs": 2.208522875379612,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.26775,
+        "fullStepRecurringLsbs": 2.8719657123496045,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.25,
+        "corner": "slow",
+        "Rohm": 3172.5,
+        "fcHz": 456.0640249069284,
+        "settleHalfLsbMs": 4.112147634710418,
+        "capThermalUv": 0.1934473147326494,
+        "leakMv": 0.31725,
+        "fullStepRecurringLsbs": 2.185638586651635,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.25,
+        "corner": "weak",
+        "Rohm": 3172.5,
+        "fcHz": 716.6720391394589,
+        "settleHalfLsbMs": 2.6168212220884475,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.31725,
+        "fullStepRecurringLsbs": 3.014577309806757,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.5,
+        "corner": "typ",
+        "Rohm": 3500.0,
+        "fcHz": 454.7284088339867,
+        "settleHalfLsbMs": 4.124225724331675,
+        "capThermalUv": 0.20288925534635885,
+        "leakMv": 0.35,
+        "fullStepRecurringLsbs": 2.4064410890918615,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.5,
+        "corner": "fast",
+        "Rohm": 3240.0,
+        "fcHz": 701.7413716573869,
+        "settleHalfLsbMs": 2.6724982693669252,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.32399999999999995,
+        "fullStepRecurringLsbs": 3.0322718747204345,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.5,
+        "corner": "slow",
+        "Rohm": 3860.0,
+        "fcHz": 374.8350049267435,
+        "settleHalfLsbMs": 5.003274978717798,
+        "capThermalUv": 0.1934473147326494,
+        "leakMv": 0.38599999999999995,
+        "fullStepRecurringLsbs": 2.3368376160677546,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.5,
+        "corner": "weak",
+        "Rohm": 3860.0,
+        "fcHz": 589.0264363134542,
+        "settleHalfLsbMs": 3.1839022591840527,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.38599999999999995,
+        "fullStepRecurringLsbs": 3.183379503533248,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.75,
+        "corner": "typ",
+        "Rohm": 2875.0,
+        "fcHz": 553.5824107544186,
+        "settleHalfLsbMs": 3.3877568449867335,
+        "capThermalUv": 0.20288925534635885,
+        "leakMv": 0.2875,
+        "fullStepRecurringLsbs": 2.267996965814594,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 0.75,
+        "corner": "fast",
+        "Rohm": 2677.5,
+        "fcHz": 849.1660295686025,
+        "settleHalfLsbMs": 2.208522875379612,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.26775,
+        "fullStepRecurringLsbs": 2.8719657123496045,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 0.75,
+        "corner": "slow",
+        "Rohm": 3172.5,
+        "fcHz": 456.0640249069284,
+        "settleHalfLsbMs": 4.112147634710418,
+        "capThermalUv": 0.1934473147326494,
+        "leakMv": 0.31725,
+        "fullStepRecurringLsbs": 2.185638586651635,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 0.75,
+        "corner": "weak",
+        "Rohm": 3172.5,
+        "fcHz": 716.6720391394589,
+        "settleHalfLsbMs": 2.6168212220884475,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.31725,
+        "fullStepRecurringLsbs": 3.014577309806757,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 1,
+        "corner": "typ",
+        "Rohm": 1000,
+        "fcHz": 1591.5494309189535,
+        "settleHalfLsbMs": 1.1783502069519072,
+        "capThermalUv": 0.20288925534635885,
+        "leakMv": 0.09999999999999999,
+        "fullStepRecurringLsbs": 1.5798769162274473,
+        "refScaleMv": 33.0
+      },
+      {
+        "wiper": 1,
+        "corner": "fast",
+        "Rohm": 990.0,
+        "fcHz": 2296.608125424175,
+        "settleHalfLsbMs": 0.8165966934176716,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.09899999999999999,
+        "fullStepRecurringLsbs": 1.8033469402655096,
+        "refScaleMv": 33.0
+      },
+      {
+        "wiper": 1,
+        "corner": "slow",
+        "Rohm": 1110.0,
+        "fcHz": 1303.4802874029099,
+        "settleHalfLsbMs": 1.4387656026882787,
+        "capThermalUv": 0.1934473147326494,
+        "leakMv": 0.11099999999999999,
+        "fullStepRecurringLsbs": 1.5744810183967175,
+        "refScaleMv": 33.0
+      },
+      {
+        "wiper": 1,
+        "corner": "weak",
+        "Rohm": 1110.0,
+        "fcHz": 2048.326165918859,
+        "settleHalfLsbMs": 0.9155781108016318,
+        "capThermalUv": 0.2424990425165192,
+        "leakMv": 0.11099999999999999,
+        "fullStepRecurringLsbs": 1.9515827997118036,
+        "refScaleMv": 33.0
+      }
+    ]
+  },
+  "mdi": [
+    {
+      "pair": "TX",
+      "widthMm": 0.19500087999999996,
+      "closestPitchMm": 0.4737607596621922,
+      "closestIds": [
+        "027e75cc9c1a7689",
+        "332a7f8137a70a19"
+      ],
+      "cases": [
+        {
+          "corner": "nominal",
+          "closestParallel": {
+            "zOhm": 92.49044498381596,
+            "marginOhm": 0.9249044498381597,
+            "inside": true
+          },
+          "uncoupled": {
+            "zOhm": 100.56652849071818,
+            "marginOhm": 1.0056652849071819,
+            "inside": true
+          }
+        },
+        {
+          "corner": "tight",
+          "closestParallel": {
+            "zOhm": 88.70299231021954,
+            "marginOhm": 0.8870299231021954,
+            "inside": false
+          },
+          "uncoupled": {
+            "zOhm": 96.16067515912836,
+            "marginOhm": 0.9616067515912836,
+            "inside": true
+          }
+        },
+        {
+          "corner": "loose",
+          "closestParallel": {
+            "zOhm": 96.33819641246262,
+            "marginOhm": 0.9633819641246263,
+            "inside": true
+          },
+          "uncoupled": {
+            "zOhm": 105.07488196728444,
+            "marginOhm": 1.0507488196728445,
+            "inside": true
+          }
+        },
+        {
+          "corner": "stressLow",
+          "closestParallel": {
+            "zOhm": 84.03905412798439,
+            "marginOhm": 0.8403905412798439,
+            "inside": false
+          },
+          "uncoupled": {
+            "zOhm": 90.60794371757916,
+            "marginOhm": 0.9060794371757916,
+            "inside": false
+          }
+        },
+        {
+          "corner": "stressHigh",
+          "closestParallel": {
+            "zOhm": 100.98788643925927,
+            "marginOhm": 1.0098788643925927,
+            "inside": true
+          },
+          "uncoupled": {
+            "zOhm": 110.71370981213467,
+            "marginOhm": 1.1071370981213466,
+            "inside": false
+          }
+        }
+      ]
+    },
+    {
+      "pair": "RX",
+      "widthMm": 0.19500088000000002,
+      "closestPitchMm": 0.4737607799386838,
+      "closestIds": [
+        "9c27436673267d03",
+        "9d23cc3274d89662"
+      ],
+      "cases": [
+        {
+          "corner": "nominal",
+          "closestParallel": {
+            "zOhm": 92.49044579263175,
+            "marginOhm": 0.9249044579263175,
+            "inside": true
+          },
+          "uncoupled": {
+            "zOhm": 100.56652849071816,
+            "marginOhm": 1.0056652849071817,
+            "inside": true
+          }
+        },
+        {
+          "corner": "tight",
+          "closestParallel": {
+            "zOhm": 88.70299306934328,
+            "marginOhm": 0.8870299306934328,
+            "inside": false
+          },
+          "uncoupled": {
+            "zOhm": 96.16067515912839,
+            "marginOhm": 0.961606751591284,
+            "inside": true
+          }
+        },
+        {
+          "corner": "loose",
+          "closestParallel": {
+            "zOhm": 96.3381972719594,
+            "marginOhm": 0.963381972719594,
+            "inside": true
+          },
+          "uncoupled": {
+            "zOhm": 105.07488196728441,
+            "marginOhm": 1.050748819672844,
+            "inside": true
+          }
+        },
+        {
+          "corner": "stressLow",
+          "closestParallel": {
+            "zOhm": 84.03905481452841,
+            "marginOhm": 0.8403905481452841,
+            "inside": false
+          },
+          "uncoupled": {
+            "zOhm": 90.60794371757916,
+            "marginOhm": 0.9060794371757916,
+            "inside": false
+          }
+        },
+        {
+          "corner": "stressHigh",
+          "closestParallel": {
+            "zOhm": 100.98788737639346,
+            "marginOhm": 1.0098788737639346,
+            "inside": true
+          },
+          "uncoupled": {
+            "zOhm": 110.71370981213465,
+            "marginOhm": 1.1071370981213466,
+            "inside": false
+          }
+        }
+      ]
+    }
+  ]
+}

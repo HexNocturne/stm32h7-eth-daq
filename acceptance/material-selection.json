@@ -57,10 +57,10 @@
   {
     "mount": "throughHole",
     "manufacturer": "BOURNS",
-    "mpn": "3296W-1-103",
-    "boardValue": "10k 3296W",
+    "mpn": "3296W-1-201LF",
+    "boardValue": "200R 3296W",
     "boardFootprint": "Potentiometer_Bourns_3296W_Vertical",
-    "code": "C5892179",
+    "code": "C83685",
     "references": [
       "RV1"
     ]
@@ -100,7 +100,6 @@
       "C17",
       "C21",
       "C22",
-      "C23",
       "C25",
       "C26",
       "C27",
@@ -143,7 +142,8 @@
     "code": "C19666",
     "references": [
       "C19",
-      "C32"
+      "C32",
+      "C23"
     ]
   },
   {
@@ -156,17 +156,6 @@
     "references": [
       "C20",
       "C24"
-    ]
-  },
-  {
-    "mount": "smd",
-    "manufacturer": "UNI-ROYAL(厚声)",
-    "mpn": "0603WAF1001T5E",
-    "boardValue": "1k",
-    "boardFootprint": "R_0603_1608Metric",
-    "code": "C21190",
-    "references": [
-      "R1"
     ]
   },
   {
@@ -251,6 +240,7 @@
     "boardFootprint": "R_0603_1608Metric",
     "code": "C23345",
     "references": [
+      "R1",
       "R13",
       "R14"
     ]

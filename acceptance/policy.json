@@ -2033,7 +2033,7 @@
       "angleDeg": 0,
       "text": "1",
       "nativeId": "d4efbcdb68a02b0d",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "U2",
@@ -2057,7 +2057,7 @@
       "angleDeg": 180,
       "text": "1",
       "nativeId": "10d15e561096a93c",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J1",
@@ -2079,7 +2079,7 @@
       "angleDeg": 0,
       "text": "1",
       "nativeId": "f0296e9495e398bf",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "RV1",
@@ -2101,7 +2101,7 @@
       "angleDeg": 0,
       "text": "1",
       "nativeId": "f4c429dc7ec450e7",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "Y1",
@@ -2123,7 +2123,7 @@
       "angleDeg": 0,
       "text": "1",
       "nativeId": "b6964a600a99a81f",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J2",
@@ -2145,7 +2145,7 @@
       "angleDeg": 0,
       "text": "3V3",
       "nativeId": "511627994aebd4a2",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J2",
@@ -2167,7 +2167,7 @@
       "angleDeg": 0,
       "text": "GND",
       "nativeId": "8624b9547e4e6a90",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J3",
@@ -2192,7 +2192,7 @@
       "angleDeg": 0,
       "text": "VT",
       "nativeId": "016e9057a4699f55",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J3",
@@ -2217,7 +2217,7 @@
       "angleDeg": 0,
       "text": "DIO",
       "nativeId": "5937219481ab2f44",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J3",
@@ -2242,7 +2242,7 @@
       "angleDeg": 0,
       "text": "GND",
       "nativeId": "2b555c59bf5fea4d",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J3",
@@ -2267,7 +2267,7 @@
       "angleDeg": 0,
       "text": "CLK",
       "nativeId": "15ddca6fad860fdd",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     },
     {
       "ref": "J3",
@@ -2292,7 +2292,7 @@
       "angleDeg": 0,
       "text": "RST",
       "nativeId": "1ab84203fced2eed",
-      "source": "Package pin map + Rev A connector definition in README"
+      "source": "Package pin map + Rev B connector definition in README"
     }
   ],
   "designatorAnglesDeg": [

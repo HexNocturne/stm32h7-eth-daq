@@ -1,8 +1,8 @@
 {
   "status": "passed",
   "documentUuid": "9c28dc261c8d4d39",
-  "gerberSha256": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
-  "nativeCplSha256": "1535b2ac75c2f475b3ef240612f2049e1e685f4ce44e2feee8938f3feb9295f7",
+  "gerberSha256": "7abdc94aea193fa16d5888ae082fe2f92df511524ff61b8d72b24b2a126d1b1e",
+  "nativeCplSha256": "276ac8f73db122cd58d5db835d400be650a9619c475cce10dc3c14e81832880c",
   "placements": {
     "C1": {
       "side": "top",
@@ -1286,7 +1286,7 @@
       "reference": "U1",
       "pin": "1",
       "net": "",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         22.0,
@@ -1309,7 +1309,7 @@
       "reference": "U2",
       "pin": "1",
       "net": "PHY_A",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         37.45,
@@ -1332,7 +1332,7 @@
       "reference": "J1",
       "pin": "1",
       "net": "TX_P",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         25.0,
@@ -1355,7 +1355,7 @@
       "reference": "RV1",
       "pin": "1",
       "net": "GND",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         13.6,
@@ -1378,7 +1378,7 @@
       "reference": "Y1",
       "pin": "1",
       "net": "3V3",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         19.55,
@@ -1401,7 +1401,7 @@
       "reference": "J2",
       "pin": "1",
       "net": "3V3",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         2.65,
@@ -1424,7 +1424,7 @@
       "reference": "J2",
       "pin": "2",
       "net": "GND",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         2.65,
@@ -1447,7 +1447,7 @@
       "reference": "J3",
       "pin": "1",
       "net": "3V3",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         56.0,
@@ -1470,7 +1470,7 @@
       "reference": "J3",
       "pin": "2",
       "net": "SWDIO",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         56.0,
@@ -1493,7 +1493,7 @@
       "reference": "J3",
       "pin": "3",
       "net": "GND",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         56.0,
@@ -1516,7 +1516,7 @@
       "reference": "J3",
       "pin": "4",
       "net": "SWCLK",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         56.0,
@@ -1539,7 +1539,7 @@
       "reference": "J3",
       "pin": "5",
       "net": "NRST",
-      "source": "Package pin map + Rev A connector definition in README",
+      "source": "Package pin map + Rev B connector definition in README",
       "side": "top",
       "targetPositionMm": [
         56.0,
@@ -1562,7 +1562,7 @@
   "productionSilkscreen": {
     "status": "passed",
     "documentUuid": "9c28dc261c8d4d39",
-    "gerberSha256": "dc255563d7a3b1d9cf618ddb7b829187e53a5f36684e193cfec904d8245b3f41",
+    "gerberSha256": "7abdc94aea193fa16d5888ae082fe2f92df511524ff61b8d72b24b2a126d1b1e",
     "limits": {
       "heightMm": 1.0,
       "strokeMm": 0.15,

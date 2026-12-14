@@ -1,4 +1,4 @@
-"""Cross-check Rev A firmware pin order, saved EDA evidence and release artifacts."""
+"""Cross-check Rev B firmware pin order, saved EDA evidence and release artifacts."""
 
 import csv
 import hashlib
@@ -102,14 +102,14 @@ def csv_rows(name):
 
 
 catalog = json.loads((asm / "catalog.json").read_text())["items"]
-assert len(catalog) == 21
+assert len(catalog) == 20
 parts = {}
 for part in catalog:
     for ref in part["references"]:
         assert ref not in parts
         parts[ref] = (part["code"], part["mpn"])
-        for source in (sch, pcb):
-            fields = source[ref]["props"]
+        for source_list in (sch, pcb):
+            fields = source_list[ref]["props"]
             assert parts[ref] == (
                 fields["Supplier Part"],
                 fields["Manufacturer Part"],
@@ -154,10 +154,11 @@ assert b"/api/sample" in binary
 print("PASS release, vector table, firmware page and pin mapping", mapping)
 # DC source resistance is largest at the travel midpoint. This is a nominal RC model.
 assert (
-    sch["R1"]["props"]["Value"] == "1k" and sch["RV1"]["props"]["Value"] == "10k 3296W"
+    sch["R1"]["props"]["Value"] == "22R"
+    and sch["RV1"]["props"]["Value"] == "200R 3296W"
 )
-assert sch["C23"]["props"]["Value"] == "100n"
-tau = (1000 + 10000 / 4) * 100e-9
+assert sch["C23"]["props"]["Value"] == "4u7"
+tau = (22 + 200 / 4) * 4.7e-6
 print(
     f"Midpoint tau {tau * 1e6:.0f} us, fc {1 / (2 * math.pi * tau):.1f} Hz, ideal 0.5 LSB step settling {math.log(131072) * tau * 1e3:.2f} ms"
 )
@@ -169,3 +170,52 @@ print(
     "ERC groups",
     len(read("erc")),
 )
+
+for ref in ("C23", "RV1", "R1"):
+    for listing in (pcb, sch):
+        row = listing[ref]["props"]
+        assert row["DeviceName"] == row["Name"] == row["Value"]
+    assert models["placements"][ref]["code"] == parts[ref][0]
+for file in ("sch/Control/Control.esch2", "pcb/EtherDAQ.epcb2"):
+    raw = (root / "eda" / file).read_text()
+    assert "REV B" in raw and not any(
+        name in raw for name in ("10k 3296W", "C5892179", "C21190", "REV A")
+    )
+a = read("rev-a-engineering")
+b = read("engineering")
+assert (
+    digest(root / "acceptance/rev-a-engineering.json")
+    == a["inputs"]["acceptance/engineering.json"]
+)
+for file, sha in b["inputs"].items():
+    assert digest(root / file) == sha, file
+assert read("si")["hasLimitViolations"] is False
+assert len(b["timing"]["margin"]["V"]) == 6
+assert all(path["positive"] for path in b["timing"]["margin"]["V"].values())
+assert b["timing"]["margin"]["Y"]["RXD0"]["holdNs"] < 0
+assert len(b["transitions"]) == 10
+assert all(
+    row["withinBudget"] and not any(row["gapOnReturnRayMm"].values())
+    for row in b["transitions"]
+)
+assert any(not row["withinBudget"] for row in a["transitions"])
+assert len(b["exposedPadVias"]) == 2
+assert all(issue["net"] == "TX_P" for issue in read("reference")["issues"])
+assert b["j1"]["outsideJ1VoidMm2"] == 0 and b["j1"]["residualUnionMm2"] < 0.001
+assert len(b["mdi"]) == 2
+for pair in b["mdi"]:
+    assert all(
+        case[mode]["inside"]
+        for case in pair["cases"][:3]
+        for mode in ("closestParallel", "uncoupled")
+    )
+    assert (
+        not pair["cases"][3]["closestParallel"]["inside"]
+        and not pair["cases"][4]["uncoupled"]["inside"]
+    )
+assert b["adc"]["withinSourceLimit"] and not a["adc"]["withinSourceLimit"]
+assert max(x["fullStepRecurringLsbs"] for x in b["adc"]["cases"]) < 0.5
+assert "CYCLES810_5" in source and "BITS16" in source and "from_millis(1)" in source
+assert "COUNT: u32 = 50;" in (fw / "src/batch.rs").read_text()
+assert all(name.encode() in binary for name in ("pp", "std_uv", "gap_us", "rev_id"))
+print("PASS Rev B modeled limits for silicon V. Rev Y and stress corners excluded.")

@@ -1,10 +1,10 @@
 #![no_std]
 #![no_main]
 
-use core::{
-    fmt::Write,
-    sync::atomic::{AtomicU32, Ordering},
-};
+mod batch;
+use batch::{Batch, Reading, COUNT};
+use core::{cell::Cell, fmt::Write};
+use cortex_m::interrupt::{self, Mutex};
 use embassy_executor::Spawner;
 use embassy_net::{tcp::TcpSocket, Config, Ipv4Address, Ipv4Cidr, StackResources, StaticConfigV4};
 use embassy_stm32::{
@@ -19,8 +19,8 @@ use panic_halt as _;
 use static_cell::StaticCell;
 
 bind_interrupts!(struct Irqs { ETH => eth::InterruptHandler; });
-static SAMPLE: AtomicU32 = AtomicU32::new(0);
-struct Body([u8; 128], usize);
+static SAMPLE: Mutex<Cell<Option<Reading>>> = Mutex::new(Cell::new(None));
+struct Body([u8; 192], usize);
 impl Write for Body {
     fn write_str(&mut self, s: &str) -> core::fmt::Result {
         let end = self.1 + s.len();
@@ -58,16 +58,15 @@ async fn request(sock: &mut TcpSocket<'_>) -> Option<()> {
             return None;
         }
     }
-    let mut body = Body([0; 128], 0);
+    let mut body = Body([0; 192], 0);
     let (status, mime, bytes): (&str, &str, &[u8]) = if req.starts_with(b"GET /api/sample ") {
-        let value = SAMPLE.load(Ordering::Relaxed);
-        let code = value & 65535;
+        let sample = interrupt::free(|cs| SAMPLE.borrow(cs).get())?;
+        let code = sample.code;
+        let rev = hal::pac::DBGMCU.idc().read().rev_id();
         write!(
             body,
-            "{{\"seq\":{},\"raw\":{},\"mv\":{}}}",
-            value >> 16,
-            code,
-            (code * 3300 + 32767) / 65535
+            "{{\"seq\":{},\"raw\":{},\"mv\":{},\"pp\":{},\"std_uv\":{},\"gap_us\":{},\"rev_id\":{}}}",
+            sample.seq, code,(code * 3300 + 32767) / 65535, sample.peak,sample.rms_uv,sample.gap_us,rev
         )
         .ok()?;
         ("200 OK", "application/json", &body.0[..body.1])
@@ -80,7 +79,7 @@ async fn request(sock: &mut TcpSocket<'_>) -> Option<()> {
     } else {
         ("404 Not Found", "text/plain", b"Not found")
     };
-    let mut header = Body([0; 128], 0);
+    let mut header = Body([0; 192], 0);
     write!(header,"HTTP/1.0 {status}\r\nContent-Type: {mime}\r\nContent-Length: {}\r\nCache-Control: no-store\r\nConnection: close\r\n\r\n",bytes.len()).ok()?;
     send(sock, &header.0[..header.1]).await?;
     send(sock, bytes).await
@@ -106,14 +105,20 @@ async fn main(_spawner: Spawner) {
     let sample = async {
         let mut tick = Ticker::every(Duration::from_millis(1));
         let mut seq = 0u16;
+        let mut previous = embassy_time::Instant::now();
         loop {
-            let mut sum = 0u32;
-            for _ in 0..50 {
+            let mut data = Batch::default();
+            let mut gap = 0;
+            for _ in 0..COUNT {
                 tick.next().await;
-                sum += adc.blocking_read(&mut input, SampleTime::CYCLES810_5) as u32;
+                let now = embassy_time::Instant::now();
+                gap = gap.max((now - previous).as_micros());
+                previous = now;
+                data.add(adc.blocking_read(&mut input, SampleTime::CYCLES810_5));
             }
             seq = seq.wrapping_add(1);
-            SAMPLE.store(((seq as u32) << 16) | ((sum + 25) / 50), Ordering::Relaxed);
+            let reading = data.finish(seq, gap);
+            interrupt::free(|cs| SAMPLE.borrow(cs).set(Some(reading)));
         }
     };
     // AXI SRAM, D-cache off. DMA must never use DTCM.

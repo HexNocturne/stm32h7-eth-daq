@@ -25,8 +25,9 @@ dt{font-size:14px;color:#546b74}dd{margin:6px 0 0;font-size:18px}footer{margin:1
 <div class="row" style="margin-top:6px"><div><output id="voltage">—</output> <b>V</b></div><button id="toggle">暂停显示</button></div>
 <canvas id="trace" aria-label="最近 30 秒的电压趋势"></canvas>
 <dl><div><dt>平均码值</dt><dd id="raw">—</dd></div><div><dt>窗口最低</dt><dd id="low">—</dd></div><div><dt>窗口最高</dt><dd id="high">—</dd></div><div><dt>批次序号</dt><dd id="seq">—</dd></div></dl>
+<dl><div><dt>批内标准差</dt><dd id="std">—</dd></div><div><dt>批内峰峰值</dt><dd id="peak">—</dd></div><div><dt>最大采样间隔</dt><dd id="gap">—</dd></div><div><dt>芯片版本</dt><dd id="revision">—</dd></div></dl>
 </article>
-<footer>按 3.300 V 参考估算。每 50 个样本取一次平均，页面约每 250 ms 读取最新一批。曲线仅显示已读取的数据。</footer>
+<footer>按 3.300 V 参考估算。每 50 个样本取一次平均，页面约每 250 ms 读取最新一批。曲线仅显示已读取的数据。请在电位器静止时评估噪声。</footer>
 </main>
 <script>
 const byId=id=>document.getElementById(id);
@@ -53,9 +54,14 @@ function plot(){
  ctx.stroke();ctx.beginPath();ctx.arc(x(0),y(last.mv),4,0,Math.PI*2);ctx.fillStyle='#00886e';ctx.fill()
 }
 function status(text,ok=false){byId('link').textContent=text;byId('link').className=ok?'ok':''}
-function publish({seq,raw,mv},now){
+function publish({seq,raw,mv,pp,std_uv,gap_us,rev_id},now){
+ if(![pp,std_uv,gap_us,rev_id].every(x=>Number.isSafeInteger(x)&&x>=0)||pp>65535||std_uv>1650000||rev_id>65535)throw Error('diagnostics');
  if(![seq,raw,mv].every(Number.isInteger)||raw<0||raw>65535||seq<0||seq>65535||mv!==Math.round(raw*3300/65535))throw Error('sample');
  if(seq===lastSeq){if(now-lastChange>1500)throw Error('stale');return}
+ byId('std').textContent=std_uv+' µV';
+ byId('peak').textContent=pp+' LSB';
+ byId('gap').textContent=gap_us+' µs';
+ byId('revision').textContent=rev_id===0x2003?'Rev V':'复核 0x'+rev_id.toString(16);
  lastSeq=seq;lastChange=now;historyData.push({t:now,mv});historyData=historyData.filter(p=>now-p.t<=30000);
  const values=historyData.map(p=>p.mv);
  byId('voltage').textContent=volts(mv);byId('raw').textContent=raw;byId('seq').textContent=seq;
@@ -69,7 +75,7 @@ async function poll(){
    const res=await fetch('/api/sample',{cache:'no-store',signal:controller.signal});
    if(!res.ok)throw Error('http');
    const sample=await res.json();if(!paused)publish(sample,performance.now())
-  }catch(e){if(!paused){status('数据中断 · 重试中');byId('voltage').textContent='—';byId('raw').textContent='—'}}
+  }catch(e){if(!paused){status('数据中断 · 重试中');byId('voltage').textContent='—';for(const key of ['raw','std','peak','gap','revision','low','high','seq'])byId(key).textContent='—'}}
   finally{clearTimeout(timer)}
  }
  setTimeout(poll,250)

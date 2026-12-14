@@ -236,8 +236,10 @@
         "3": "VDDA"
       },
       "properties": {
-        "Supplier Part": "C5892179",
-        "Manufacturer Part": "3296W-1-103"
+        "Supplier Part": "C83685",
+        "Manufacturer Part": "3296W-1-201LF",
+        "Value": "200R 3296W",
+        "Catalog Device Source": "3ad56805126e4fe1ab87d3a3d4888a54"
       }
     },
     "Y1": {
@@ -478,8 +480,10 @@
         "2": "GND"
       },
       "properties": {
-        "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Supplier Part": "C19666",
+        "Manufacturer Part": "CL10A475KO8NNNC",
+        "Value": "4u7",
+        "Catalog Device Source": "9d6a8d9b94504b8e8615128aa8b87628"
       }
     },
     "R1": {
@@ -488,8 +492,10 @@
         "2": "ADC_IN"
       },
       "properties": {
-        "Supplier Part": "C21190",
-        "Manufacturer Part": "0603WAF1001T5E"
+        "Supplier Part": "C23345",
+        "Manufacturer Part": "0603WAF220JT5E",
+        "Value": "22R",
+        "Catalog Device Source": "dc350a4449fc446cb76492694e54aa4c"
       }
     },
     "R2": {
