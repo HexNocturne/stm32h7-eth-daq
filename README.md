@@ -2,7 +2,7 @@
 
 旋转板载 RV1，STM32H743ZIT6 用 ADC1 采样，数据通过 LAN8742A 和带变压器的 HR911105A 送到局域网。浏览器直接打开板上网页即可看电压、原始码和最近 30 秒的曲线。适合单板、单路、慢变化信号的台架验证。
 
-**Rev B 已完成本地投板前验证，待板厂工艺和物料确认。** 本版要求 STM32H743 硅版本 V、100 Ω 受控差分阻抗和两处盘中孔填孔盖帽。尚未下单或实测。
+**Rev B 已完成本地投板前验证，暂停整板代贴。** U1 锁定 C114408 STM32H743ZIT6，硅版本 V。2026-12-14 11:53 的商城及国内 SMT 快照均为零，未锁料。另须确认差分控阻和两处盘中孔填孔盖帽。尚未下单或实测。
 
 [Rev A / B 仿真对比与验收条件](ENGINEERING.md) · [投板交接单](fabrication/ORDER.md) · [Gerber](fabrication/gerber.zip) · [SMT BOM](assembly/BOM.csv) · [CPL](assembly/CPL.csv)
 
@@ -66,14 +66,14 @@
 - [RMII 时序](verification/engineering.json) 计入 0.5 ns 综合余量后，硅版本 V 最小建立和保持余量分别为 2.278 ns、0.589 ns。硅版本 Y 最小保持余量为负，本版不接受。
 - [信号完整性](verification/si.json) 未检出已知超限段，非平行段、过孔和部分参考面仍未完整建模。MDI 线宽 0.1825 mm，目标 100 Ω ±10%。压合压力角存在越界，需板厂确认。
 - [参考面](verification/reference.json) 检查保留同一 RJ45 首脚引出处的两条提示。已按最终 Gerber 验证，合并余量区没有超出该焊盘自身避空。完整边界与回流仿真见 [工程分析](ENGINEERING.md)。
-- U2 裸露地焊盘内有两个通孔，需要树脂塞孔和电镀盖帽。按 [交接单](fabrication/ORDER.md) 核对实际钻孔与钢网。
-- [ERC](verification/erc.json) 保留两组 `ATTRMATCHCODE` 警告，涉及 60 个本地器件。已核对 [20 项商城选型](assembly/catalog.json) 的编号和型号。代贴资格、库存、批次、方向和额外费用仍需在下单时确认。
+- U2.25 在 [顶层钢网](verification/stencil.json) 上开 2 × 2 个 1.00 mm 方窗，筋宽 0.20 mm，边距 0.15 mm，覆盖率 64%。与 4dfaa2c 逐层比较，变化仅在该焊盘内。仍须确认两处盘中孔树脂填平和电镀盖帽。
+- [ERC](verification/erc.json) 从两组 60 位降至 0。按 EDA 系统库规范化 [20 种器件](assembly/catalog.json) 的封装名、数值、厂商和采购字段。无独立数值的器件显示完整型号。保留项目符号、焊盘几何、引脚和坐标，原封装名存入 `Project Land Pattern`。系统库同名封装可能采用不同方向，勿以更新封装方式重新同步。
 
 ## 制造与装配资料
 
 - 保留整个 [eda](eda/) 目录，在嘉立创 EDA 专业版打开 `EtherDAQ.eprj3`。原理图和 PCB 由内置 CLI 4.1.128 验证。[原生 DRC](verification/drc.json) 为 0，[网表](verification/intent.json) 两侧均匹配 60 个器件、302 个引脚。
-- [Gerber 与钻孔](fabrication/gerber.zip) 配套 [IPC-D-356](fabrication/board.356)。原生 DFM 接口返回 `NOT_PRIVATE`，采用 [独立生产文件检查](verification/dfm.json)，覆盖 33 个网络、453 个测试点及 150/150 个过孔。钻孔解析保留两条 G90 表头提示。工厂审单仍需单独完成。
-- [SMT BOM](assembly/BOM.csv) 与 [CPL](assembly/CPL.csv) 包含 16 种料、56 个贴装位。J1、J2、J3 和 RV1 见 [通孔清单](assembly/separate-process.csv)。原始全板导出为 native-BOM.tsv、native-CPL.tsv。装配与生产分别导出 CAM，已比较图形、钻孔与 IPC 记录，原始文件哈希随导出批次不同。
+- [Gerber 与钻孔](fabrication/gerber.zip) 配套 [IPC-D-356](fabrication/board.356)。[独立生产文件 DFM](verification/dfm.json) 检查通过，覆盖 33 个网络、453 个测试点及 150/150 个过孔。钻孔解析保留两条 G90 表头提示。工厂审单仍需单独完成。
+- [SMT BOM](assembly/BOM.csv) 与 [CPL](assembly/CPL.csv) 包含 16 种料、56 个顶贴位。J1、J2、J3 和 RV1 见 [通孔装配表](assembly/through-hole.csv)。原始全板导出为 native-BOM.tsv、native-CPL.tsv。已[核对三次导出](verification/cross-check.json)的图形、钻孔和 IPC 记录。CLI 会话、时间与压缩包元数据会影响原始哈希。
 - [丝印](verification/silkscreen.json) 与 [实装遮挡和方向](verification/assembly-silkscreen.json) 检查通过。下图为基于坐标和生产文件的渲染，非实拍。J1 使用商城模型，Y1 按外形近似，U2 采用相近的 4 mm 封装三维模型，实际焊盘以 PCB 为准。[模型清单](previews/placement-models.json) 记录来源。部分封装和模型适配自 KiCad 10 官方库，遵循其 CC BY-SA 4.0 及设计例外条款。
 
 | 正面 | 背面 |
@@ -103,4 +103,13 @@ arm-none-eabi-objcopy -O binary target/thumbv7em-none-eabihf/release/etherdaq di
 skill="$HOME/.codex/skills/jlc-pcb-cli"
 python3 tools/reference.py --skill "$skill"
 python3 "$skill/scripts/check-route-groups.py" --cli "$eda_cli" --session "$session_id" --spec acceptance/groups.json --out measured.json
+```
+
+在仓库根目录复算 [RMII、阻抗、回流和 ADC](verification/interface.json)，并与原版钢网作差。请指定本机嘉立创专业版 CLI 的路径，使用空的仿真输出目录。
+
+```sh
+baseline=$(mktemp -d)
+git archive 4dfaa2c fabrication | tar -x -C "$baseline"
+python3 tools/stencil.py --skill "$skill" --baseline "$baseline/fabrication" --current fabrication --out "$baseline/windows.json"
+python3 "$skill/scripts/check-interface.py" --cli "$eda_cli" --project "$PWD/eda/EtherDAQ.eprj3" --config "$PWD/acceptance/interface.json" --out "$baseline/simulation"
 ```

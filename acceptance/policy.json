@@ -2,7 +2,7 @@
   "version": 1,
   "bodies": {
     "U1": {
-      "footprint": "LQFP-144_20x20mm_P0.5mm",
+      "footprint": "LQFP-144_L20.0-W20.0-P0.50-LS22.0-BL",
       "outlineMm": [
         [
           11.05,
@@ -66,7 +66,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: LQFP-144_20x20mm_P0.5mm"
     },
     "U2": {
-      "footprint": "VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm",
+      "footprint": "QFN-24_L4.0-W4.0-P0.50-TL-EP2.5",
       "outlineMm": [
         [
           2.05,
@@ -118,7 +118,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm"
     },
     "J1": {
-      "footprint": "RJ45_Hanrun_HR911105A_Horizontal",
+      "footprint": "RJ45-TH_HR911105A",
       "outlineMm": [
         [
           12.490000000000002,
@@ -162,7 +162,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: RJ45_Hanrun_HR911105A_Horizontal"
     },
     "J2": {
-      "footprint": "PinHeader_1x02_P2.54mm_Vertical",
+      "footprint": "HDR-TH_2P-P2.54-V-M",
       "outlineMm": [
         [
           1.27,
@@ -194,7 +194,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: PinHeader_1x02_P2.54mm_Vertical"
     },
     "J3": {
-      "footprint": "PinHeader_1x05_P2.54mm_Vertical",
+      "footprint": "HDR-TH_5P-P2.54-V-M",
       "outlineMm": [
         [
           1.27,
@@ -238,7 +238,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: PinHeader_1x05_P2.54mm_Vertical"
     },
     "RV1": {
-      "footprint": "Potentiometer_Bourns_3296W_Vertical",
+      "footprint": "RES-ADJ-TH_3296W",
       "outlineMm": [
         [
           2.3600000000000003,
@@ -274,7 +274,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: Potentiometer_Bourns_3296W_Vertical"
     },
     "Y1": {
-      "footprint": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+      "footprint": "OSC-SMD_4P-L3.2-W2.5-BL",
       "outlineMm": [
         [
           1.6,
@@ -314,7 +314,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
     },
     "C1": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -346,7 +346,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C2": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -378,7 +378,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C3": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -410,7 +410,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C4": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -442,7 +442,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C5": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -474,7 +474,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C6": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -506,7 +506,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C7": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -538,7 +538,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C8": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -570,7 +570,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C9": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -602,7 +602,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C10": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -634,7 +634,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C11": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -666,7 +666,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C12": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -698,7 +698,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C13": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -730,7 +730,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C14": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -762,7 +762,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C15": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -794,7 +794,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C16": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -826,7 +826,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C17": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -858,7 +858,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C18": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -890,7 +890,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C19": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -922,7 +922,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C20": {
-      "footprint": "C_0805_2012Metric",
+      "footprint": "C0805",
       "outlineMm": [
         [
           1.05,
@@ -954,7 +954,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0805_2012Metric"
     },
     "C21": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -986,7 +986,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C22": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1018,7 +1018,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C23": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1050,7 +1050,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "R1": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1082,7 +1082,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R2": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1114,7 +1114,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R3": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1146,7 +1146,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "L1": {
-      "footprint": "L_0603_1608Metric",
+      "footprint": "L0603",
       "outlineMm": [
         [
           0.85,
@@ -1178,7 +1178,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: L_0603_1608Metric"
     },
     "L2": {
-      "footprint": "L_0603_1608Metric",
+      "footprint": "L0603",
       "outlineMm": [
         [
           0.85,
@@ -1210,7 +1210,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: L_0603_1608Metric"
     },
     "C24": {
-      "footprint": "C_0805_2012Metric",
+      "footprint": "C0805",
       "outlineMm": [
         [
           1.05,
@@ -1242,7 +1242,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0805_2012Metric"
     },
     "C25": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1274,7 +1274,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C26": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1306,7 +1306,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C27": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1338,7 +1338,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C28": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1370,7 +1370,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C29": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1402,7 +1402,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C30": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1434,7 +1434,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C31": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1466,7 +1466,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C32": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1498,7 +1498,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "C33": {
-      "footprint": "C_0603_1608Metric",
+      "footprint": "C0603",
       "outlineMm": [
         [
           0.85,
@@ -1530,7 +1530,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: C_0603_1608Metric"
     },
     "R4": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1562,7 +1562,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R5": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1594,7 +1594,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R6": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1626,7 +1626,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R7": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1658,7 +1658,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R8": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1690,7 +1690,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R9": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1722,7 +1722,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R10": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1754,7 +1754,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R11": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1786,7 +1786,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R12": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1818,7 +1818,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R13": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1850,7 +1850,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R14": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1882,7 +1882,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R15": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1914,7 +1914,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R16": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1946,7 +1946,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R17": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,
@@ -1978,7 +1978,7 @@
       "source": "Nominal package envelope + KiCad 10 F.Fab and footprint datums: R_0603_1608Metric"
     },
     "R18": {
-      "footprint": "R_0603_1608Metric",
+      "footprint": "R0603",
       "outlineMm": [
         [
           0.85,

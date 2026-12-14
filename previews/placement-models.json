@@ -1,9 +1,9 @@
 {
   "inputsSha256": {
-    "BOM.csv": "eb74515787fa70d58cdf0f8f19bfc8b8d7ac605dc50cf9c9c8b821208064a6e3",
-    "CPL.csv": "e04dfafd80c2534850680f46416062bf9a48a065c413d34f75a5470afda05e6b",
-    "gerber.zip": "7abdc94aea193fa16d5888ae082fe2f92df511524ff61b8d72b24b2a126d1b1e",
-    "board.356": "ee7af806d278b3b42f4636482f40fafc367c4b08ea4695e1a15b3e318cae7945"
+    "BOM.csv": "d3d6e8441d7332e358668cb909cdbc58003311990ee23b8ed84998185ea70b0e",
+    "CPL.csv": "e6d9497e6fbcf25015c810d624e8ec053088e9c51585d18216d0e398b462a361",
+    "gerber.zip": "75534725ad20b60abda3710d970d7aac66cb4114e881c9166b4a3d1606eae8c4",
+    "board.356": "e84f909297a08f2d8ac7633de4220f806899ae1db7a1268c5b3f48f110f7d044"
   },
   "placedReferences": 60,
   "nativeIpcPadChecks": 303,

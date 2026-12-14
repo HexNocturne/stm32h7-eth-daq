@@ -149,7 +149,8 @@
       },
       "properties": {
         "Supplier Part": "C114408",
-        "Manufacturer Part": "STM32H743ZIT6"
+        "Manufacturer Part": "STM32H743ZIT6",
+        "Value": "STM32H743ZIT6"
       }
     },
     "U2": {
@@ -182,7 +183,8 @@
       },
       "properties": {
         "Supplier Part": "C621424",
-        "Manufacturer Part": "LAN8742A-CZ-TR"
+        "Manufacturer Part": "LAN8742A-CZ-TR",
+        "Value": "LAN8742A-CZ-TR"
       }
     },
     "J1": {
@@ -203,7 +205,8 @@
       },
       "properties": {
         "Supplier Part": "C12074",
-        "Manufacturer Part": "HR911105A"
+        "Manufacturer Part": "HR911105A",
+        "Value": "HR911105A"
       }
     },
     "J2": {
@@ -213,7 +216,8 @@
       },
       "properties": {
         "Supplier Part": "C492401",
-        "Manufacturer Part": "PZ254V-11-02P"
+        "Manufacturer Part": "PZ254V-11-02P",
+        "Value": "PZ254V-11-02P"
       }
     },
     "J3": {
@@ -226,7 +230,8 @@
       },
       "properties": {
         "Supplier Part": "C492404",
-        "Manufacturer Part": "PZ254V-11-05P"
+        "Manufacturer Part": "PZ254V-11-05P",
+        "Value": "PZ254V-11-05P"
       }
     },
     "RV1": {
@@ -238,7 +243,7 @@
       "properties": {
         "Supplier Part": "C83685",
         "Manufacturer Part": "3296W-1-201LF",
-        "Value": "200R 3296W",
+        "Value": "200Ω",
         "Catalog Device Source": "3ad56805126e4fe1ab87d3a3d4888a54"
       }
     },
@@ -251,7 +256,8 @@
       },
       "properties": {
         "Supplier Part": "C160451",
-        "Manufacturer Part": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃"
+        "Manufacturer Part": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃",
+        "Value": "50MHz"
       }
     },
     "C1": {
@@ -261,7 +267,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C2": {
@@ -271,7 +278,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C3": {
@@ -281,7 +289,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C4": {
@@ -291,7 +300,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C5": {
@@ -301,7 +311,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C6": {
@@ -311,7 +322,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C7": {
@@ -321,7 +333,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C8": {
@@ -331,7 +344,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C9": {
@@ -341,7 +355,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C10": {
@@ -351,7 +366,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C11": {
@@ -361,7 +377,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C12": {
@@ -371,7 +388,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C13": {
@@ -381,7 +399,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C14": {
@@ -391,7 +410,8 @@
       },
       "properties": {
         "Supplier Part": "C1607",
-        "Manufacturer Part": "CL10A225KP8NNNC"
+        "Manufacturer Part": "CL10A225KP8NNNC",
+        "Value": "2.2uF"
       }
     },
     "C15": {
@@ -401,7 +421,8 @@
       },
       "properties": {
         "Supplier Part": "C1607",
-        "Manufacturer Part": "CL10A225KP8NNNC"
+        "Manufacturer Part": "CL10A225KP8NNNC",
+        "Value": "2.2uF"
       }
     },
     "C16": {
@@ -411,7 +432,8 @@
       },
       "properties": {
         "Supplier Part": "C15849",
-        "Manufacturer Part": "CL10A105KB8NNNC"
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Value": "1uF"
       }
     },
     "C17": {
@@ -421,7 +443,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C18": {
@@ -431,7 +454,8 @@
       },
       "properties": {
         "Supplier Part": "C15849",
-        "Manufacturer Part": "CL10A105KB8NNNC"
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Value": "1uF"
       }
     },
     "C19": {
@@ -441,7 +465,8 @@
       },
       "properties": {
         "Supplier Part": "C19666",
-        "Manufacturer Part": "CL10A475KO8NNNC"
+        "Manufacturer Part": "CL10A475KO8NNNC",
+        "Value": "4.7uF"
       }
     },
     "C20": {
@@ -451,7 +476,8 @@
       },
       "properties": {
         "Supplier Part": "C15850",
-        "Manufacturer Part": "CL21A106KAYNNNE"
+        "Manufacturer Part": "CL21A106KAYNNNE",
+        "Value": "10uF"
       }
     },
     "C21": {
@@ -461,7 +487,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C22": {
@@ -471,7 +498,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C23": {
@@ -482,7 +510,7 @@
       "properties": {
         "Supplier Part": "C19666",
         "Manufacturer Part": "CL10A475KO8NNNC",
-        "Value": "4u7",
+        "Value": "4.7uF",
         "Catalog Device Source": "9d6a8d9b94504b8e8615128aa8b87628"
       }
     },
@@ -494,7 +522,7 @@
       "properties": {
         "Supplier Part": "C23345",
         "Manufacturer Part": "0603WAF220JT5E",
-        "Value": "22R",
+        "Value": "22Ω",
         "Catalog Device Source": "dc350a4449fc446cb76492694e54aa4c"
       }
     },
@@ -505,7 +533,8 @@
       },
       "properties": {
         "Supplier Part": "C25804",
-        "Manufacturer Part": "0603WAF1002T5E"
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Value": "10kΩ"
       }
     },
     "R3": {
@@ -515,7 +544,8 @@
       },
       "properties": {
         "Supplier Part": "C25804",
-        "Manufacturer Part": "0603WAF1002T5E"
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Value": "10kΩ"
       }
     },
     "L1": {
@@ -525,7 +555,8 @@
       },
       "properties": {
         "Supplier Part": "C19330",
-        "Manufacturer Part": "BLM18AG601SN1D"
+        "Manufacturer Part": "BLM18AG601SN1D",
+        "Value": "BLM18AG601SN1D"
       }
     },
     "L2": {
@@ -535,7 +566,8 @@
       },
       "properties": {
         "Supplier Part": "C19330",
-        "Manufacturer Part": "BLM18AG601SN1D"
+        "Manufacturer Part": "BLM18AG601SN1D",
+        "Value": "BLM18AG601SN1D"
       }
     },
     "C24": {
@@ -545,7 +577,8 @@
       },
       "properties": {
         "Supplier Part": "C15850",
-        "Manufacturer Part": "CL21A106KAYNNNE"
+        "Manufacturer Part": "CL21A106KAYNNNE",
+        "Value": "10uF"
       }
     },
     "C25": {
@@ -555,7 +588,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C26": {
@@ -565,7 +599,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C27": {
@@ -575,7 +610,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C28": {
@@ -585,7 +621,8 @@
       },
       "properties": {
         "Supplier Part": "C15849",
-        "Manufacturer Part": "CL10A105KB8NNNC"
+        "Manufacturer Part": "CL10A105KB8NNNC",
+        "Value": "1uF"
       }
     },
     "C29": {
@@ -595,7 +632,8 @@
       },
       "properties": {
         "Supplier Part": "C27694",
-        "Manufacturer Part": "CL10C471JB8NNNC"
+        "Manufacturer Part": "CL10C471JB8NNNC",
+        "Value": "470pF"
       }
     },
     "C30": {
@@ -605,7 +643,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C31": {
@@ -615,7 +654,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "C32": {
@@ -625,7 +665,8 @@
       },
       "properties": {
         "Supplier Part": "C19666",
-        "Manufacturer Part": "CL10A475KO8NNNC"
+        "Manufacturer Part": "CL10A475KO8NNNC",
+        "Value": "4.7uF"
       }
     },
     "C33": {
@@ -635,7 +676,8 @@
       },
       "properties": {
         "Supplier Part": "C14663",
-        "Manufacturer Part": "CC0603KRX7R9BB104"
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Value": "100nF"
       }
     },
     "R4": {
@@ -645,7 +687,8 @@
       },
       "properties": {
         "Supplier Part": "C22864",
-        "Manufacturer Part": "0603WAF1212T5E"
+        "Manufacturer Part": "0603WAF1212T5E",
+        "Value": "12.1kΩ"
       }
     },
     "R5": {
@@ -655,7 +698,8 @@
       },
       "properties": {
         "Supplier Part": "C23162",
-        "Manufacturer Part": "0603WAF4701T5E"
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Value": "4.7kΩ"
       }
     },
     "R6": {
@@ -665,7 +709,8 @@
       },
       "properties": {
         "Supplier Part": "C23162",
-        "Manufacturer Part": "0603WAF4701T5E"
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Value": "4.7kΩ"
       }
     },
     "R7": {
@@ -675,7 +720,8 @@
       },
       "properties": {
         "Supplier Part": "C23162",
-        "Manufacturer Part": "0603WAF4701T5E"
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Value": "4.7kΩ"
       }
     },
     "R8": {
@@ -685,7 +731,8 @@
       },
       "properties": {
         "Supplier Part": "C23162",
-        "Manufacturer Part": "0603WAF4701T5E"
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Value": "4.7kΩ"
       }
     },
     "R9": {
@@ -695,7 +742,8 @@
       },
       "properties": {
         "Supplier Part": "C23162",
-        "Manufacturer Part": "0603WAF4701T5E"
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Value": "4.7kΩ"
       }
     },
     "R10": {
@@ -705,7 +753,8 @@
       },
       "properties": {
         "Supplier Part": "C23162",
-        "Manufacturer Part": "0603WAF4701T5E"
+        "Manufacturer Part": "0603WAF4701T5E",
+        "Value": "4.7kΩ"
       }
     },
     "R11": {
@@ -715,7 +764,8 @@
       },
       "properties": {
         "Supplier Part": "C22843",
-        "Manufacturer Part": "0603WAF1501T5E"
+        "Manufacturer Part": "0603WAF1501T5E",
+        "Value": "1.5kΩ"
       }
     },
     "R12": {
@@ -725,7 +775,8 @@
       },
       "properties": {
         "Supplier Part": "C25804",
-        "Manufacturer Part": "0603WAF1002T5E"
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Value": "10kΩ"
       }
     },
     "R13": {
@@ -735,7 +786,8 @@
       },
       "properties": {
         "Supplier Part": "C23345",
-        "Manufacturer Part": "0603WAF220JT5E"
+        "Manufacturer Part": "0603WAF220JT5E",
+        "Value": "22Ω"
       }
     },
     "R14": {
@@ -745,7 +797,8 @@
       },
       "properties": {
         "Supplier Part": "C23345",
-        "Manufacturer Part": "0603WAF220JT5E"
+        "Manufacturer Part": "0603WAF220JT5E",
+        "Value": "22Ω"
       }
     },
     "R15": {
@@ -755,7 +808,8 @@
       },
       "properties": {
         "Supplier Part": "C23185",
-        "Manufacturer Part": "0603WAF499JT5E"
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Value": "49.9Ω"
       }
     },
     "R16": {
@@ -765,7 +819,8 @@
       },
       "properties": {
         "Supplier Part": "C23185",
-        "Manufacturer Part": "0603WAF499JT5E"
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Value": "49.9Ω"
       }
     },
     "R17": {
@@ -775,7 +830,8 @@
       },
       "properties": {
         "Supplier Part": "C23185",
-        "Manufacturer Part": "0603WAF499JT5E"
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Value": "49.9Ω"
       }
     },
     "R18": {
@@ -785,7 +841,8 @@
       },
       "properties": {
         "Supplier Part": "C23185",
-        "Manufacturer Part": "0603WAF499JT5E"
+        "Manufacturer Part": "0603WAF499JT5E",
+        "Value": "49.9Ω"
       }
     }
   },

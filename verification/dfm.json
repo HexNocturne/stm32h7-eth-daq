@@ -29,8 +29,8 @@
     "copperIslands": 936
   },
   "inputsSha256": {
-    "gerber.zip": "7abdc94aea193fa16d5888ae082fe2f92df511524ff61b8d72b24b2a126d1b1e",
-    "board.356": "ee7af806d278b3b42f4636482f40fafc367c4b08ea4695e1a15b3e318cae7945"
+    "gerber.zip": "75534725ad20b60abda3710d970d7aac66cb4114e881c9166b4a3d1606eae8c4",
+    "board.356": "e84f909297a08f2d8ac7633de4220f806899ae1db7a1268c5b3f48f110f7d044"
   },
   "parserNotes": [
     "<unknown>:11 \"G90\": G90 header statement found after end of header",

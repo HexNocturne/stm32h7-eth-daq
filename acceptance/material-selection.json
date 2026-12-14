@@ -4,7 +4,7 @@
     "manufacturer": "ST(意法半导体)",
     "mpn": "STM32H743ZIT6",
     "boardValue": "STM32H743ZIT6",
-    "boardFootprint": "LQFP-144_20x20mm_P0.5mm",
+    "boardFootprint": "LQFP-144_L20.0-W20.0-P0.50-LS22.0-BL",
     "code": "C114408",
     "references": [
       "U1"
@@ -15,7 +15,7 @@
     "manufacturer": "MICROCHIP(美国微芯)",
     "mpn": "LAN8742A-CZ-TR",
     "boardValue": "LAN8742A-CZ-TR",
-    "boardFootprint": "VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm",
+    "boardFootprint": "QFN-24_L4.0-W4.0-P0.50-TL-EP2.5",
     "code": "C621424",
     "references": [
       "U2"
@@ -26,7 +26,7 @@
     "manufacturer": "HANRUN(汉仁)",
     "mpn": "HR911105A",
     "boardValue": "HR911105A",
-    "boardFootprint": "RJ45_Hanrun_HR911105A_Horizontal",
+    "boardFootprint": "RJ45-TH_HR911105A",
     "code": "C12074",
     "references": [
       "J1"
@@ -36,8 +36,8 @@
     "mount": "throughHole",
     "manufacturer": "XFCN(兴飞)",
     "mpn": "PZ254V-11-02P",
-    "boardValue": "1x02 2.54",
-    "boardFootprint": "PinHeader_1x02_P2.54mm_Vertical",
+    "boardValue": "PZ254V-11-02P",
+    "boardFootprint": "HDR-TH_2P-P2.54-V-M",
     "code": "C492401",
     "references": [
       "J2"
@@ -47,8 +47,8 @@
     "mount": "throughHole",
     "manufacturer": "XFCN(兴飞)",
     "mpn": "PZ254V-11-05P",
-    "boardValue": "1x05 2.54",
-    "boardFootprint": "PinHeader_1x05_P2.54mm_Vertical",
+    "boardValue": "PZ254V-11-05P",
+    "boardFootprint": "HDR-TH_5P-P2.54-V-M",
     "code": "C492404",
     "references": [
       "J3"
@@ -58,8 +58,8 @@
     "mount": "throughHole",
     "manufacturer": "BOURNS",
     "mpn": "3296W-1-201LF",
-    "boardValue": "200R 3296W",
-    "boardFootprint": "Potentiometer_Bourns_3296W_Vertical",
+    "boardValue": "200Ω",
+    "boardFootprint": "RES-ADJ-TH_3296W",
     "code": "C83685",
     "references": [
       "RV1"
@@ -69,8 +69,8 @@
     "mount": "smd",
     "manufacturer": "HELE(台湾加高)",
     "mpn": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃",
-    "boardValue": "50 MHz",
-    "boardFootprint": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+    "boardValue": "50MHz",
+    "boardFootprint": "OSC-SMD_4P-L3.2-W2.5-BL",
     "code": "C160451",
     "references": [
       "Y1"
@@ -80,8 +80,8 @@
     "mount": "smd",
     "manufacturer": "YAGEO(国巨)",
     "mpn": "CC0603KRX7R9BB104",
-    "boardValue": "100n",
-    "boardFootprint": "C_0603_1608Metric",
+    "boardValue": "100nF",
+    "boardFootprint": "C0603",
     "code": "C14663",
     "references": [
       "C1",
@@ -112,8 +112,8 @@
     "mount": "smd",
     "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL10A225KP8NNNC",
-    "boardValue": "2u2",
-    "boardFootprint": "C_0603_1608Metric",
+    "boardValue": "2.2uF",
+    "boardFootprint": "C0603",
     "code": "C1607",
     "references": [
       "C14",
@@ -124,8 +124,8 @@
     "mount": "smd",
     "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL10A105KB8NNNC",
-    "boardValue": "1u",
-    "boardFootprint": "C_0603_1608Metric",
+    "boardValue": "1uF",
+    "boardFootprint": "C0603",
     "code": "C15849",
     "references": [
       "C16",
@@ -137,8 +137,8 @@
     "mount": "smd",
     "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL10A475KO8NNNC",
-    "boardValue": "4u7",
-    "boardFootprint": "C_0603_1608Metric",
+    "boardValue": "4.7uF",
+    "boardFootprint": "C0603",
     "code": "C19666",
     "references": [
       "C19",
@@ -150,8 +150,8 @@
     "mount": "smd",
     "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL21A106KAYNNNE",
-    "boardValue": "10u",
-    "boardFootprint": "C_0805_2012Metric",
+    "boardValue": "10uF",
+    "boardFootprint": "C0805",
     "code": "C15850",
     "references": [
       "C20",
@@ -162,8 +162,8 @@
     "mount": "smd",
     "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0603WAF1002T5E",
-    "boardValue": "10k",
-    "boardFootprint": "R_0603_1608Metric",
+    "boardValue": "10kΩ",
+    "boardFootprint": "R0603",
     "code": "C25804",
     "references": [
       "R2",
@@ -175,8 +175,8 @@
     "mount": "smd",
     "manufacturer": "muRata(村田)",
     "mpn": "BLM18AG601SN1D",
-    "boardValue": "600R @100M",
-    "boardFootprint": "L_0603_1608Metric",
+    "boardValue": "BLM18AG601SN1D",
+    "boardFootprint": "L0603",
     "code": "C19330",
     "references": [
       "L1",
@@ -187,8 +187,8 @@
     "mount": "smd",
     "manufacturer": "SAMSUNG(三星)",
     "mpn": "CL10C471JB8NNNC",
-    "boardValue": "470p",
-    "boardFootprint": "C_0603_1608Metric",
+    "boardValue": "470pF",
+    "boardFootprint": "C0603",
     "code": "C27694",
     "references": [
       "C29"
@@ -198,8 +198,8 @@
     "mount": "smd",
     "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0603WAF1212T5E",
-    "boardValue": "12k1",
-    "boardFootprint": "R_0603_1608Metric",
+    "boardValue": "12.1kΩ",
+    "boardFootprint": "R0603",
     "code": "C22864",
     "references": [
       "R4"
@@ -209,8 +209,8 @@
     "mount": "smd",
     "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0603WAF4701T5E",
-    "boardValue": "4k7",
-    "boardFootprint": "R_0603_1608Metric",
+    "boardValue": "4.7kΩ",
+    "boardFootprint": "R0603",
     "code": "C23162",
     "references": [
       "R5",
@@ -225,8 +225,8 @@
     "mount": "smd",
     "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0603WAF1501T5E",
-    "boardValue": "1k5",
-    "boardFootprint": "R_0603_1608Metric",
+    "boardValue": "1.5kΩ",
+    "boardFootprint": "R0603",
     "code": "C22843",
     "references": [
       "R11"
@@ -236,8 +236,8 @@
     "mount": "smd",
     "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0603WAF220JT5E",
-    "boardValue": "22R",
-    "boardFootprint": "R_0603_1608Metric",
+    "boardValue": "22Ω",
+    "boardFootprint": "R0603",
     "code": "C23345",
     "references": [
       "R1",
@@ -249,8 +249,8 @@
     "mount": "smd",
     "manufacturer": "UNI-ROYAL(厚声)",
     "mpn": "0603WAF499JT5E",
-    "boardValue": "49R9",
-    "boardFootprint": "R_0603_1608Metric",
+    "boardValue": "49.9Ω",
+    "boardFootprint": "R0603",
     "code": "C23185",
     "references": [
       "R15",

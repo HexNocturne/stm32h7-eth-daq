@@ -73,7 +73,24 @@ for name, sha in read("export")["sha256"].items():
 assert read("drc")["totalCount"] == 0 and read("dfm")["status"] == "passed"
 assert read("export")["pinCheck"]["status"] == "passed"
 assert read("groups")["status"] == "passed"
-assert all(w["type"] == "warn" and w["rule"] == "ATTRMATCHCODE" for w in read("erc"))
+assert read("erc") == []
+assert not read("si")["hasLimitViolations"]
+stencil = read("stencil")
+assert stencil["status"] == "passed" and stencil["coverage"] == 0.64
+assert stencil["gerberSha256"] == read("export")["sha256"]["gerber.zip"]
+assert stencil["changedOutsidePadMm2"] == 0
+assert len(stencil["windows"]) == 4
+sim = read("interface")
+assert sim["status"] == "passed" and not sim["issues"]
+assert sim["configSha256"] == digest(root / "acceptance/interface.json")
+assert sim["inputs"] == read("cross-check")["simulation"]
+assert read("cross-check")["release"] == read("export")["sha256"]
+assert sim["ercCount"] == sim["drcCount"] == 0
+assert len(sim["returns"]["transitions"]) == 10
+assert len(sim["timing"]["margin"]["V"]) == 6
+assert all(x["passed"] and x["required"] for x in sim["timing"]["margin"]["V"].values())
+assert not sim["adc"]["violations"] and sim["adc"]["worst"]["maxSourceOhms"] <= 170
+assert all(digest(root / name) == sha for name, sha in read("engineering")["inputs"].items())
 assert read("assembly")["passed"] and read("smt-order")["status"] == "passed"
 for name, sha in read("smt-order")["outputSha256"].items():
     assert digest(root / "assembly" / name) == sha
@@ -115,8 +132,20 @@ for part in catalog:
                 fields["Manufacturer Part"],
             ), ref
             assert part["deviceUuid"] == fields["Catalog Device Source"], ref
+            assert fields["Manufacturer"] == part["manufacturer"]
+            assert fields["Project Land Pattern"] == part["localLandPattern"]
+            assert fields["FootprintName"] == part["footprint"]
+            assert fields["Value"] == fields["Name"] == fields["DeviceName"]
+            assert models["placements"][ref]["code"] == part["code"]
 assert set(parts) == set(pcb)
+assert parts["U1"] == ("C114408", "STM32H743ZIT6")
+assert models["nativeIpcPadChecks"] == 303
 hand = csv_rows("separate-process.csv")
+through = csv_rows("through-hole.csv")
+assert len(through) == len(hand) == 4
+assert {r["位号"]: (r["C 编号"], r["型号"]) for r in through} == {
+    r["Designator"]: parts[r["Designator"]] for r in hand
+}
 for line in hand:
     assert parts[line["Designator"]] == (line["嘉立创元件编号"], line["MPN"])
 smt = set()
@@ -154,10 +183,10 @@ assert b"/api/sample" in binary
 print("PASS release, vector table, firmware page and pin mapping", mapping)
 # DC source resistance is largest at the travel midpoint. This is a nominal RC model.
 assert (
-    sch["R1"]["props"]["Value"] == "22R"
-    and sch["RV1"]["props"]["Value"] == "200R 3296W"
+    sch["R1"]["props"]["Value"] == "22Ω"
+    and sch["RV1"]["props"]["Value"] == "200Ω"
 )
-assert sch["C23"]["props"]["Value"] == "4u7"
+assert sch["C23"]["props"]["Value"] == "4.7uF"
 tau = (22 + 200 / 4) * 4.7e-6
 print(
     f"Midpoint tau {tau * 1e6:.0f} us, fc {1 / (2 * math.pi * tau):.1f} Hz, ideal 0.5 LSB step settling {math.log(131072) * tau * 1e3:.2f} ms"

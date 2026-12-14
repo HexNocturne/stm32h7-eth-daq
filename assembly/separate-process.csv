@@ -1,5 +1,5 @@
 ﻿Designator,Mount,MPN,嘉立创元件编号,Footprint,Notes
-J1,throughHole,HR911105A,C12074,RJ45_Hanrun_HR911105A_Horizontal,
-J2,throughHole,PZ254V-11-02P,C492401,PinHeader_1x02_P2.54mm_Vertical,
-J3,throughHole,PZ254V-11-05P,C492404,PinHeader_1x05_P2.54mm_Vertical,
-RV1,throughHole,3296W-1-201LF,C83685,Potentiometer_Bourns_3296W_Vertical,
+J1,throughHole,HR911105A,C12074,RJ45-TH_HR911105A,
+J2,throughHole,PZ254V-11-02P,C492401,HDR-TH_2P-P2.54-V-M,
+J3,throughHole,PZ254V-11-05P,C492404,HDR-TH_5P-P2.54-V-M,
+RV1,throughHole,3296W-1-201LF,C83685,RES-ADJ-TH_3296W,

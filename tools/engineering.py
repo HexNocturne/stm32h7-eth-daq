@@ -388,13 +388,13 @@ def main():
             x["props"]["Designator"]: x for x in read(v / file)["components"].values()
         }
         for ref, (name, value, pins) in {
-            "R1": ("seriesOhms", {"1k": 1000, "22R": 22}, ["WIPER", "ADC_IN"]),
+            "R1": ("seriesOhms", {"1k": 1000, "22Ω": 22}, ["WIPER", "ADC_IN"]),
             "RV1": (
                 "potOhms",
-                {"10k 3296W": 10000, "200R 3296W": 200},
+                {"10k 3296W": 10000, "200Ω": 200},
                 ["GND", "WIPER", "VDDA"],
             ),
-            "C23": ("capNF", {"100n": 100, "4u7": 4700}, ["ADC_IN", "GND"]),
+            "C23": ("capNF", {"100n": 100, "4.7uF": 4700}, ["ADC_IN", "GND"]),
         }.items():
             part = parts[ref]
             assert value[part["props"]["Value"]] == c[name], ref
@@ -402,7 +402,7 @@ def main():
                 part["pinInfoMap"][str(i + 1)]["net"] for i in range(len(pins))
             ] == pins, ref
         for ref in ("R13", "R14"):
-            assert parts[ref]["props"]["Value"] == "22R"
+            assert parts[ref]["props"]["Value"] == "22Ω"
     nets = groups["nets"]
     pads = {}
     drills = []

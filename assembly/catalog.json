@@ -1,6 +1,6 @@
 {
   "source": "LCEDA Pro 4.1.128 / lib_Device",
-  "stockAndPlacementEligibility": "not verified",
+  "stockAndPlacementEligibility": "Snapshot 2026-12-14 Asia/Shanghai. Recheck order eligibility and stock. U1 on hold.",
   "items": [
     {
       "references": [
@@ -12,7 +12,15 @@
       "deviceUuid": "b135b21d32144291bccfb59876e9bb3d",
       "footprint": "LQFP-144_L20.0-W20.0-P0.50-LS22.0-BL",
       "modelUuid": "4b55735481674d0c808bacd550892b80",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "LQFP-144_20x20mm_P0.5mm",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:18.076Z",
+        "retail": "0",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "0"
+      },
+      "supplierFootprint": "LQFP-144(20x20)"
     },
     {
       "references": [
@@ -24,7 +32,15 @@
       "deviceUuid": "602238035b9742e9b55cfddcce9047cf",
       "footprint": "QFN-24_L4.0-W4.0-P0.50-TL-EP2.5",
       "modelUuid": "0429c42c88eb4575a2d4a5142e6e6327",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "VQFN-24-1EP_4x4mm_P0.5mm_EP2.5x2.5mm",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.672Z",
+        "retail": "8231",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "8231"
+      },
+      "supplierFootprint": "QFN-24-EP(4x4)"
     },
     {
       "references": [
@@ -36,7 +52,15 @@
       "deviceUuid": "2e885c0ce7204691b1040f25216c14e0",
       "footprint": "RJ45-TH_HR911105A",
       "modelUuid": "269ece015cf14129b359f9a66aa2dc0d",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "RJ45_Hanrun_HR911105A_Horizontal",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.792Z",
+        "retail": "60913",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "111188"
+      },
+      "supplierFootprint": "插件"
     },
     {
       "references": [
@@ -46,9 +70,17 @@
       "mpn": "PZ254V-11-02P",
       "manufacturer": "XFCN(兴飞)",
       "deviceUuid": "99b1039acd624894acb0c01cac9f07f5",
-      "footprint": "插件,P=2.54mm",
+      "footprint": "HDR-TH_2P-P2.54-V-M",
       "modelUuid": "e35305ec3aa84b66b849f914b715e73f",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "PinHeader_1x02_P2.54mm_Vertical",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.787Z",
+        "retail": "338800",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "348423"
+      },
+      "supplierFootprint": "插件,P=2.54mm"
     },
     {
       "references": [
@@ -60,7 +92,15 @@
       "deviceUuid": "a39f9c9126e24625a6e7edb3fdff00c6",
       "footprint": "HDR-TH_5P-P2.54-V-M",
       "modelUuid": "47d466e4a34f4fc5bc626cf773a24dd5",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "PinHeader_1x05_P2.54mm_Vertical",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.896Z",
+        "retail": "168580",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "176922"
+      },
+      "supplierFootprint": "插件,P=2.54mm"
     },
     {
       "references": [
@@ -72,7 +112,15 @@
       "deviceUuid": "3ad56805126e4fe1ab87d3a3d4888a54",
       "footprint": "RES-ADJ-TH_3296W",
       "modelUuid": "3664f7b541aa4725a8b6d3b7a961f078",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "Potentiometer_Bourns_3296W_Vertical",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:41.177Z",
+        "retail": "695",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "695"
+      },
+      "supplierFootprint": "SIP-3P,9.5x4.8mm"
     },
     {
       "references": [
@@ -84,7 +132,15 @@
       "deviceUuid": "d84dc88559bb4003b1dc95dd10008786",
       "footprint": "OSC-SMD_4P-L3.2-W2.5-BL",
       "modelUuid": "ae22b8d143894765bc8100c37cb6356f",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:41.043Z",
+        "retail": "470",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "618"
+      },
+      "supplierFootprint": "SMD3225-4P"
     },
     {
       "references": [
@@ -115,9 +171,17 @@
       "mpn": "CC0603KRX7R9BB104",
       "manufacturer": "YAGEO(国巨)",
       "deviceUuid": "96b39256cc3f4d80bd3b503deb4f3328",
-      "footprint": "0603",
+      "footprint": "C0603",
       "modelUuid": "ac125912035d415993ca9572d50418b1",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "C_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:51:36.327Z",
+        "retail": "263300",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "36798499"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -130,7 +194,15 @@
       "deviceUuid": "c65936edd6734de99a636a2af666aaf4",
       "footprint": "C0603",
       "modelUuid": "ac125912035d415993ca9572d50418b1",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "C_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:41.291Z",
+        "retail": "189600",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "202874"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -144,7 +216,15 @@
       "deviceUuid": "f4744ff7405a46a48e360c2c6fadeca3",
       "footprint": "C0603",
       "modelUuid": "ac125912035d415993ca9572d50418b1",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "C_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:41.510Z",
+        "retail": "2605800",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "14899661"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -156,9 +236,17 @@
       "mpn": "CL10A475KO8NNNC",
       "manufacturer": "SAMSUNG(三星)",
       "deviceUuid": "9d6a8d9b94504b8e8615128aa8b87628",
-      "footprint": "0603",
+      "footprint": "C0603",
       "modelUuid": "ac125912035d415993ca9572d50418b1",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "C_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:45:20.311Z",
+        "retail": "905520",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "3673021"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -169,9 +257,17 @@
       "mpn": "CL21A106KAYNNNE",
       "manufacturer": "SAMSUNG(三星)",
       "deviceUuid": "8c1f4a9e9d204b148b36ce719c891bd1",
-      "footprint": "0805",
+      "footprint": "C0805",
       "modelUuid": "1ba041120af144c991958decab20d241",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "C_0805_2012Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:45:20.235Z",
+        "retail": "1613160",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "8824185"
+      },
+      "supplierFootprint": "0805"
     },
     {
       "references": [
@@ -185,7 +281,15 @@
       "deviceUuid": "b948db94476e4027ac8953235755ec96",
       "footprint": "R0603",
       "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "R_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:51:13.289Z",
+        "retail": "5205200",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "45079927"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -198,7 +302,15 @@
       "deviceUuid": "9f5e19334fd64fd79ea5377a24f5bcdd",
       "footprint": "L0603",
       "modelUuid": "2bc5ec593d464d6ba9807aec0b5673c2",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "L_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:39.708Z",
+        "retail": "199700",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "230714"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -210,7 +322,15 @@
       "deviceUuid": "e35688f5d6004967b6c365f23e7ca2c1",
       "footprint": "C0603",
       "modelUuid": "ac125912035d415993ca9572d50418b1",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "C_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.018Z",
+        "retail": "0",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "5137"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -222,7 +342,15 @@
       "deviceUuid": "ffd2f9f7820947a1bc8dfa87d8d99df1",
       "footprint": "R0603",
       "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
-      "smtClass": "Extended Part"
+      "smtClass": "Extended Part",
+      "localLandPattern": "R_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.340Z",
+        "retail": "73400",
+        "domesticClass": "SMT扩展库",
+        "domesticSMT": "120292"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -239,7 +367,15 @@
       "deviceUuid": "0f0661658cdd4f45888ea39caf7e9650",
       "footprint": "R0603",
       "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "R_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:01.978Z",
+        "retail": "5453700",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "18456725"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -251,7 +387,15 @@
       "deviceUuid": "ae1fd0474a7d4c19b0f0085334471738",
       "footprint": "R0603",
       "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "R_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.359Z",
+        "retail": "1402300",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "2830455"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -265,7 +409,15 @@
       "deviceUuid": "dc350a4449fc446cb76492694e54aa4c",
       "footprint": "R0603",
       "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "R_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:54:29.264Z",
+        "retail": "2235000",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "5835780"
+      },
+      "supplierFootprint": "0603"
     },
     {
       "references": [
@@ -280,7 +432,15 @@
       "deviceUuid": "97c0dcd81ffe4c4ea4d81fe5ab7bcee8",
       "footprint": "R0603",
       "modelUuid": "fc143cca1e79419f9cd78b61e9279f08",
-      "smtClass": "Basic Part"
+      "smtClass": "Basic Part",
+      "localLandPattern": "R_0603_1608Metric",
+      "snapshot": {
+        "utc": "2026-12-14T03:53:40.491Z",
+        "retail": "563100",
+        "domesticClass": "SMT基础库",
+        "domesticSMT": "1475702"
+      },
+      "supplierFootprint": "0603"
     }
   ]
 }

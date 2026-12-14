@@ -1,0 +1,27 @@
+{
+  "baseline": "4dfaa2c61eedb0bb61af9c30ced1156ca017be52",
+  "release": {
+    "gerber.zip": "75534725ad20b60abda3710d970d7aac66cb4114e881c9166b4a3d1606eae8c4",
+    "board.356": "e84f909297a08f2d8ac7633de4220f806899ae1db7a1268c5b3f48f110f7d044",
+    "pcb-netlist.json": "4d6170171fd4a340fd191b06e7ef755905f0936febf873ffdb2eaac648dc5f5a",
+    "schematic-netlist.json": "57a386a1b8e890cfbaa0a42b1bc7592558a96964464bc2de63a3fb45a13b54d1"
+  },
+  "simulation": {
+    "board.356": "108c928cedf3012cd272258b990ed407a6acb6d365a523b7360486f55766f117",
+    "board.zip": "40f5696c9c41759abf66b01b04e17afaa84f8ab8faecaacf2c5043fc7526911f",
+    "pcb-netlist.json": "0d5e047594d2413978027993b238dbb3cac2b705dfc6ebbd16b67781d911e486",
+    "pcb.json": "250a19dccd7b0e1d0857b1013b343b278ccf9cf362b3309c331aa5590d1e6846",
+    "schematic-netlist.json": "9d77dd9a114d6074a4e233a7eae00c3a4f8f9479ec5eb47fb87dbdfe60e15264"
+  },
+  "assembly": {
+    "board.356": "eb9fd4d939db2d18b0922f262ed4af9f5dec9e6e15973263116ca155ef54471a",
+    "gerber.zip": "d5433dcb1feec224b26319cbdd5201d403650137dd8c22505f58b935156e2578"
+  },
+  "matches": [
+    "schematic and PCB netlists excluding session projectId",
+    "six copper layers, solder mask, paste, silk, outline, drills and IPC records across all three exports",
+    "unchanged BOM and CPL excluding standardized footprint names",
+    "unchanged catalog device, manufacturer, MPN, C number and instance ID at every reference",
+    "unchanged RMII, ADC, differential and return results"
+  ]
+}

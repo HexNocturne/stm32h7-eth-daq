@@ -1,0 +1,2704 @@
+{
+  "target": {
+    "pcbUuid": "9c28dc261c8d4d39",
+    "pcbName": "EtherDAQ",
+    "projectUuid": "ed387ab69678ce02529106a4cc26d7a1f199bc7e62928dbf4f7e7809a5d459f7",
+    "boardUuid": "525b9e86358a6e2f",
+    "boardName": "EtherDAQ",
+    "schematicUuid": "c3595c3dff3a0808",
+    "schematicName": "Control",
+    "pages": [
+      {
+        "uuid": "f0be89a04546655b",
+        "name": "Control"
+      }
+    ]
+  },
+  "inputs": {
+    "board.356": "108c928cedf3012cd272258b990ed407a6acb6d365a523b7360486f55766f117",
+    "board.zip": "40f5696c9c41759abf66b01b04e17afaa84f8ab8faecaacf2c5043fc7526911f",
+    "pcb-netlist.json": "0d5e047594d2413978027993b238dbb3cac2b705dfc6ebbd16b67781d911e486",
+    "pcb.json": "250a19dccd7b0e1d0857b1013b343b278ccf9cf362b3309c331aa5590d1e6846",
+    "schematic-netlist.json": "9d77dd9a114d6074a4e233a7eae00c3a4f8f9479ec5eb47fb87dbdfe60e15264"
+  },
+  "drcCount": 0,
+  "ercCount": 0,
+  "procurementWarnings": [],
+  "routeSummary": {
+    "TX_N": {
+      "pins": [
+        "J1.2",
+        "R15.1",
+        "U2.20"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 16.472785,
+      "vias": []
+    },
+    "TX_P": {
+      "pins": [
+        "J1.1",
+        "R16.1",
+        "U2.21"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 16.472788,
+      "vias": []
+    },
+    "RX_N": {
+      "pins": [
+        "J1.6",
+        "R17.1",
+        "U2.22"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 17.894397,
+      "vias": []
+    },
+    "RX_P": {
+      "pins": [
+        "J1.3",
+        "R18.1",
+        "U2.23"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 17.886044,
+      "vias": []
+    },
+    "TXD0": {
+      "pins": [
+        "U1.73",
+        "U2.17"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "lengthMm": 30.304154,
+      "vias": [
+        [
+          30.92033948,
+          28.68898504
+        ],
+        [
+          44.431600239999995,
+          37.3180991
+        ]
+      ]
+    },
+    "TXD1": {
+      "pins": [
+        "U1.74",
+        "U2.18"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "lengthMm": 27.572056,
+      "vias": [
+        [
+          32.158355799999995,
+          28.176382559999997
+        ],
+        [
+          43.41239984,
+          47.2502992
+        ]
+      ]
+    },
+    "TXEN": {
+      "pins": [
+        "U1.70",
+        "U2.16"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "lengthMm": 30.800709,
+      "vias": [
+        [
+          30.694106759999997,
+          27.366996320000002
+        ],
+        [
+          40.555799,
+          31.88999972
+        ]
+      ]
+    },
+    "RXD0": {
+      "pins": [
+        "R9.1",
+        "U1.44",
+        "U2.8"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 17.986269,
+      "vias": []
+    },
+    "RXD1": {
+      "pins": [
+        "R8.1",
+        "U1.45",
+        "U2.7"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "lengthMm": 21.125473,
+      "vias": [
+        [
+          38.00009926,
+          34.188001220000004
+        ],
+        [
+          35.75789902,
+          31.91960088
+        ]
+      ]
+    },
+    "CRS_DV": {
+      "pins": [
+        "R10.1",
+        "U1.43",
+        "U2.11"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 15.727159,
+      "vias": []
+    },
+    "REF_P": {
+      "pins": [
+        "R14.2",
+        "U2.5"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "lengthMm": 12.154765,
+      "vias": [
+        [
+          27.4289012,
+          33.46029883999999
+        ],
+        [
+          36.705400299999994,
+          30.763499559999996
+        ]
+      ]
+    },
+    "REF_M": {
+      "pins": [
+        "R13.2",
+        "U1.35"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 10.969602,
+      "vias": []
+    },
+    "XO": {
+      "pins": [
+        "R13.1",
+        "R14.1",
+        "Y1.3"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 4.346999,
+      "vias": []
+    },
+    "MDC": {
+      "pins": [
+        "U1.27",
+        "U2.13"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 26.726225,
+      "vias": []
+    },
+    "MDIO": {
+      "pins": [
+        "R11.1",
+        "U1.36",
+        "U2.12"
+      ],
+      "layers": [
+        1,
+        2
+      ],
+      "lengthMm": 20.187896,
+      "vias": [
+        [
+          27.2374995,
+          42.87570038
+        ],
+        [
+          23.33749968,
+          46.7757002
+        ]
+      ]
+    },
+    "ADC_IN": {
+      "pins": [
+        "C23.1",
+        "R1.2",
+        "U1.26"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 9.719562,
+      "vias": []
+    },
+    "WIPER": {
+      "pins": [
+        "R1.1",
+        "RV1.2"
+      ],
+      "layers": [
+        1
+      ],
+      "lengthMm": 6.407887,
+      "vias": []
+    }
+  },
+  "groups": [
+    {
+      "name": "MDI_TX",
+      "nets": [
+        "TX_N",
+        "TX_P"
+      ],
+      "maxSpreadMm": 0.5,
+      "spreadMm": 3e-06
+    },
+    {
+      "name": "MDI_RX",
+      "nets": [
+        "RX_N",
+        "RX_P"
+      ],
+      "maxSpreadMm": 0.5,
+      "spreadMm": 0.008353
+    },
+    {
+      "name": "RMII_TX",
+      "nets": [
+        "TXD0",
+        "TXD1",
+        "TXEN"
+      ],
+      "maxSpreadMm": 10,
+      "spreadMm": 3.228653
+    },
+    {
+      "name": "RMII_RX",
+      "nets": [
+        "RXD0",
+        "RXD1",
+        "CRS_DV"
+      ],
+      "maxSpreadMm": 10,
+      "spreadMm": 5.398314
+    },
+    {
+      "name": "REF",
+      "nets": [
+        "REF_P",
+        "REF_M"
+      ],
+      "maxSpreadMm": 4,
+      "spreadMm": 1.185163
+    }
+  ],
+  "dfm": "passed",
+  "verifiedVias": 150,
+  "assumptions": {
+    "timing": "Unique XY paths and through vias, independent early/late common-clock extremes. No packages or asynchronous edges.",
+    "differential": "Two quasi-static cuts at fixed pitch and isolated traces. No 3D launch, bends or full-length reference certification.",
+    "returns": "Nearest equal-bore plated return contacting both references. Direct copper ray, external inductance and lossless symmetric T, no spreading or parallel path model.",
+    "adc": "Ratiometric divider and RC, two-capacitor tracking with recurring full-scale mismatch. White SNR proxy excludes coherent averaging gain. Do not add quantization and kT/C to the SNR proxy."
+  },
+  "config": {
+    "targetBoard": {
+      "pcbUuid": "9c28dc261c8d4d39"
+    },
+    "routes": {
+      "layers": 6,
+      "nets": {
+        "TX_N": {
+          "pins": [
+            "U2.20",
+            "J1.2",
+            "R15.1"
+          ],
+          "maxMm": 20,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        },
+        "TX_P": {
+          "pins": [
+            "U2.21",
+            "J1.1",
+            "R16.1"
+          ],
+          "maxMm": 20,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        },
+        "RX_N": {
+          "pins": [
+            "U2.22",
+            "J1.6",
+            "R17.1"
+          ],
+          "maxMm": 20,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        },
+        "RX_P": {
+          "pins": [
+            "U2.23",
+            "J1.3",
+            "R18.1"
+          ],
+          "maxMm": 20,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        },
+        "TXD0": {
+          "pins": [
+            "U1.73",
+            "U2.17"
+          ],
+          "maxMm": 40,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "TXD1": {
+          "pins": [
+            "U1.74",
+            "U2.18"
+          ],
+          "maxMm": 40,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "TXEN": {
+          "pins": [
+            "U1.70",
+            "U2.16"
+          ],
+          "maxMm": 40,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "RXD0": {
+          "pins": [
+            "U1.44",
+            "U2.8",
+            "R9.1"
+          ],
+          "maxMm": 35,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "RXD1": {
+          "pins": [
+            "U1.45",
+            "U2.7",
+            "R8.1"
+          ],
+          "maxMm": 35,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "CRS_DV": {
+          "pins": [
+            "U1.43",
+            "U2.11",
+            "R10.1"
+          ],
+          "maxMm": 35,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "REF_P": {
+          "pins": [
+            "U2.5",
+            "R14.2"
+          ],
+          "maxMm": 18,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "REF_M": {
+          "pins": [
+            "U1.35",
+            "R13.2"
+          ],
+          "maxMm": 18,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "XO": {
+          "pins": [
+            "Y1.3",
+            "R13.1",
+            "R14.1"
+          ],
+          "maxMm": 6,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        },
+        "MDC": {
+          "pins": [
+            "U1.27",
+            "U2.13"
+          ],
+          "maxMm": 40,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "MDIO": {
+          "pins": [
+            "U1.36",
+            "U2.12",
+            "R11.1"
+          ],
+          "maxMm": 40,
+          "maxVias": 2,
+          "layers": [
+            1,
+            2
+          ]
+        },
+        "ADC_IN": {
+          "pins": [
+            "U1.26",
+            "C23.1",
+            "R1.2"
+          ],
+          "maxMm": 15,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        },
+        "WIPER": {
+          "pins": [
+            "RV1.2",
+            "R1.1"
+          ],
+          "maxMm": 15,
+          "maxVias": 0,
+          "layers": [
+            1
+          ]
+        }
+      },
+      "groups": [
+        {
+          "name": "MDI_TX",
+          "nets": [
+            "TX_N",
+            "TX_P"
+          ],
+          "maxSpreadMm": 0.5
+        },
+        {
+          "name": "MDI_RX",
+          "nets": [
+            "RX_N",
+            "RX_P"
+          ],
+          "maxSpreadMm": 0.5
+        },
+        {
+          "name": "RMII_TX",
+          "nets": [
+            "TXD0",
+            "TXD1",
+            "TXEN"
+          ],
+          "maxSpreadMm": 10
+        },
+        {
+          "name": "RMII_RX",
+          "nets": [
+            "RXD0",
+            "RXD1",
+            "CRS_DV"
+          ],
+          "maxSpreadMm": 10
+        },
+        {
+          "name": "REF",
+          "nets": [
+            "REF_P",
+            "REF_M"
+          ],
+          "maxSpreadMm": 4
+        }
+      ]
+    },
+    "parts": {
+      "C23": {
+        "mpn": "CL10A475KO8NNNC",
+        "value": "4.7uF",
+        "pins": {
+          "1": "ADC_IN",
+          "2": "GND"
+        },
+        "model": {
+          "capNF": 4700
+        }
+      },
+      "J1": {
+        "mpn": "HR911105A",
+        "value": "HR911105A",
+        "pins": {
+          "1": "TX_P",
+          "2": "TX_N",
+          "3": "RX_P",
+          "6": "RX_N"
+        }
+      },
+      "R1": {
+        "mpn": "0603WAF220JT5E",
+        "value": "22Ω",
+        "pins": {
+          "1": "WIPER",
+          "2": "ADC_IN"
+        },
+        "model": {
+          "seriesOhms": 22
+        }
+      },
+      "R10": {
+        "mpn": "0603WAF4701T5E",
+        "value": "4.7kΩ",
+        "pins": {
+          "1": "CRS_DV"
+        }
+      },
+      "R11": {
+        "mpn": "0603WAF1501T5E",
+        "value": "1.5kΩ",
+        "pins": {
+          "1": "MDIO"
+        }
+      },
+      "R13": {
+        "mpn": "0603WAF220JT5E",
+        "value": "22Ω",
+        "pins": {
+          "1": "XO",
+          "2": "REF_M"
+        }
+      },
+      "R14": {
+        "mpn": "0603WAF220JT5E",
+        "value": "22Ω",
+        "pins": {
+          "1": "XO",
+          "2": "REF_P"
+        }
+      },
+      "R15": {
+        "mpn": "0603WAF499JT5E",
+        "value": "49.9Ω",
+        "pins": {
+          "1": "TX_N"
+        }
+      },
+      "R16": {
+        "mpn": "0603WAF499JT5E",
+        "value": "49.9Ω",
+        "pins": {
+          "1": "TX_P"
+        }
+      },
+      "R17": {
+        "mpn": "0603WAF499JT5E",
+        "value": "49.9Ω",
+        "pins": {
+          "1": "RX_N"
+        }
+      },
+      "R18": {
+        "mpn": "0603WAF499JT5E",
+        "value": "49.9Ω",
+        "pins": {
+          "1": "RX_P"
+        }
+      },
+      "R8": {
+        "mpn": "0603WAF4701T5E",
+        "value": "4.7kΩ",
+        "pins": {
+          "1": "RXD1"
+        }
+      },
+      "R9": {
+        "mpn": "0603WAF4701T5E",
+        "value": "4.7kΩ",
+        "pins": {
+          "1": "RXD0"
+        }
+      },
+      "RV1": {
+        "mpn": "3296W-1-201LF",
+        "value": "200Ω",
+        "pins": {
+          "1": "GND",
+          "2": "WIPER",
+          "3": "VDDA"
+        },
+        "model": {
+          "potOhms": 200
+        }
+      },
+      "U1": {
+        "mpn": "STM32H743ZIT6",
+        "value": "STM32H743ZIT6",
+        "pins": {
+          "26": "ADC_IN",
+          "27": "MDC",
+          "31": "GND",
+          "32": "VDDA",
+          "35": "REF_M",
+          "36": "MDIO",
+          "43": "CRS_DV",
+          "44": "RXD0",
+          "45": "RXD1",
+          "70": "TXEN",
+          "73": "TXD0",
+          "74": "TXD1"
+        }
+      },
+      "U2": {
+        "mpn": "LAN8742A-CZ-TR",
+        "value": "LAN8742A-CZ-TR",
+        "pins": {
+          "5": "REF_P",
+          "7": "RXD1",
+          "8": "RXD0",
+          "11": "CRS_DV",
+          "12": "MDIO",
+          "13": "MDC",
+          "16": "TXEN",
+          "17": "TXD0",
+          "18": "TXD1",
+          "20": "TX_N",
+          "21": "TX_P",
+          "22": "RX_N",
+          "23": "RX_P",
+          "25": "GND"
+        }
+      },
+      "Y1": {
+        "mpn": "HSO321S 50MHZ 3.3V 50PPM -40~+85℃",
+        "value": "50MHz",
+        "pins": {
+          "3": "XO"
+        }
+      }
+    },
+    "timing": {
+      "model": "common-clock",
+      "frequencyMHz": 50,
+      "oscillatorPpm": 50,
+      "psPerMm": [
+        5.5,
+        7.0
+      ],
+      "viaPs": [
+        9,
+        14
+      ],
+      "uncertaintyNs": 0.5,
+      "clocks": {
+        "REF_M": [
+          [
+            "XO",
+            "Y1.3",
+            "R13.1"
+          ],
+          [
+            "REF_M",
+            "R13.2",
+            "U1.35"
+          ]
+        ],
+        "REF_P": [
+          [
+            "XO",
+            "Y1.3",
+            "R14.1"
+          ],
+          [
+            "REF_P",
+            "R14.2",
+            "U2.5"
+          ]
+        ]
+      },
+      "paths": {
+        "TXD0": {
+          "pins": [
+            "U1.73",
+            "U2.17"
+          ],
+          "launchClock": "REF_M",
+          "captureClock": "REF_P",
+          "launch": "tx",
+          "capture": "phyIn"
+        },
+        "TXD1": {
+          "pins": [
+            "U1.74",
+            "U2.18"
+          ],
+          "launchClock": "REF_M",
+          "captureClock": "REF_P",
+          "launch": "tx",
+          "capture": "phyIn"
+        },
+        "TXEN": {
+          "pins": [
+            "U1.70",
+            "U2.16"
+          ],
+          "launchClock": "REF_M",
+          "captureClock": "REF_P",
+          "launch": "enable",
+          "capture": "phyIn"
+        },
+        "RXD0": {
+          "pins": [
+            "U2.8",
+            "U1.44"
+          ],
+          "launchClock": "REF_P",
+          "captureClock": "REF_M",
+          "launch": "phyOut",
+          "capture": "rx"
+        },
+        "RXD1": {
+          "pins": [
+            "U2.7",
+            "U1.45"
+          ],
+          "launchClock": "REF_P",
+          "captureClock": "REF_M",
+          "launch": "phyOut",
+          "capture": "rx"
+        },
+        "CRS_DV": {
+          "pins": [
+            "U2.11",
+            "U1.43"
+          ],
+          "launchClock": "REF_P",
+          "captureClock": "REF_M",
+          "launch": "phyOut",
+          "capture": "crs"
+        }
+      },
+      "scenarios": {
+        "V": {
+          "required": true,
+          "launchNs": {
+            "tx": [
+              8,
+              11
+            ],
+            "enable": [
+              7,
+              9.5
+            ],
+            "phyOut": [
+              3,
+              15
+            ]
+          },
+          "setupHoldNs": {
+            "rx": [
+              2,
+              2
+            ],
+            "crs": [
+              1.5,
+              1.5
+            ],
+            "phyIn": [
+              4,
+              1.5
+            ]
+          }
+        },
+        "Y": {
+          "required": false,
+          "launchNs": {
+            "tx": [
+              7,
+              11.5
+            ],
+            "enable": [
+              4,
+              7
+            ],
+            "phyOut": [
+              3,
+              15
+            ]
+          },
+          "setupHoldNs": {
+            "rx": [
+              2,
+              3
+            ],
+            "crs": [
+              2.5,
+              2
+            ],
+            "phyIn": [
+              4,
+              1.5
+            ]
+          }
+        }
+      },
+      "limits": {
+        "minSetupNs": 0,
+        "minHoldNs": 0
+      },
+      "assumptions": [
+        "ST DS12110 Rev 11 tables 105 and 204, LAN8742A table 5-13. REF_CLK In.",
+        "Confirm silicon V, REV_ID 0x2003 before release. Y is diagnostic. PHY load assumption 10-25 pF. CRS_DV synchronous portion only."
+      ]
+    },
+    "differential": {
+      "model": "surface-pair",
+      "pairs": {
+        "TX": [
+          "TX_P",
+          "TX_N"
+        ],
+        "RX": [
+          "RX_P",
+          "RX_N"
+        ]
+      },
+      "layer": 1,
+      "referenceLayer": 15,
+      "referenceNet": "GND",
+      "mesh": [
+        14,
+        26
+      ],
+      "minimumRelativeMargin": 0.01,
+      "meshMultiplier": 2,
+      "corners": {
+        "nominal": {
+          "required": true,
+          "widthDeltaMm": 0,
+          "heightDeltaMm": 0,
+          "dkDelta": 0
+        },
+        "tight": {
+          "required": true,
+          "widthDeltaMm": 0.005,
+          "heightDeltaMm": -0.005,
+          "dkDelta": 0.1
+        },
+        "loose": {
+          "required": true,
+          "widthDeltaMm": -0.005,
+          "heightDeltaMm": 0.005,
+          "dkDelta": -0.1
+        },
+        "stressLow": {
+          "required": false,
+          "widthDeltaMm": 0.01,
+          "heightDeltaMm": -0.0125,
+          "dkDelta": 0.2
+        },
+        "stressHigh": {
+          "required": false,
+          "widthDeltaMm": -0.01,
+          "heightDeltaMm": 0.0125,
+          "dkDelta": -0.2
+        }
+      },
+      "limits": {
+        "minOhm": 90,
+        "maxOhm": 110
+      },
+      "assumptions": [
+        "Confirm order stackup and 100 ohm +/-10% with manufacturer. Stress corners are exploratory."
+      ]
+    },
+    "returns": {
+      "model": "parallel-vias",
+      "nets": [
+        "TXD0",
+        "TXD1",
+        "TXEN",
+        "RXD0",
+        "RXD1",
+        "CRS_DV",
+        "REF_P",
+        "REF_M"
+      ],
+      "referenceNet": "GND",
+      "referenceLayers": [
+        15,
+        18
+      ],
+      "signalRadiusMm": 0.58,
+      "returnRadiusMm": 0.18,
+      "portOhms": 50,
+      "capPf": [
+        0.3,
+        0.8
+      ],
+      "frequencyMHz": [
+        50,
+        350,
+        1000
+      ],
+      "edgeNs": 1,
+      "currentMA": 20,
+      "limits": {
+        "maxDistanceMm": 1.6,
+        "maxGapMm": 0
+      },
+      "assumptions": [
+        "Peak current and rise time are test conditions. Both references must connect through plated stitching."
+      ]
+    },
+    "adc": {
+      "clockMHz": 16,
+      "sampleCycles": 810.5,
+      "conversionCycles": 8.5,
+      "samples": 50,
+      "rate": 1000,
+      "vref": 3.3,
+      "refTolerance": 0.01,
+      "sampleCapPf": 4,
+      "temperatureC": 25,
+      "switchOhms": 2000,
+      "snrDB": 77,
+      "leakNA": 100,
+      "model": "ratiometric-divider",
+      "bits": 16,
+      "input": "U1.26",
+      "reference": "U1.32",
+      "ground": "U1.31",
+      "divider": [
+        "RV1.1",
+        "RV1.2",
+        "RV1.3"
+      ],
+      "series": [
+        "R1.1",
+        "R1.2"
+      ],
+      "shunt": [
+        "C23.1",
+        "C23.2"
+      ],
+      "wipers": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1
+      ],
+      "corners": {
+        "typ": {
+          "potFactor": 1,
+          "seriesFactor": 1,
+          "capFactor": 1,
+          "contactOhms": 0
+        },
+        "fast": {
+          "potFactor": 0.9,
+          "seriesFactor": 0.95,
+          "capFactor": 0.3,
+          "contactOhms": 0
+        },
+        "slow": {
+          "potFactor": 1.1,
+          "seriesFactor": 1.05,
+          "capFactor": 1.1,
+          "contactOhms": 5
+        },
+        "weak": {
+          "potFactor": 1.1,
+          "seriesFactor": 1.05,
+          "capFactor": 0.3,
+          "contactOhms": 5
+        }
+      },
+      "refSweepHz": [
+        0,
+        50,
+        100,
+        997,
+        1000,
+        1003
+      ],
+      "refPeakMv": 1,
+      "typicalErrorLsb": 20,
+      "limits": {
+        "maxSourceOhms": 170,
+        "maxRecurringLsb": 0.5
+      },
+      "assumptions": [
+        "ST DS12110 Rev 11 tables 174-176. 16-bit source limit at 125 C. Noise proxy at 25 C.",
+        "Nominal firmware clock and aperture, assumed contact resistance, leakage and capacitance after DC bias. Recurring error allowance 0.5 LSB."
+      ]
+    }
+  },
+  "issues": [],
+  "diagnostics": [
+    {
+      "analysis": "timing",
+      "scenario": "Y",
+      "net": "RXD0",
+      "pins": [
+        "U2.8",
+        "U1.44"
+      ],
+      "xyPinsMm": [
+        [
+          34.74974,
+          31.93796
+        ],
+        [
+          28.75026,
+          45.33646
+        ]
+      ],
+      "xyMm": 17.98626928788494,
+      "viaCount": 0,
+      "ns": [
+        0.09892448108336717,
+        0.1259038850151946
+      ],
+      "setupNs": 2.3279145233697385,
+      "holdNs": -0.4106022691227369,
+      "required": false,
+      "passed": false
+    },
+    {
+      "analysis": "timing",
+      "scenario": "Y",
+      "net": "RXD1",
+      "pins": [
+        "U2.7",
+        "U1.45"
+      ],
+      "xyPinsMm": [
+        [
+          35.25012,
+          31.93796
+        ],
+        [
+          29.250639999999997,
+          45.33646
+        ]
+      ],
+      "xyMm": 21.125472731338345,
+      "viaCount": 2,
+      "ns": [
+        0.1341901000223609,
+        0.17587830911936841
+      ],
+      "setupNs": 2.2779400992655647,
+      "holdNs": -0.3753366501837432,
+      "required": false,
+      "passed": false
+    },
+    {
+      "analysis": "differential",
+      "pair": "TX",
+      "xyMm": [
+        [
+          32.13999922,
+          25.70999938
+        ],
+        [
+          31.804999506604812,
+          26.04499855823905
+        ]
+      ],
+      "corner": "stressLow",
+      "cut": "closestParallel",
+      "zOhm": 87.10210423992397,
+      "marginOhm": 0.8710210423992397,
+      "inside": false
+    },
+    {
+      "analysis": "differential",
+      "pair": "TX",
+      "xyMm": [
+        [
+          32.13999922,
+          25.70999938
+        ],
+        [
+          31.804999506604812,
+          26.04499855823905
+        ]
+      ],
+      "corner": "stressHigh",
+      "cut": "uncoupled",
+      "zOhm": 114.22753332775248,
+      "marginOhm": 1.1422753332775248,
+      "inside": false
+    },
+    {
+      "analysis": "differential",
+      "pair": "RX",
+      "xyMm": [
+        [
+          34.74999908,
+          27.4900009
+        ],
+        [
+          34.4149993555911,
+          27.155001704099366
+        ]
+      ],
+      "corner": "stressLow",
+      "cut": "closestParallel",
+      "zOhm": 87.10210489764316,
+      "marginOhm": 0.8710210489764316,
+      "inside": false
+    },
+    {
+      "analysis": "differential",
+      "pair": "RX",
+      "xyMm": [
+        [
+          34.74999908,
+          27.4900009
+        ],
+        [
+          34.4149993555911,
+          27.155001704099366
+        ]
+      ],
+      "corner": "stressHigh",
+      "cut": "uncoupled",
+      "zOhm": 114.22753332775248,
+      "marginOhm": 1.1422753332775248,
+      "inside": false
+    }
+  ],
+  "timing": {
+    "paths": {
+      "TXD0": {
+        "pins": [
+          "U1.73",
+          "U2.17"
+        ],
+        "xyPinsMm": [
+          [
+            44.663360000000004,
+            47.24908
+          ],
+          [
+            32.062419999999996,
+            29.250639999999997
+          ]
+        ],
+        "xyMm": 30.304153912794334,
+        "viaCount": 2,
+        "ns": [
+          0.18467284652036883,
+          0.24012907738956032
+        ]
+      },
+      "TXD1": {
+        "pins": [
+          "U1.74",
+          "U2.18"
+        ],
+        "xyPinsMm": [
+          [
+            44.663360000000004,
+            47.74946
+          ],
+          [
+            32.062419999999996,
+            28.75026
+          ]
+        ],
+        "xyMm": 27.572055902322973,
+        "viaCount": 2,
+        "ns": [
+          0.16964630746277634,
+          0.22100439131626082
+        ]
+      },
+      "TXEN": {
+        "pins": [
+          "U1.70",
+          "U2.16"
+        ],
+        "xyPinsMm": [
+          [
+            41.74998,
+            45.33646
+          ],
+          [
+            32.062419999999996,
+            29.751019999999997
+          ]
+        ],
+        "xyMm": 30.8007088767582,
+        "viaCount": 2,
+        "ns": [
+          0.1874038988221701,
+          0.24360496213730742
+        ]
+      },
+      "RXD0": {
+        "pins": [
+          "U2.8",
+          "U1.44"
+        ],
+        "xyPinsMm": [
+          [
+            34.74974,
+            31.93796
+          ],
+          [
+            28.75026,
+            45.33646
+          ]
+        ],
+        "xyMm": 17.98626928788494,
+        "viaCount": 0,
+        "ns": [
+          0.09892448108336717,
+          0.1259038850151946
+        ]
+      },
+      "RXD1": {
+        "pins": [
+          "U2.7",
+          "U1.45"
+        ],
+        "xyPinsMm": [
+          [
+            35.25012,
+            31.93796
+          ],
+          [
+            29.250639999999997,
+            45.33646
+          ]
+        ],
+        "xyMm": 21.125472731338345,
+        "viaCount": 2,
+        "ns": [
+          0.1341901000223609,
+          0.17587830911936841
+        ]
+      },
+      "CRS_DV": {
+        "pins": [
+          "U2.11",
+          "U1.43"
+        ],
+        "xyPinsMm": [
+          [
+            33.25114,
+            31.93796
+          ],
+          [
+            28.24988,
+            45.33646
+          ]
+        ],
+        "xyMm": 15.727159279299741,
+        "viaCount": 0,
+        "ns": [
+          0.08649937603614857,
+          0.11009011495509818
+        ]
+      }
+    },
+    "clocks": {
+      "REF_M": {
+        "legs": [
+          {
+            "net": "XO",
+            "pins": [
+              "Y1.3",
+              "R13.1"
+            ],
+            "xyPinsMm": [
+              [
+                23.0505,
+                34.825939999999996
+              ],
+              [
+                24.80056,
+                36.17468
+              ]
+            ],
+            "xyMm": 4.346999405093697,
+            "viaCount": 0,
+            "ns": [
+              0.023908496728015333,
+              0.030428995835655875
+            ]
+          },
+          {
+            "net": "REF_M",
+            "pins": [
+              "R13.2",
+              "U1.35"
+            ],
+            "xyPinsMm": [
+              [
+                24.80056,
+                37.82568
+              ],
+              [
+                23.33752,
+                47.74946
+              ]
+            ],
+            "xyMm": 10.969602211537683,
+            "viaCount": 0,
+            "ns": [
+              0.06033281216345726,
+              0.0767872154807638
+            ]
+          }
+        ],
+        "ns": [
+          0.08424130889147259,
+          0.10721621131641967
+        ]
+      },
+      "REF_P": {
+        "legs": [
+          {
+            "net": "XO",
+            "pins": [
+              "Y1.3",
+              "R14.1"
+            ],
+            "xyPinsMm": [
+              [
+                23.0505,
+                34.825939999999996
+              ],
+              [
+                25.17394,
+                34.30016
+              ]
+            ],
+            "xyMm": 2.3342275981929363,
+            "viaCount": 0,
+            "ns": [
+              0.01283825179006115,
+              0.016339593187350555
+            ]
+          },
+          {
+            "net": "REF_P",
+            "pins": [
+              "R14.2",
+              "U2.5"
+            ],
+            "xyPinsMm": [
+              [
+                26.824939999999998,
+                34.30016
+              ],
+              [
+                35.93846,
+                30.74924
+              ]
+            ],
+            "xyMm": 12.154765330955325,
+            "viaCount": 2,
+            "ns": [
+              0.08485120932025428,
+              0.11308335731668727
+            ]
+          }
+        ],
+        "ns": [
+          0.09768946111031543,
+          0.12942295050403782
+        ]
+      }
+    },
+    "periodMinNs": 19.9990000499975,
+    "margin": {
+      "V": {
+        "TXD0": {
+          "setupNs": 4.2493442224018345,
+          "holdNs": 6.139491204907804,
+          "required": true,
+          "passed": true
+        },
+        "TXD1": {
+          "setupNs": 4.2684689084751355,
+          "holdNs": 6.124464665850212,
+          "required": true,
+          "passed": true
+        },
+        "TXEN": {
+          "setupNs": 5.7458683376540876,
+          "holdNs": 5.142222257209605,
+          "required": true,
+          "passed": true
+        },
+        "RXD0": {
+          "setupNs": 2.3279145233697385,
+          "holdNs": 0.5893977308772631,
+          "required": true,
+          "passed": true
+        },
+        "RXD1": {
+          "setupNs": 2.2779400992655647,
+          "holdNs": 0.6246633498162568,
+          "required": true,
+          "passed": true
+        },
+        "CRS_DV": {
+          "setupNs": 2.8437282934298347,
+          "holdNs": 1.0769726258300447,
+          "required": true,
+          "passed": true
+        }
+      },
+      "Y": {
+        "TXD0": {
+          "setupNs": 3.7493442224018345,
+          "holdNs": 5.139491204907803,
+          "required": false,
+          "passed": true
+        },
+        "TXD1": {
+          "setupNs": 3.7684689084751355,
+          "holdNs": 5.124464665850211,
+          "required": false,
+          "passed": true
+        },
+        "TXEN": {
+          "setupNs": 8.245868337654088,
+          "holdNs": 2.142222257209605,
+          "required": false,
+          "passed": true
+        },
+        "RXD0": {
+          "setupNs": 2.3279145233697385,
+          "holdNs": -0.4106022691227369,
+          "required": false,
+          "passed": false
+        },
+        "RXD1": {
+          "setupNs": 2.2779400992655647,
+          "holdNs": -0.3753366501837432,
+          "required": false,
+          "passed": false
+        },
+        "CRS_DV": {
+          "setupNs": 1.8437282934298347,
+          "holdNs": 0.5769726258300447,
+          "required": false,
+          "passed": true
+        }
+      }
+    }
+  },
+  "differential": {
+    "copperMm": 0.035,
+    "dielectricMm": 0.125000004,
+    "dk": 4.2,
+    "coating": [
+      0.0100076,
+      3.3
+    ],
+    "coatingSource": "EDA-uniform-coating",
+    "pairs": [
+      {
+        "pair": "TX",
+        "nets": [
+          "TX_P",
+          "TX_N"
+        ],
+        "widthMm": 0.18249899999999997,
+        "closestPitchMm": 0.4737607596621922,
+        "closestIds": [
+          "eed0c9c172355c77",
+          "48792aca1575243e"
+        ],
+        "xyMm": [
+          [
+            32.13999922,
+            25.70999938
+          ],
+          [
+            31.804999506604812,
+            26.04499855823905
+          ]
+        ],
+        "cases": [
+          {
+            "corner": "nominal",
+            "required": true,
+            "closestParallel": {
+              "zOhm": 95.85656094188958,
+              "marginOhm": 0.9585656094188959,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 103.78645864495368,
+              "marginOhm": 1.0378645864495368,
+              "inside": true
+            }
+          },
+          {
+            "corner": "tight",
+            "required": true,
+            "closestParallel": {
+              "zOhm": 91.9231358923148,
+              "marginOhm": 0.919231358923148,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 99.20960208767579,
+              "marginOhm": 0.992096020876758,
+              "inside": true
+            }
+          },
+          {
+            "corner": "loose",
+            "required": true,
+            "closestParallel": {
+              "zOhm": 99.83281374898884,
+              "marginOhm": 0.9983281374898885,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 108.40106273727594,
+              "marginOhm": 1.0840106273727594,
+              "inside": true
+            }
+          },
+          {
+            "corner": "stressLow",
+            "required": false,
+            "closestParallel": {
+              "zOhm": 87.10210423992397,
+              "marginOhm": 0.8710210423992397,
+              "inside": false
+            },
+            "uncoupled": {
+              "zOhm": 93.5398646109422,
+              "marginOhm": 0.935398646109422,
+              "inside": true
+            }
+          },
+          {
+            "corner": "stressHigh",
+            "required": false,
+            "closestParallel": {
+              "zOhm": 104.66376721779491,
+              "marginOhm": 1.0466376721779491,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 114.22753332775248,
+              "marginOhm": 1.1422753332775248,
+              "inside": false
+            }
+          }
+        ]
+      },
+      {
+        "pair": "RX",
+        "nets": [
+          "RX_P",
+          "RX_N"
+        ],
+        "widthMm": 0.18249899999999997,
+        "closestPitchMm": 0.4737607799386838,
+        "closestIds": [
+          "14860bae6271ffab",
+          "90922e13f6ea9265"
+        ],
+        "xyMm": [
+          [
+            34.74999908,
+            27.4900009
+          ],
+          [
+            34.4149993555911,
+            27.155001704099366
+          ]
+        ],
+        "cases": [
+          {
+            "corner": "nominal",
+            "required": true,
+            "closestParallel": {
+              "zOhm": 95.85656171991856,
+              "marginOhm": 0.9585656171991856,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 103.78645864495368,
+              "marginOhm": 1.0378645864495368,
+              "inside": true
+            }
+          },
+          {
+            "corner": "tight",
+            "required": true,
+            "closestParallel": {
+              "zOhm": 91.92313662271522,
+              "marginOhm": 0.9192313662271522,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 99.20960208767579,
+              "marginOhm": 0.992096020876758,
+              "inside": true
+            }
+          },
+          {
+            "corner": "loose",
+            "required": true,
+            "closestParallel": {
+              "zOhm": 99.83281457717665,
+              "marginOhm": 0.9983281457717665,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 108.40106273727594,
+              "marginOhm": 1.0840106273727594,
+              "inside": true
+            }
+          },
+          {
+            "corner": "stressLow",
+            "required": false,
+            "closestParallel": {
+              "zOhm": 87.10210489764316,
+              "marginOhm": 0.8710210489764316,
+              "inside": false
+            },
+            "uncoupled": {
+              "zOhm": 93.5398646109422,
+              "marginOhm": 0.935398646109422,
+              "inside": true
+            }
+          },
+          {
+            "corner": "stressHigh",
+            "required": false,
+            "closestParallel": {
+              "zOhm": 104.66376812283535,
+              "marginOhm": 1.0466376812283535,
+              "inside": true
+            },
+            "uncoupled": {
+              "zOhm": 114.22753332775248,
+              "marginOhm": 1.1422753332775248,
+              "inside": false
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "returns": {
+    "spanMm": 1.26250012,
+    "transitions": [
+      {
+        "net": "TXD0",
+        "via": [
+          30.92033948,
+          28.68898504
+        ],
+        "nearestReturn": [
+          30.08884,
+          29.77642
+        ],
+        "spacingMm": 1.3689069279795743,
+        "holeMm": 0.3048,
+        "loopNH": 1.1022271957415313,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.11065254408658652,
+            "transmissionPercent": 99.99993878005368
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.773595858026885,
+            "transmissionPercent": 99.997007702473
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 2.189981587937242,
+            "transmissionPercent": 99.97601702730758
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.2820500566876236,
+            "transmissionPercent": 99.99960223803654
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 1.9765034719462375,
+            "transmissionPercent": 99.98046526209698
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 5.691901668341985,
+            "transmissionPercent": 99.83787986229439
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 22.044543914830626,
+        "violations": []
+      },
+      {
+        "net": "TXD0",
+        "via": [
+          44.431600239999995,
+          37.3180991
+        ],
+        "nearestReturn": [
+          43.7388,
+          37.719
+        ],
+        "spacingMm": 0.8004334476799841,
+        "holeMm": 0.3048,
+        "loopNH": 0.8182247679269132,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.02143188559546399,
+            "transmissionPercent": 99.99999770337138
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.14949992267911377,
+            "transmissionPercent": 99.99988824880316
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 0.41621018610434973,
+            "transmissionPercent": 99.99913384165376
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.3712672316286526,
+            "transmissionPercent": 99.99931080083863
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 2.599404858605072,
+            "transmissionPercent": 99.96620976300473
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 7.437866699331622,
+            "transmissionPercent": 99.72300706939684
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 16.364495358538264,
+        "violations": []
+      },
+      {
+        "net": "TXD1",
+        "via": [
+          32.158355799999995,
+          28.176382559999997
+        ],
+        "nearestReturn": [
+          33.25114,
+          29.250639999999997
+        ],
+        "spacingMm": 1.5323858375634392,
+        "holeMm": 0.3048,
+        "loopNH": 1.1605060790110393,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.12896104908573644,
+            "transmissionPercent": 99.99991684520452
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.9016391293579439,
+            "transmissionPercent": 99.99593515178708
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 2.553397894463301,
+            "transmissionPercent": 99.96739548068936
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.26374222788314056,
+            "transmissionPercent": 99.99965219958133
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 1.8486921933577867,
+            "transmissionPercent": 99.98291022556913
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 5.333905547500552,
+            "transmissionPercent": 99.8576459346521
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 23.210121580220786,
+        "violations": []
+      },
+      {
+        "net": "TXD1",
+        "via": [
+          43.41239984,
+          47.2502992
+        ],
+        "nearestReturn": [
+          43.18508,
+          48.22444
+        ],
+        "spacingMm": 1.0003122551894819,
+        "holeMm": 0.3048,
+        "loopNH": 0.9380350787727197,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.059070905698410454,
+            "transmissionPercent": 99.99998255313898
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.4128053699933503,
+            "transmissionPercent": 99.99914795500263
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 1.1650105394333194,
+            "transmissionPercent": 99.99321352193363
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.33362971922365586,
+            "transmissionPercent": 99.99944345450353
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 2.3366163001353026,
+            "transmissionPercent": 99.97269739416829
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 6.701078479062551,
+            "transmissionPercent": 99.77522511734787
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 18.760701575454394,
+        "violations": []
+      },
+      {
+        "net": "TXEN",
+        "via": [
+          30.694106759999997,
+          27.366996320000002
+        ],
+        "nearestReturn": [
+          30.08884,
+          26.09596
+        ],
+        "spacingMm": 1.407793016575958,
+        "holeMm": 0.3048,
+        "loopNH": 1.1167264475725867,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.11520753485752813,
+            "transmissionPercent": 99.99993363609754
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.8054527363319834,
+            "transmissionPercent": 99.99675617683575
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 2.280416706652676,
+            "transmissionPercent": 99.97399511695039
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.27749523537760373,
+            "transmissionPercent": 99.99961498123051
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 1.9447047293546251,
+            "transmissionPercent": 99.98108882941627
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 5.602824147227996,
+            "transmissionPercent": 99.84291843478553
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 22.334528951451734,
+        "violations": []
+      },
+      {
+        "net": "TXEN",
+        "via": [
+          40.555799,
+          31.88999972
+        ],
+        "nearestReturn": [
+          40.54856,
+          31.099760000000003
+        ],
+        "spacingMm": 0.7902728757756216,
+        "holeMm": 0.3048,
+        "loopNH": 0.8112400532690276,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.019237599373022937,
+            "transmissionPercent": 99.99999814957383
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.13414885743814337,
+            "transmissionPercent": 99.99991002037976
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 0.3725366854489988,
+            "transmissionPercent": 99.99930607968236
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.3734614282392417,
+            "transmissionPercent": 99.99930263037645
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 2.614725207211645,
+            "transmissionPercent": 99.96581021574713
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 7.4808272547811345,
+            "transmissionPercent": 99.71979353961842
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 16.224801065380554,
+        "violations": []
+      },
+      {
+        "net": "RXD1",
+        "via": [
+          38.00009926,
+          34.188001220000004
+        ],
+        "nearestReturn": [
+          37.77996,
+          34.96056
+        ],
+        "spacingMm": 0.8033108752833051,
+        "holeMm": 0.3048,
+        "loopNH": 0.8201839612604428,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.022047376825518817,
+            "transmissionPercent": 99.99999756956586
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.1538058386113503,
+            "transmissionPercent": 99.99988171875009
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 0.42846011575908965,
+            "transmissionPercent": 99.99908210543336
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.37065176550052625,
+            "transmissionPercent": 99.99931308398439
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 2.5951075470707385,
+            "transmissionPercent": 99.96632141285953
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 7.425816498530321,
+            "transmissionPercent": 99.72390510469471
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 16.403679225208855,
+        "violations": []
+      },
+      {
+        "net": "RXD1",
+        "via": [
+          35.75789902,
+          31.91960088
+        ],
+        "nearestReturn": [
+          36.95954,
+          32.095439999999996
+        ],
+        "spacingMm": 1.2144383232333034,
+        "holeMm": 0.3048,
+        "loopNH": 1.0399945649939335,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.09110192648839227,
+            "transmissionPercent": 99.99995850218633
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.6368557265336307,
+            "transmissionPercent": 99.99797205335506
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 1.8016754806786488,
+            "transmissionPercent": 99.98376851000526
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.3015999376858881,
+            "transmissionPercent": 99.99954518635367
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 2.112990932863737,
+            "transmissionPercent": 99.97767385430427
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 6.074312321501264,
+            "transmissionPercent": 99.81534315835844
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 20.79989129987867,
+        "violations": []
+      },
+      {
+        "net": "REF_P",
+        "via": [
+          27.4289012,
+          33.46029883999999
+        ],
+        "nearestReturn": [
+          27.1272,
+          32.74822
+        ],
+        "spacingMm": 0.7733562493813384,
+        "holeMm": 0.3048,
+        "loopNH": 0.7993734354931452,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.01550963606533258,
+            "transmissionPercent": 99.99999879725596
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.10806810443525869,
+            "transmissionPercent": 99.99994160640696
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 0.2983333496080619,
+            "transmissionPercent": 99.99955498507236
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.377189238868264,
+            "transmissionPercent": 99.99928863886024
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 2.640753627223558,
+            "transmissionPercent": 99.96512602042927
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 7.553816143526477,
+            "transmissionPercent": 99.71429116064456
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 15.987468709862904,
+        "violations": []
+      },
+      {
+        "net": "REF_P",
+        "via": [
+          36.705400299999994,
+          30.763499559999996
+        ],
+        "nearestReturn": [
+          36.95954,
+          32.095439999999996
+        ],
+        "spacingMm": 1.3559691452328426,
+        "holeMm": 0.3048,
+        "loopNH": 1.097306940359972,
+        "frequencySweep": [
+          {
+            "MHz": 50,
+            "pF": 0.3,
+            "reflectionPercent": 0.10910682823679985,
+            "transmissionPercent": 99.99994047848244
+          },
+          {
+            "MHz": 350,
+            "pF": 0.3,
+            "reflectionPercent": 0.7627852405668009,
+            "transmissionPercent": 99.99709075106523
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.3,
+            "reflectionPercent": 2.159289831212318,
+            "transmissionPercent": 99.97668461908917
+          },
+          {
+            "MHz": 50,
+            "pF": 0.8,
+            "reflectionPercent": 0.28359571484648594,
+            "transmissionPercent": 99.99959786654404
+          },
+          {
+            "MHz": 350,
+            "pF": 0.8,
+            "reflectionPercent": 1.9872942983906132,
+            "transmissionPercent": 99.98025135681338
+          },
+          {
+            "MHz": 1000,
+            "pF": 0.8,
+            "reflectionPercent": 5.722131360153592,
+            "transmissionPercent": 99.83615183237556
+          }
+        ],
+        "gapOnReturnRayMm": {
+          ".g1": 0.0,
+          ".g4": 0.0
+        },
+        "inductiveMv": 21.94613880719944,
+        "violations": []
+      }
+    ]
+  },
+  "adc": {
+    "violations": [],
+    "worst": {
+      "maxSourceOhms": 83.10000000000001,
+      "maxRecurringLsb": 0.12070001531392902,
+      "maxSettleMs": 5.06251064362127,
+      "maxLeakMv": 0.00831,
+      "maxAvgProxyUv": 23.306869486275442,
+      "maxRippleUv": 452.4567907976144
+    },
+    "worstCases": {
+      "maxSourceOhms": {
+        "wiper": 0.5,
+        "corner": "slow",
+        "Rohm": 83.10000000000001,
+        "fcHz": 370.44911770418366,
+        "settleHalfLsbMs": 5.06251064362127,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.00831,
+        "fullStepRecurringLsbs": 0.049937365313452046,
+        "refScaleMv": 16.5
+      },
+      "maxRecurringLsb": {
+        "wiper": 0.5,
+        "corner": "weak",
+        "Rohm": 83.10000000000001,
+        "fcHz": 1358.3134315820068,
+        "settleHalfLsbMs": 1.3806847209876192,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00831,
+        "fullStepRecurringLsbs": 0.12070001531392902,
+        "refScaleMv": 16.5
+      },
+      "maxSettleMs": {
+        "wiper": 0.5,
+        "corner": "slow",
+        "Rohm": 83.10000000000001,
+        "fcHz": 370.44911770418366,
+        "settleHalfLsbMs": 5.06251064362127,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.00831,
+        "fullStepRecurringLsbs": 0.049937365313452046,
+        "refScaleMv": 16.5
+      },
+      "maxLeakMv": {
+        "wiper": 0.5,
+        "corner": "slow",
+        "Rohm": 83.10000000000001,
+        "fcHz": 370.44911770418366,
+        "settleHalfLsbMs": 5.06251064362127,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.00831,
+        "fullStepRecurringLsbs": 0.049937365313452046,
+        "refScaleMv": 16.5
+      }
+    },
+    "midpointRefSweep": [
+      {
+        "hz": 0,
+        "peakUv": 0.0,
+        "afterMeanPeakUv": 0.0
+      },
+      {
+        "hz": 50,
+        "peakUv": 52.85788351662381,
+        "afterMeanPeakUv": 6.757830955349915
+      },
+      {
+        "hz": 100,
+        "peakUv": 103.98692912373812,
+        "afterMeanPeakUv": 4.121043897994526e-15
+      },
+      {
+        "hz": 997,
+        "peakUv": 452.2100195968285,
+        "afterMeanPeakUv": 435.66457056222123
+      },
+      {
+        "hz": 1000,
+        "peakUv": 452.4567907976144,
+        "afterMeanPeakUv": 452.4567907976144
+      },
+      {
+        "hz": 1003,
+        "peakUv": 452.7017500221589,
+        "afterMeanPeakUv": 436.13830956688753
+      }
+    ],
+    "maxSourceOhms": 83.10000000000001,
+    "dividerMA": 16.5,
+    "maxDividerMW": 61.71604999999999,
+    "lsbUv": 50.35400390625,
+    "trackUs": 50.65624999999999,
+    "busyUs": 51.1875,
+    "quantizationUv": 14.535948855024452,
+    "sampleThermalUv": 32.07960798349942,
+    "whiteProxyUv": 164.8044546197519,
+    "avgProxyUv": 23.306869486275442,
+    "typicalErrorMv": 1.007080078125,
+    "halfCodeMv": 0.025177001953125,
+    "delayMs": 24.5,
+    "cases": [
+      {
+        "wiper": 0,
+        "corner": "typ",
+        "Rohm": 22,
+        "fcHz": 1539.2160840608835,
+        "settleHalfLsbMs": 1.2184141139882718,
+        "capThermalUv": 0.029594439506110792,
+        "leakMv": 0.0021999999999999997,
+        "fullStepRecurringLsbs": 0.03418008430710448,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0,
+        "corner": "fast",
+        "Rohm": 20.9,
+        "fcHz": 5400.75818968731,
+        "settleHalfLsbMs": 0.3472480224866575,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00209,
+        "fullStepRecurringLsbs": 0.03334413624767496,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0,
+        "corner": "slow",
+        "Rohm": 28.1,
+        "fcHz": 1095.5274619650415,
+        "settleHalfLsbMs": 1.7118718301535223,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.00281,
+        "fullStepRecurringLsbs": 0.035818651799770965,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0,
+        "corner": "weak",
+        "Rohm": 28.1,
+        "fcHz": 4016.9340272051522,
+        "settleHalfLsbMs": 0.46687413549641515,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00281,
+        "fullStepRecurringLsbs": 0.05178956562362026,
+        "refScaleMv": 0.0
+      },
+      {
+        "wiper": 0.25,
+        "corner": "typ",
+        "Rohm": 59.5,
+        "fcHz": 569.1219134342763,
+        "settleHalfLsbMs": 3.295256353741008,
+        "capThermalUv": 0.029594439506110792,
+        "leakMv": 0.0059499999999999996,
+        "fullStepRecurringLsbs": 0.04787702842994249,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.25,
+        "corner": "fast",
+        "Rohm": 54.65,
+        "fcHz": 2065.43176879167,
+        "settleHalfLsbMs": 0.9079954272198961,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.005464999999999999,
+        "fullStepRecurringLsbs": 0.09636299425488531,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.25,
+        "corner": "slow",
+        "Rohm": 69.35000000000001,
+        "fcHz": 443.8979333989569,
+        "settleHalfLsbMs": 4.224850940254334,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.006935,
+        "fullStepRecurringLsbs": 0.046909868652336095,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.25,
+        "corner": "weak",
+        "Rohm": 69.35000000000001,
+        "fcHz": 1627.6257557961756,
+        "settleHalfLsbMs": 1.1522320746148182,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.006935,
+        "fullStepRecurringLsbs": 0.1107701969998949,
+        "refScaleMv": 8.25
+      },
+      {
+        "wiper": 0.5,
+        "corner": "typ",
+        "Rohm": 72.0,
+        "fcHz": 470.31602568526995,
+        "settleHalfLsbMs": 3.9875371003252535,
+        "capThermalUv": 0.029594439506110792,
+        "leakMv": 0.0072,
+        "fullStepRecurringLsbs": 0.05066137472000248,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.5,
+        "corner": "fast",
+        "Rohm": 65.9,
+        "fcHz": 1712.8352983985549,
+        "settleHalfLsbMs": 1.0949112287976426,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00659,
+        "fullStepRecurringLsbs": 0.10780571614212428,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.5,
+        "corner": "slow",
+        "Rohm": 83.10000000000001,
+        "fcHz": 370.44911770418366,
+        "settleHalfLsbMs": 5.06251064362127,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.00831,
+        "fullStepRecurringLsbs": 0.049937365313452046,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.5,
+        "corner": "weak",
+        "Rohm": 83.10000000000001,
+        "fcHz": 1358.3134315820068,
+        "settleHalfLsbMs": 1.3806847209876192,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00831,
+        "fullStepRecurringLsbs": 0.12070001531392902,
+        "refScaleMv": 16.5
+      },
+      {
+        "wiper": 0.75,
+        "corner": "typ",
+        "Rohm": 59.5,
+        "fcHz": 569.1219134342763,
+        "settleHalfLsbMs": 3.295256353741008,
+        "capThermalUv": 0.029594439506110792,
+        "leakMv": 0.0059499999999999996,
+        "fullStepRecurringLsbs": 0.04787702842994249,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 0.75,
+        "corner": "fast",
+        "Rohm": 54.65,
+        "fcHz": 2065.43176879167,
+        "settleHalfLsbMs": 0.9079954272198961,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.005464999999999999,
+        "fullStepRecurringLsbs": 0.09636299425488531,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 0.75,
+        "corner": "slow",
+        "Rohm": 69.35000000000001,
+        "fcHz": 443.8979333989569,
+        "settleHalfLsbMs": 4.224850940254334,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.006935,
+        "fullStepRecurringLsbs": 0.046909868652336095,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 0.75,
+        "corner": "weak",
+        "Rohm": 69.35000000000001,
+        "fcHz": 1627.6257557961756,
+        "settleHalfLsbMs": 1.1522320746148182,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.006935,
+        "fullStepRecurringLsbs": 0.1107701969998949,
+        "refScaleMv": 24.749999999999996
+      },
+      {
+        "wiper": 1,
+        "corner": "typ",
+        "Rohm": 22,
+        "fcHz": 1539.2160840608835,
+        "settleHalfLsbMs": 1.2184141139882718,
+        "capThermalUv": 0.029594439506110792,
+        "leakMv": 0.0021999999999999997,
+        "fullStepRecurringLsbs": 0.03418008430710448,
+        "refScaleMv": 33.0
+      },
+      {
+        "wiper": 1,
+        "corner": "fast",
+        "Rohm": 20.9,
+        "fcHz": 5400.75818968731,
+        "settleHalfLsbMs": 0.3472480224866575,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00209,
+        "fullStepRecurringLsbs": 0.03334413624767496,
+        "refScaleMv": 33.0
+      },
+      {
+        "wiper": 1,
+        "corner": "slow",
+        "Rohm": 28.1,
+        "fcHz": 1095.5274619650415,
+        "settleHalfLsbMs": 1.7118718301535223,
+        "capThermalUv": 0.028217190918768443,
+        "leakMv": 0.00281,
+        "fullStepRecurringLsbs": 0.035818651799770965,
+        "refScaleMv": 33.0
+      },
+      {
+        "wiper": 1,
+        "corner": "weak",
+        "Rohm": 28.1,
+        "fcHz": 4016.9340272051522,
+        "settleHalfLsbMs": 0.46687413549641515,
+        "capThermalUv": 0.05403180698072976,
+        "leakMv": 0.00281,
+        "fullStepRecurringLsbs": 0.05178956562362026,
+        "refScaleMv": 33.0
+      }
+    ],
+    "inputPin": "U1.26",
+    "xyMm": [
+      23.33752,
+      52.25034
+    ]
+  },
+  "status": "passed",
+  "configSha256": "89313bba39174031dd2b2c83217fd392eeed8001ae7343eeec28b95313ecf635"
+}
